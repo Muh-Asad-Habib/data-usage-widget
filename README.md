@@ -1,35 +1,38 @@
 <div align="center">
 
+**English** · [Bahasa Indonesia](README.id.md)
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png"><img src="docs/banner-light.png" alt="Data Watch: Wi-Fi and mobile data usage per app and per network"></picture>
 
 # Data Watch
 
 **See where every megabyte goes.** Wi-Fi and mobile data usage per app and per Wi-Fi network, right on your home screen.
 
-[![Release](https://img.shields.io/badge/Release-v1.2.6-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.2.7-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Muh-Asad-Habib/data-usage-widget/total?style=flat-square&color=2F6BFF&label=Downloads&cacheSeconds=3600)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-34A853?style=flat-square&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![No internet](https://img.shields.io/badge/Permission-No%20internet-111827?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6B7280?style=flat-square)](LICENSE)
 
-<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.6/DataWatch-v1.2.6.apk"><img src="https://img.shields.io/badge/Download%20APK-v1.2.6%20%C2%B7%201.4%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="44"></a>
+<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.7/DataWatch-v1.2.7.apk"><img src="https://img.shields.io/badge/Download%20APK-v1.2.7%20%C2%B7%201.4%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="44"></a>
 
 </div>
 
 ---
 
-## What's new in v1.2.6
+## What's new in v1.2.7
+
+- **Fixed:** text overlapping or getting cut off when the system font size is set large
+- **Fixed:** widget text clipped at large font sizes; the widget title now shrinks to fit so the time is not cut off
+- **Fixed:** chip labels in widget settings no longer overflow
+- **Fixed:** numbers and units shown in the wrong order in right-to-left languages such as Arabic
+- The permission screen is now translated into every supported language
+
+### v1.2.6
 
 - **Fixed:** connecting to several Wi-Fi networks while the app was closed was recorded as a single SSID. Wi-Fi is now checked every 15 minutes in the background
 - If Android hides a network's name, it is listed as **Unknown Wi-Fi** instead of being counted under the previous SSID. Allow Location **All the time** to record names while the app is closed
-
-### v1.2.5
-
-- Wi-Fi history is kept automatically for 90 days (same as Android's usage history), then older records are removed
-- Per-SSID usage for yesterday, weeks and custom dates shows only when Location is allowed and names were recorded
-- Turning Location off hides Wi-Fi names; history is kept and comes back when you allow it again
-
 [Full changelog](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 
 ## Why Data Watch?
@@ -117,7 +120,7 @@ Apps that send data in the background are highlighted, a useful hint when checki
 
 ## Install
 
-1. [Download the APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.6/DataWatch-v1.2.6.apk) and open it (allow "Install unknown apps").
+1. [Download the APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.7/DataWatch-v1.2.7.apk) and open it (allow "Install unknown apps").
 2. Open **Data Watch** and grant **Usage access**.
 3. Optional: allow **Location** to show Wi-Fi names (Android needs it to read the SSID). Choose **All the time** so names are also recorded while the app is closed.
 4. Long-press your home screen, tap **Widgets** and add **Data Watch**.

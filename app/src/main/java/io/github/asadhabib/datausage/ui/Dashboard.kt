@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
@@ -213,7 +214,7 @@ private fun UsageCard(
     val top = s.appsBy(net).take(3)
     SCard(Modifier.animateContentSize()) {
         Text(title, fontSize = 15.sp, color = cs.onSurfaceVariant)
-        Text(Fmt.bytes(total), fontSize = 30.sp, fontWeight = FontWeight.SemiBold)
+        Text(Fmt.bytes(total), fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.SemiBold)
         Spacer(Modifier.height(14.dp))
         StackedWeek(days, net, top.map { it.uid }, idx, last, onDay)
         Spacer(Modifier.height(10.dp))
@@ -260,16 +261,17 @@ private fun StackedWeek(days: List<UsageSummary>, net: Net, uids: List<Int>, idx
             }
         }
     }
+    val labelSize = cappedSp(11f)
     Row(Modifier.fillMaxWidth().padding(top = 6.dp)) {
         days.indices.forEach { i ->
             val sel = i == idx
             Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
                 Box(
-                    Modifier.height(26.dp).widthIn(min = 26.dp).clip(RoundedCornerShape(50)).background(if (sel) cs.onSurface else Color.Transparent)
+                    Modifier.heightIn(min = 26.dp).widthIn(min = 26.dp).clip(RoundedCornerShape(50)).background(if (sel) cs.onSurface else Color.Transparent)
                         .clickable(enabled = i <= last) { onDay(i) }.alpha(if (i > last) .35f else 1f).padding(horizontal = 6.dp),
                     contentAlignment = Alignment.Center,
                 ) {
-                    Text(DayOfWeek.of(i + 1).getDisplayName(TextStyle.SHORT, Periods.locale), fontSize = 11.sp, maxLines = 1,
+                    Text(DayOfWeek.of(i + 1).getDisplayName(TextStyle.SHORT, Periods.locale), fontSize = labelSize, maxLines = 1, softWrap = false,
                         color = if (sel) cs.surface else cs.onSurfaceVariant, fontWeight = FontWeight.Medium)
                 }
             }

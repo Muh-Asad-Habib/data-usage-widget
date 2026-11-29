@@ -8,7 +8,15 @@ object Fmt {
     private val one = DecimalFormat("0.#", sym)
     private val two = DecimalFormat("0.##", sym)
 
-    fun bytes(b: Long): String {
+    private val rtl = android.text.TextUtils.getLayoutDirectionFromLocale(Periods.locale) ==
+        android.view.View.LAYOUT_DIRECTION_RTL
+
+    // In RTL locales keep "41.2 MB" in LTR order (otherwise shown as "MB 41.2").
+    fun bytes(b: Long): String = ltr(raw(b))
+
+    fun ltr(s: String): String = if (rtl) "\u2066$s\u2069" else s
+
+    private fun raw(b: Long): String {
         val v = b.toDouble()
         return when {
             b < 1000 -> "$b B"

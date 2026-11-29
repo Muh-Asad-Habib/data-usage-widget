@@ -27,9 +27,13 @@
                 android:layout_marginEnd="26dp"
                 android:ellipsize="end"
                 android:maxLines="1"
+                android:autoSizeMaxTextSize="12dp"
+                android:autoSizeMinTextSize="9dp"
+                android:autoSizeStepGranularity="0.5dp"
+                android:autoSizeTextType="uniform"
                 android:text="@string/widget_sample_title"
                 android:textColor="#B315171A"
-                android:textSize="12sp" />
+                android:textSize="12dp" />
             <TextView
                 android:id="@+id/total"
                 android:layout_width="wrap_content"
@@ -39,7 +43,7 @@
                 android:maxLines="1"
                 android:text="@string/widget_sample_total"
                 android:textColor="#15171A"
-                android:textSize="26sp" />
+                android:textSize="26dp" />
             <ImageView
                 android:id="@+id/bar"
                 android:layout_width="match_parent"
@@ -72,7 +76,7 @@
                     android:maxLines="1"
                     android:text="Wi-Fi"
                     android:textColor="#B315171A"
-                    android:textSize="12sp" />
+                    android:textSize="12dp" />
                 <TextView
                     android:id="@+id/wifi_val"
                     android:layout_width="wrap_content"
@@ -81,7 +85,7 @@
                     android:fontFamily="sans-serif-medium"
                     android:maxLines="1"
                     android:textColor="#15171A"
-                    android:textSize="12sp" />
+                    android:textSize="12dp" />
             </LinearLayout>            <LinearLayout
                 android:id="@+id/cell_row"
                 android:layout_width="match_parent"
@@ -106,7 +110,7 @@
                     android:maxLines="1"
                     android:text="@string/mobile"
                     android:textColor="#B315171A"
-                    android:textSize="12sp" />
+                    android:textSize="12dp" />
                 <TextView
                     android:id="@+id/cell_val"
                     android:layout_width="wrap_content"
@@ -115,7 +119,7 @@
                     android:fontFamily="sans-serif-medium"
                     android:maxLines="1"
                     android:textColor="#15171A"
-                    android:textSize="12sp" />
+                    android:textSize="12dp" />
             </LinearLayout>    </LinearLayout>
 
     <FrameLayout

@@ -30,6 +30,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -38,6 +40,8 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -133,11 +137,11 @@ internal fun Page(
         ) {
             item {
                 Column(
-                    Modifier.fillMaxWidth().height(if (onBack == null) 170.dp else 130.dp).padding(horizontal = 12.dp),
+                    Modifier.fillMaxWidth().heightIn(min = if (onBack == null) 170.dp else 130.dp).padding(horizontal = 12.dp, vertical = 12.dp),
                     verticalArrangement = Arrangement.Center,
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
-                    Text(title, fontSize = 32.sp, fontWeight = FontWeight.Normal, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
+                    Text(title, fontSize = 32.sp, lineHeight = 38.sp, fontWeight = FontWeight.Normal, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
                     if (subtitle != null) Text(subtitle, Modifier.padding(top = 6.dp), fontSize = 14.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
                 }
             }
@@ -201,12 +205,16 @@ internal fun PermissionCard() {
     SCard {
         Ico(R.drawable.ic_shield, MaterialTheme.colorScheme.primary, 36.dp)
         Spacer(Modifier.height(12.dp))
-        Text(L.t("Allow usage access", "Izinkan akses penggunaan"), fontSize = 20.sp, fontWeight = FontWeight.Bold)
+        Text(L.t("Allow usage access", "Izinkan akses penggunaan"), fontSize = 20.sp, lineHeight = 26.sp, fontWeight = FontWeight.Bold)
         Spacer(Modifier.height(6.dp))
         Text(
-            "Data Wi-Fi & seluler per aplikasi dibaca dari statistik jaringan sistem. Android mewajibkan izin " +
-                "\"Akses penggunaan\". Data tidak pernah keluar dari HP — aplikasi ini tidak punya izin internet.",
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            L.t(
+                "Per-app Wi-Fi & mobile data is read from the system network statistics. Android requires the " +
+                    "\"Usage access\" permission. Your data never leaves the phone — this app has no internet permission.",
+                "Data Wi-Fi & seluler per aplikasi dibaca dari statistik jaringan sistem. Android mewajibkan izin " +
+                    "\"Akses penggunaan\". Data tidak pernah keluar dari HP — aplikasi ini tidak punya izin internet.",
+            ),
+            color = MaterialTheme.colorScheme.onSurfaceVariant, lineHeight = 22.sp,
         )
         Spacer(Modifier.height(16.dp))
         Button({ UsageAccess.open(ctx) }, Modifier.fillMaxWidth()) { Text(L.t("Open settings", "Buka pengaturan")) }
@@ -247,8 +255,8 @@ internal fun HeroCard(label: String, s: UsageSummary, net: Net, loading: Boolean
 internal fun Legend(c: Color, name: String, value: String) {
     Row(Modifier.padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(10.dp).clip(CircleShape).background(c))
-        Text(name, Modifier.weight(1f).padding(start = 10.dp), maxLines = 1, overflow = TextOverflow.Ellipsis, fontSize = 14.sp)
-        Text(value, fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
+        Text(name, Modifier.weight(1f).padding(start = 10.dp, end = 8.dp), maxLines = 2, overflow = TextOverflow.Ellipsis, fontSize = 14.sp, lineHeight = 18.sp)
+        Text(value, fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1)
     }
 }
 
@@ -283,7 +291,7 @@ internal fun RowScope.Tile(icon: Int, c: Color, label: String, value: String, sh
             if (share != null) Text("${(share * 100).roundToInt()}%", fontSize = 12.sp, fontWeight = FontWeight.Bold, color = c)
         }
         Spacer(Modifier.height(12.dp))
-        Text(value, fontWeight = FontWeight.Bold, fontSize = 20.sp)
+        Text(value, fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 26.sp)
         Text(label, color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
         if (share != null) { Spacer(Modifier.height(8.dp)); Bar(share, c, 4.dp) }
     }
@@ -369,17 +377,18 @@ internal fun Hint(text: String, onClick: () -> Unit) {
 @Composable
 internal fun NetSelector(net: Net, onChange: (Net) -> Unit) {
     Row(
-        Modifier.fillMaxWidth().clip(RoundedCornerShape(50)).background(MaterialTheme.colorScheme.surfaceVariant).padding(4.dp),
+        Modifier.fillMaxWidth().height(IntrinsicSize.Min).clip(RoundedCornerShape(50)).background(MaterialTheme.colorScheme.surfaceVariant).padding(4.dp),
     ) {
         Net.entries.forEach { n ->
             val sel = n == net
             Box(
-                Modifier.weight(1f).height(40.dp).clip(RoundedCornerShape(50))
+                Modifier.weight(1f).fillMaxHeight().heightIn(min = 40.dp).clip(RoundedCornerShape(50))
                     .background(if (sel) MaterialTheme.colorScheme.surface else Color.Transparent)
-                    .clickable { onChange(n) },
+                    .clickable { onChange(n) }.padding(horizontal = 6.dp, vertical = 4.dp),
                 contentAlignment = Alignment.Center,
             ) {
-                Text(n.label, fontWeight = if (sel) FontWeight.Bold else FontWeight.Medium, fontSize = 14.sp,
+                Text(n.label, fontWeight = if (sel) FontWeight.Bold else FontWeight.Medium, fontSize = 14.sp, lineHeight = 17.sp,
+                    maxLines = 2, textAlign = TextAlign.Center,
                     color = if (sel) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
@@ -429,14 +438,15 @@ internal fun AppRow(a: AppUsage, net: Net, max: Long, onClick: (AppUsage) -> Uni
         Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(a.label, Modifier.weight(1f), fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                Text(Fmt.bytes(v.total), fontWeight = FontWeight.SemiBold)
+                Text(Fmt.bytes(v.total), Modifier.padding(start = 8.dp), fontWeight = FontWeight.SemiBold, maxLines = 1)
             }
             Spacer(Modifier.height(6.dp))
             Bar(v.total.toFloat() / max)
             Spacer(Modifier.height(4.dp))
             Text(
-                "Wi-Fi ${Fmt.bytes(a.wifi.total)} · Data ${Fmt.bytes(a.mobile.total)} · ↑${Fmt.bytes(v.tx)}",
-                fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1,
+                listOf("Wi-Fi " + Fmt.bytes(a.wifi.total), "Data " + Fmt.bytes(a.mobile.total), "↑" + Fmt.bytes(v.tx))
+                    .joinToString(" · ") { Fmt.ltr(it.replace(' ', '\u00A0')) },
+                fontSize = 12.sp, lineHeight = 16.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2,
             )
         }
     }
@@ -489,7 +499,7 @@ fun DetailScreen(vm: MainViewModel, a: AppUsage, label: String) {
                     AppIcon(a.packageName, 52.dp)
                     Column(Modifier.padding(start = 14.dp)) {
                         Text(label, color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 14.sp)
-                        Text(Fmt.bytes(a.all.total), fontSize = 30.sp, fontWeight = FontWeight.Bold)
+                        Text(Fmt.bytes(a.all.total), fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.Bold)
                     }
                 }
                 a.packageName?.let { Text(it, fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp)) }
@@ -541,7 +551,7 @@ fun DetailScreen(vm: MainViewModel, a: AppUsage, label: String) {
 internal fun DayBars(days: List<DayUsage>, labelEvery: Int = 1, fmt: DateTimeFormatter = dmFmt) {
     val max = (days.maxOfOrNull { it.total } ?: 0L).coerceAtLeast(1)
     val track = MaterialTheme.colorScheme.surfaceVariant
-    Text(L.t("Max", "Maks") + " ${Fmt.bytes(max)}", fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Text(Fmt.ltr(L.t("Max", "Maks") + " ${Fmt.bytes(max)}"), fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
     Canvas(Modifier.fillMaxWidth().height(140.dp).padding(top = 6.dp)) {
         val slot = size.width / days.size
         val bw = slot * .55f
@@ -578,7 +588,7 @@ fun ReportScreen(vm: MainViewModel) {
     Page(L.t("Weekly report", "Laporan mingguan"), onBack = { vm.back() }) {
         item {
             Row(
-                Modifier.fillMaxWidth().clip(RoundedCornerShape(50)).background(MaterialTheme.colorScheme.surfaceVariant).padding(4.dp),
+                Modifier.fillMaxWidth().height(IntrinsicSize.Min).clip(RoundedCornerShape(50)).background(MaterialTheme.colorScheme.surfaceVariant).padding(4.dp),
             ) {
                 (0..3).forEach { i ->
                     val w = vm.weekStart(i).get(WeekFields.ISO.weekOfWeekBasedYear())
@@ -602,7 +612,7 @@ fun ReportScreen(vm: MainViewModel) {
         item {
             SCard {
                 Text(weekLabel(w.start), color = MaterialTheme.colorScheme.onSurfaceVariant)
-                Text(Fmt.bytes(total), fontSize = 32.sp, fontWeight = FontWeight.Bold)
+                Text(Fmt.bytes(total), fontSize = 32.sp, lineHeight = 38.sp, fontWeight = FontWeight.Bold)
                 Text(L.t("Average ${Fmt.bytes(total / counted)} per day", "Rata-rata ${Fmt.bytes(total / counted)} per hari"), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(14.dp))
                 DayBars(w.days, fmt = dayFmt)
@@ -629,7 +639,7 @@ fun ReportScreen(vm: MainViewModel) {
                             AppIcon(a.packageName, 44.dp, ChartColors[i])
                             Spacer(Modifier.height(8.dp))
                             Text(a.label, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                            Text(Fmt.bytes(a.all.total), fontWeight = FontWeight.Bold)
+                            Text(Fmt.bytes(a.all.total).replace(' ', '\u00A0'), fontWeight = FontWeight.Bold, fontSize = cappedSp(15f, 1.1f), maxLines = 1, softWrap = false)
                         }
                     }
                 }
@@ -637,6 +647,13 @@ fun ReportScreen(vm: MainViewModel) {
         }
         item { BackgroundWatch(w.summary) { vm.open(Screen.Detail(it, weekLabel(w.start))) } }
     }
+}
+
+/** Font size that follows the system font scale only up to [cap], for labels in fixed-width slots. */
+@Composable
+internal fun cappedSp(base: Float, cap: Float = 1.3f): androidx.compose.ui.unit.TextUnit {
+    val fs = androidx.compose.ui.platform.LocalDensity.current.fontScale
+    return (base * minOf(fs, cap) / fs).sp
 }
 
 @Composable
@@ -647,7 +664,7 @@ internal fun Heatmap(m: Array<LongArray>, start: LocalDate) {
         Column(Modifier.width(34.dp)) {
             (0 until 7).forEach {
                 Box(Modifier.height(20.dp), contentAlignment = Alignment.CenterStart) {
-                    Text(dayFmt.format(start.plusDays(it.toLong())), fontSize = 11.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(dayFmt.format(start.plusDays(it.toLong())), fontSize = cappedSp(11f, 1.2f), lineHeight = cappedSp(14f, 1.2f), maxLines = 1, softWrap = false, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }
@@ -663,7 +680,7 @@ internal fun Heatmap(m: Array<LongArray>, start: LocalDate) {
     }
     Row(Modifier.fillMaxWidth().padding(start = 34.dp, top = 4.dp)) {
         listOf("00", "06", "12", "18").forEach {
-            Text(it, Modifier.weight(1f), fontSize = 11.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(it, Modifier.weight(1f), fontSize = cappedSp(11f, 1.3f), maxLines = 1, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }
@@ -678,10 +695,10 @@ fun WidgetsScreen(vm: MainViewModel) {
             SCard {
                 Ico(R.drawable.ic_widgets, MaterialTheme.colorScheme.primary, 32.dp)
                 Spacer(Modifier.height(10.dp))
-                Text(L.t("Data usage widgets", "Widget pemakaian data"), fontWeight = FontWeight.Bold, fontSize = 18.sp)
+                Text(L.t("Data usage widgets", "Widget pemakaian data"), fontWeight = FontWeight.Bold, fontSize = 18.sp, lineHeight = 24.sp)
                 Text(
                     L.t("Set the period, network, content, colors, gradient, gallery image and transparency.", "Atur periode, Wi-Fi/data, isi, warna, gradien, gambar galeri dan transparansi."),
-                    color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 14.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 14.sp, lineHeight = 20.sp,
                 )
                 Spacer(Modifier.height(14.dp))
                 Text(L.t("Choose a size", "Pilih ukuran"), fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
@@ -702,7 +719,7 @@ fun WidgetsScreen(vm: MainViewModel) {
                             }.padding(horizontal = 14.dp, vertical = 12.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Text(size, fontWeight = FontWeight.Bold, fontSize = 15.sp, modifier = Modifier.width(44.dp))
+                        Text(size, fontWeight = FontWeight.Bold, fontSize = 15.sp, maxLines = 1, softWrap = false, modifier = Modifier.widthIn(min = 44.dp).padding(end = 10.dp))
                         Text(desc, Modifier.weight(1f), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         Text("+", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = MaterialTheme.colorScheme.primary)
                     }

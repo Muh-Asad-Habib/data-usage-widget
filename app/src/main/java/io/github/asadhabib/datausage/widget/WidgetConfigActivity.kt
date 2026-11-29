@@ -230,7 +230,7 @@ class WidgetConfigActivity : ComponentActivity() {
             Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
                 Text(
                     L.t("Widget settings", "Pengaturan widget"), Modifier.padding(start = 10.dp, top = 40.dp, bottom = 22.dp),
-                    fontSize = 30.sp, fontWeight = FontWeight.Bold,
+                    fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.Bold,
                 )
                 // Live preview over a wallpaper-like backdrop
                 val wall = if (isSystemInDarkTheme()) listOf(Color(0xFF2B3E63), Color(0xFF5A3F5E), Color(0xFF111827))
@@ -402,7 +402,7 @@ private fun ValueRow(label: String, value: String, onClick: () -> Unit) {
         verticalArrangement = Arrangement.Center,
     ) {
         Text(label, fontSize = 17.sp)
-        Text(value, fontSize = 14.sp, color = MaterialTheme.colorScheme.primary, maxLines = 1)
+        Text(value, fontSize = 14.sp, color = MaterialTheme.colorScheme.primary, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
     }
 }
 
@@ -465,7 +465,8 @@ private fun ChipRow(chips: List<ChipSpec>, onPick: (Int) -> Unit) {
                     }
                 }
                 Text(
-                    c.label, Modifier.padding(top = 6.dp), fontSize = 12.sp, maxLines = 1,
+                    c.label, Modifier.padding(top = 6.dp), fontSize = io.github.asadhabib.datausage.ui.cappedSp(12f, 1.15f), maxLines = 1,
+                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
                     color = if (c.selected) cs.primary else cs.onSurfaceVariant,
                     fontWeight = if (c.selected) FontWeight.SemiBold else FontWeight.Normal,
                 )

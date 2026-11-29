@@ -105,7 +105,10 @@ object Demo {
 
     fun ssids(r: Range): List<SsidUsage> {
         val wifi = bytes(ConnectivityManager.TYPE_WIFI, r.start, r.end)
-        return listOf("Home_5G" to .64, "Office-Staff" to .21, "Coffee Shop Free WiFi" to .10, "Airport Free WiFi" to .05)
+        return listOf(
+            L.t("Home_5G", "Rumah_5G") to .64, L.t("Office-Staff", "Kantor-Staf") to .21,
+            L.t("Coffee Shop Free WiFi", "WiFi Gratis Kafe") to .10, L.t("Airport Free WiFi", "WiFi Bandara") to .05,
+        )
             .map { SsidUsage(it.first, (wifi * it.second).toLong()) }
             .filter { it.bytes > 0 }
     }

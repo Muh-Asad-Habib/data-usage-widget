@@ -120,7 +120,7 @@ object WidgetRenderer {
         v.setTextViewText(R.id.title, cfg.title.ifBlank { data.periodText } + " · " + java.time.LocalTime.now().format(clock))
         v.setTextColor(R.id.title, sub)
         v.setTextColor(R.id.total, text)
-        v.setTextViewTextSize(R.id.total, TypedValue.COMPLEX_UNIT_SP, big)
+        v.setTextViewTextSize(R.id.total, TypedValue.COMPLEX_UNIT_DIP, big)
         for (l in intArrayOf(R.id.wifi_label, R.id.cell_label)) v.setTextColor(l, sub)
         for (l in intArrayOf(R.id.wifi_val, R.id.cell_val)) v.setTextColor(l, text)
         v.setInt(R.id.wifi_icon, "setColorFilter", WIFI_COLOR)

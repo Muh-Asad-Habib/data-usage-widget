@@ -35,9 +35,13 @@
                 android:layout_marginEnd="30dp"
                 android:ellipsize="end"
                 android:maxLines="1"
+                android:autoSizeMaxTextSize="14dp"
+                android:autoSizeMinTextSize="9dp"
+                android:autoSizeStepGranularity="0.5dp"
+                android:autoSizeTextType="uniform"
                 android:text="@string/widget_sample_title"
                 android:textColor="#B315171A"
-                android:textSize="14sp" />
+                android:textSize="14dp" />
 
             <TextView
                 android:id="@+id/total"
@@ -48,7 +52,7 @@
                 android:maxLines="1"
                 android:text="@string/widget_sample_total"
                 android:textColor="#15171A"
-                android:textSize="32sp" />
+                android:textSize="32dp" />
 
             <TextView
                 android:id="@+id/split"
@@ -57,7 +61,7 @@
                 android:layout_marginTop="2dp"
                 android:maxLines="2"
                 android:textColor="#B315171A"
-                android:textSize="12sp"
+                android:textSize="12dp"
                 android:visibility="gone" />
 
             <LinearLayout
@@ -89,7 +93,7 @@
                         android:ellipsize="end"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                     <TextView
                         android:id="@+id/val1"
                         android:layout_width="wrap_content"
@@ -98,7 +102,7 @@
                         android:fontFamily="sans-serif-medium"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                 </LinearLayout>
                 <LinearLayout
                     android:id="@+id/row2"
@@ -123,7 +127,7 @@
                         android:ellipsize="end"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                     <TextView
                         android:id="@+id/val2"
                         android:layout_width="wrap_content"
@@ -132,7 +136,7 @@
                         android:fontFamily="sans-serif-medium"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                 </LinearLayout>
                 <LinearLayout
                     android:id="@+id/row3"
@@ -157,7 +161,7 @@
                         android:ellipsize="end"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                     <TextView
                         android:id="@+id/val3"
                         android:layout_width="wrap_content"
@@ -166,7 +170,7 @@
                         android:fontFamily="sans-serif-medium"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                 </LinearLayout>
                 <LinearLayout
                     android:id="@+id/row4"
@@ -191,7 +195,7 @@
                         android:ellipsize="end"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                     <TextView
                         android:id="@+id/val4"
                         android:layout_width="wrap_content"
@@ -200,7 +204,7 @@
                         android:fontFamily="sans-serif-medium"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                 </LinearLayout>
                 <LinearLayout
                     android:id="@+id/row5"
@@ -225,7 +229,7 @@
                         android:ellipsize="end"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                     <TextView
                         android:id="@+id/val5"
                         android:layout_width="wrap_content"
@@ -234,7 +238,7 @@
                         android:fontFamily="sans-serif-medium"
                         android:maxLines="1"
                         android:textColor="#15171A"
-                        android:textSize="14sp" />
+                        android:textSize="14dp" />
                 </LinearLayout>
             </LinearLayout>
         </LinearLayout>
