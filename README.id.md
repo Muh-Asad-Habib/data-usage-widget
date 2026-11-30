@@ -17,6 +17,7 @@
 
 <a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.7/DataWatch-v1.2.7.apk"><img src="https://img.shields.io/badge/Unduh%20APK-v1.2.7%20%C2%B7%201.4%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Unduh APK" height="44"></a>
 
+<sub>Ada juga untuk komputer: <a href="https://github.com/Muh-Asad-Habib/data-watch-desktop/blob/main/README.id.md">Data Watch Desktop</a> untuk Windows, Linux, dan macOS.</sub>
 </div>
 
 ---

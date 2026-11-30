@@ -17,6 +17,7 @@
 
 <a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.7/DataWatch-v1.2.7.apk"><img src="https://img.shields.io/badge/Download%20APK-v1.2.7%20%C2%B7%201.4%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="44"></a>
 
+<sub>Also on your computer: <a href="https://github.com/Muh-Asad-Habib/data-watch-desktop">Data Watch Desktop</a> for Windows, Linux and macOS.</sub>
 </div>
 
 ---
