@@ -106,8 +106,8 @@ import java.time.ZoneOffset
 import java.time.format.DateTimeFormatter
 import java.time.temporal.WeekFields
 
-internal val dayFmt = DateTimeFormatter.ofPattern("EEE", Periods.locale)
-internal val dmFmt = DateTimeFormatter.ofPattern("d MMM", Periods.locale)
+internal val dayFmt: DateTimeFormatter get() = DateTimeFormatter.ofPattern("EEE", Periods.locale)
+internal val dmFmt: DateTimeFormatter get() = Periods.fmt("dMMM")
 
 @Composable
 internal fun Page(
@@ -122,7 +122,7 @@ internal fun Page(
     Column(Modifier.fillMaxSize().statusBarsPadding()) {
         // One UI style: fixed toolbar; the small title fades in once the large title scrolls away.
         Row(Modifier.fillMaxWidth().height(56.dp).padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-            if (onBack != null) RoundButton(R.drawable.ic_back, L.t("Back", "Kembali"), onBack) else Spacer(Modifier.width(12.dp))
+            if (onBack != null) RoundButton(R.drawable.ic_back, L.s(R.string.back), onBack) else Spacer(Modifier.width(12.dp))
             Text(
                 title, Modifier.weight(1f).padding(horizontal = 4.dp).alpha(if (collapsed) 1f else 0f),
                 fontSize = 20.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis,
@@ -165,7 +165,7 @@ internal fun RoundButton(icon: Int, desc: String, onClick: () -> Unit, spin: Boo
     ) { Box(Modifier.rotate(angle)) { Ico(icon, size = 24.dp) } }
 }
 
-internal val timeFmt = DateTimeFormatter.ofPattern("HH:mm", Periods.locale)
+internal val timeFmt: DateTimeFormatter get() = DateTimeFormatter.ofPattern("HH:mm", Periods.locale)
 
 internal fun weekLabel(s: LocalDate) = "${dmFmt.format(s)} – ${dmFmt.format(s.plusDays(6))}"
 
@@ -176,25 +176,25 @@ internal fun day(ms: Long) = Instant.ofEpochMilli(ms).atZone(Periods.zone).toLoc
 fun HomeScreen(vm: MainViewModel) {
     var showAll by remember { mutableStateOf(false) }
     val sub = when {
-        vm.loading -> L.t("Updating…", "Memperbarui…")
-        vm.updatedAt > 0 -> L.t("Updated ", "Diperbarui ") + Instant.ofEpochMilli(vm.updatedAt).atZone(Periods.zone).format(timeFmt)
+        vm.loading -> L.s(R.string.updating)
+        vm.updatedAt > 0 -> L.s(R.string.updated_at, Instant.ofEpochMilli(vm.updatedAt).atZone(Periods.zone).format(timeFmt))
         else -> null
     }
     Page("Data Watch", subtitle = sub, actions = {
-        RoundButton(R.drawable.ic_refresh, L.t("Refresh", "Muat ulang"), { if (!vm.loading) vm.refresh() }, spin = vm.loading)
-        RoundButton(R.drawable.ic_chart, L.t("Report", "Laporan"), { vm.open(Screen.Report) })
-        RoundButton(R.drawable.ic_widgets, "Widget", { vm.open(Screen.Widgets) })
+        RoundButton(R.drawable.ic_refresh, L.s(R.string.refresh), { if (!vm.loading) vm.refresh() }, spin = vm.loading)
+        RoundButton(R.drawable.ic_chart, L.s(R.string.report), { vm.open(Screen.Report) })
+        RoundButton(R.drawable.ic_widgets, L.s(R.string.widgets), { vm.open(Screen.Widgets) })
     }) {
         if (!vm.granted) {
             item { PermissionCard() }
             return@Page
         }
-        item { HeroCard(L.t("Today", "Hari ini"), vm.summary, vm.net, vm.loading) { vm.openDashboard() } }
+        item { HeroCard(L.s(R.string.today), vm.summary, vm.net, vm.loading) { vm.openDashboard() } }
         item { Tiles(vm.summary, vm.net) }
         if (vm.net != Net.MOBILE) item { SsidCard(vm) }
         item { NetSelector(vm.net) { vm.net = it } }
-        appList(vm.summary, vm.net, showAll, { showAll = !showAll }) { vm.open(Screen.Detail(it, L.t("Today", "Hari ini"))) }
-        item { BackgroundWatch(vm.summary) { vm.open(Screen.Detail(it, L.t("Today", "Hari ini"))) } }
+        appList(vm.summary, vm.net, showAll, { showAll = !showAll }) { vm.open(Screen.Detail(it, L.s(R.string.today))) }
+        item { BackgroundWatch(vm.summary) { vm.open(Screen.Detail(it, L.s(R.string.today))) } }
     }
 
 }
@@ -205,19 +205,14 @@ internal fun PermissionCard() {
     SCard {
         Ico(R.drawable.ic_shield, MaterialTheme.colorScheme.primary, 36.dp)
         Spacer(Modifier.height(12.dp))
-        Text(L.t("Allow usage access", "Izinkan akses penggunaan"), fontSize = 20.sp, lineHeight = 26.sp, fontWeight = FontWeight.Bold)
+        Text(L.s(R.string.allow_usage_access), fontSize = 20.sp, lineHeight = 26.sp, fontWeight = FontWeight.Bold)
         Spacer(Modifier.height(6.dp))
         Text(
-            L.t(
-                "Per-app Wi-Fi & mobile data is read from the system network statistics. Android requires the " +
-                    "\"Usage access\" permission. Your data never leaves the phone — this app has no internet permission.",
-                "Data Wi-Fi & seluler per aplikasi dibaca dari statistik jaringan sistem. Android mewajibkan izin " +
-                    "\"Akses penggunaan\". Data tidak pernah keluar dari HP — aplikasi ini tidak punya izin internet.",
-            ),
+            L.s(R.string.per_app_wi_fi_mobile),
             color = MaterialTheme.colorScheme.onSurfaceVariant, lineHeight = 22.sp,
         )
         Spacer(Modifier.height(16.dp))
-        Button({ UsageAccess.open(ctx) }, Modifier.fillMaxWidth()) { Text(L.t("Open settings", "Buka pengaturan")) }
+        Button({ UsageAccess.open(ctx) }, Modifier.fillMaxWidth()) { Text(L.s(R.string.open_settings)) }
     }
 }
 
@@ -234,19 +229,19 @@ internal fun HeroCard(label: String, s: UsageSummary, net: Net, loading: Boolean
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text(Fmt.bytes(total), fontSize = 38.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 42.sp)
-                Text(if (net == Net.ALL) L.t("Total usage", "Total pemakaian") else L.t("Total", "Total") + " " + net.label.lowercase(Periods.locale), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(L.s(when (net) { Net.ALL -> R.string.total_usage; Net.WIFI -> R.string.total_wifi; Net.MOBILE -> R.string.total_mobile }), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             Spacer(Modifier.width(12.dp))
             Box(contentAlignment = Alignment.Center) {
                 Donut(apps.take(3).map { it.of(net).total }, total, Modifier.size(104.dp), stroke = 14.dp)
-                Text("${apps.size}\n" + L.t("apps", "apl"), fontSize = 12.sp, lineHeight = 14.sp, textAlign = TextAlign.Center,
+                Text("${apps.size}\n" + L.s(R.string.apps), fontSize = 12.sp, lineHeight = 14.sp, textAlign = TextAlign.Center,
                     color = MaterialTheme.colorScheme.onSurfaceVariant, fontWeight = FontWeight.SemiBold)
             }
         }
         Spacer(Modifier.height(14.dp))
         apps.take(3).forEachIndexed { i, a -> Legend(ChartColors[i], a.label, Fmt.bytes(a.of(net).total)) }
         val rest = total - apps.take(3).sumOf { it.of(net).total }
-        if (apps.size > 3 && rest > 0) Legend(OtherColor, L.t("Other", "Lainnya"), Fmt.bytes(rest))
+        if (apps.size > 3 && rest > 0) Legend(OtherColor, L.s(R.string.other), Fmt.bytes(rest))
         if (loading) LinearProgressIndicator(Modifier.fillMaxWidth().padding(top = 10.dp).clip(RoundedCornerShape(2.dp)))
     }
 }
@@ -267,11 +262,11 @@ internal fun Tiles(s: UsageSummary, net: Net) {
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Tile(R.drawable.ic_wifi, WifiColor, "Wi-Fi", Fmt.bytes(s.wifi.total), s.wifi.total.toFloat() / all)
-            Tile(R.drawable.ic_cell, MobileColor, L.t("Mobile data", "Data seluler"), Fmt.bytes(s.mobile.total), s.mobile.total.toFloat() / all)
+            Tile(R.drawable.ic_cell, MobileColor, L.s(R.string.mobile_data), Fmt.bytes(s.mobile.total), s.mobile.total.toFloat() / all)
         }
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            Tile(R.drawable.ic_down, ChartColors[1], "Download", Fmt.bytes(t.rx), null)
-            Tile(R.drawable.ic_up, ChartColors[3], "Upload", Fmt.bytes(t.tx), null)
+            Tile(R.drawable.ic_down, ChartColors[1], L.s(R.string.download), Fmt.bytes(t.rx), null)
+            Tile(R.drawable.ic_up, ChartColors[3], L.s(R.string.upload), Fmt.bytes(t.tx), null)
         }
     }
 }
@@ -308,8 +303,8 @@ internal fun SsidCard(vm: MainViewModel, list: List<io.github.asadhabib.datausag
                 Ico(R.drawable.ic_wifi, WifiColor, 18.dp)
             }
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
-                Text(L.t("Wi-Fi by network", "Wi-Fi per jaringan"), fontWeight = FontWeight.Bold, fontSize = 16.sp)
-                Text(L.t("By Wi-Fi name (SSID)", "Berdasarkan nama Wi-Fi (SSID)"), fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(L.s(R.string.wi_fi_by_network), fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                Text(L.s(R.string.by_wi_fi_name_ssid), fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
         Spacer(Modifier.height(12.dp))
@@ -317,30 +312,30 @@ internal fun SsidCard(vm: MainViewModel, list: List<io.github.asadhabib.datausag
         when {
             !vm.location -> {
                 Text(
-                    L.t("Android only shares Wi-Fi names when location access is allowed. Location is not used for anything else and no data leaves your phone.", "Android hanya memberi nama Wi-Fi jika izin lokasi aktif. Lokasi tidak dipakai untuk hal lain dan tidak ada data yang keluar dari HP."),
+                    L.s(R.string.android_only_shares_wi_fi),
                     fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 Spacer(Modifier.height(12.dp))
                 Button({
                     launcher.launch(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION))
-                }, Modifier.fillMaxWidth().height(48.dp)) { Text(L.t("Allow location", "Izinkan lokasi")) }
+                }, Modifier.fillMaxWidth().height(48.dp)) { Text(L.s(R.string.allow_location)) }
             }
             else -> {
-                if (!vm.locationOn) Hint(L.t("Location is off, so new Wi-Fi names can't be recorded.", "Lokasi HP sedang mati, nama Wi-Fi baru tidak bisa dicatat.")) {
+                if (!vm.locationOn) Hint(L.s(R.string.location_is_off_so_new)) {
                     try { ctx.startActivity(Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS)) } catch (_: Exception) {}
                 }
-                if (Build.VERSION.SDK_INT >= 29 && !WifiLog.hasBackground(ctx)) Hint(L.t("Allow location \"All the time\" so Wi-Fi changes are recorded while the app is closed.", "Izinkan lokasi \"Sepanjang waktu\" agar perpindahan Wi-Fi tercatat walau aplikasi tertutup.")) {
+                if (Build.VERSION.SDK_INT >= 29 && !WifiLog.hasBackground(ctx)) Hint(L.s(R.string.allow_location_all_the_time)) {
                     bgLauncher.launch(Manifest.permission.ACCESS_BACKGROUND_LOCATION)
                 }
                 val max = list.maxOfOrNull { it.bytes }?.coerceAtLeast(1) ?: 1
-                if (list.none { it.ssid != null }) Text(L.t("No Wi-Fi records for this period yet.", "Belum ada catatan Wi-Fi di periode ini."), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (list.none { it.ssid != null }) Text(L.s(R.string.no_wi_fi_records_for), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 if (list.any { it.ssid != null }) list.take(8).forEach { u ->
                     val named = !u.ssid.isNullOrEmpty()
                     Column(Modifier.padding(vertical = 6.dp)) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(when (u.ssid) {
-                                null -> L.t("Not recorded", "Belum tercatat")
-                                WifiLog.UNKNOWN -> L.t("Unknown Wi-Fi (app was closed)", "Wi-Fi tanpa nama (aplikasi tertutup)")
+                                null -> L.s(R.string.not_recorded)
+                                WifiLog.UNKNOWN -> L.s(R.string.unknown_wi_fi_app_was)
                                 else -> u.ssid
                             }, Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis,
                                 fontWeight = if (named) FontWeight.Medium else FontWeight.Normal,
@@ -353,8 +348,7 @@ internal fun SsidCard(vm: MainViewModel, list: List<io.github.asadhabib.datausag
                 }
                 since?.let {
                     Spacer(Modifier.height(4.dp))
-                    Text(L.t("Recorded since ", "Tercatat sejak ") + Instant.ofEpochMilli(it).atZone(Periods.zone).format(DateTimeFormatter.ofPattern("d MMM yyyy, HH:mm", Periods.locale)) +
-                        L.t(" · kept for 90 days", " · disimpan 90 hari"),
+                    Text(L.s(R.string.recorded_since, Instant.ofEpochMilli(it).atZone(Periods.zone).format(Periods.fmt("dMMMyyyyHHmm"))),
                         fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
@@ -402,9 +396,9 @@ internal fun LazyListScope.appList(
 ) {
     val apps = s.appsBy(net)
     val max = apps.firstOrNull()?.of(net)?.total ?: 1L
-    item { SectionTitle(L.t("Apps", "Aplikasi"), "${apps.size}") }
+    item { SectionTitle(L.s(R.string.apps_2), "${apps.size}") }
     if (apps.isEmpty()) {
-        item { SCard { Text(L.t("No usage for this period yet.", "Belum ada pemakaian di periode ini."), color = MaterialTheme.colorScheme.onSurfaceVariant) } }
+        item { SCard { Text(L.s(R.string.no_usage_for_this_period), color = MaterialTheme.colorScheme.onSurfaceVariant) } }
         return
     }
     val shown = if (showAll) apps else apps.take(PREVIEW_APPS)
@@ -418,7 +412,7 @@ internal fun LazyListScope.appList(
             if (apps.size > PREVIEW_APPS) {
                 Box(Modifier.fillMaxWidth().height(1.dp).background(cs.outline))
                 Text(
-                    if (showAll) L.t("Show less", "Tampilkan lebih sedikit") else L.t("See all", "Lihat semua") + " (${apps.size})",
+                    if (showAll) L.s(R.string.show_less) else L.s(R.string.see_all_count, apps.size),
                     Modifier.fillMaxWidth().clickable(onClick = onToggle).padding(vertical = 16.dp),
                     color = cs.primary, fontWeight = FontWeight.Medium, textAlign = TextAlign.Center,
                 )
@@ -465,15 +459,15 @@ internal fun BackgroundWatch(s: UsageSummary, onClick: (AppUsage) -> Unit) {
     SCard {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Ico(R.drawable.ic_shield, ChartColors[3])
-            Text(L.t("Background uploads", "Upload di latar belakang"), Modifier.padding(start = 10.dp), fontWeight = FontWeight.Bold, fontSize = 17.sp)
+            Text(L.s(R.string.background_uploads), Modifier.padding(start = 10.dp), fontWeight = FontWeight.Bold, fontSize = 17.sp)
         }
         Spacer(Modifier.height(6.dp))
         Text(
-            L.t("Apps that send data while you are not using them. Large uploads from apps you rarely open are worth a look.", "Aplikasi yang mengirim data saat tidak sedang dibuka. Upload besar dari aplikasi yang jarang dipakai patut dicurigai."),
+            L.s(R.string.apps_that_send_data_while),
             fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.height(8.dp))
-        if (list.isEmpty()) Text(L.t("None.", "Tidak ada."), color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (list.isEmpty()) Text(L.s(R.string.none), color = MaterialTheme.colorScheme.onSurfaceVariant)
         list.forEach { a ->
             val sus = a.background.tx > a.background.rx && a.background.tx > 20_000_000
             Row(
@@ -482,7 +476,7 @@ internal fun BackgroundWatch(s: UsageSummary, onClick: (AppUsage) -> Unit) {
             ) {
                 AppIcon(a.packageName, 30.dp)
                 Text(a.label, Modifier.weight(1f).padding(horizontal = 10.dp), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                if (sus) Text(L.t("Check ", "Periksa "), color = Color(0xFFE5484D), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                if (sus) Text(L.s(R.string.check), Modifier.padding(end = 4.dp), color = Color(0xFFE5484D), fontSize = 12.sp, fontWeight = FontWeight.Bold)
                 Text("↑ ${Fmt.bytes(a.background.tx)}", fontWeight = FontWeight.SemiBold)
             }
         }
@@ -509,29 +503,29 @@ fun DetailScreen(vm: MainViewModel, a: AppUsage, label: String) {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Tile(R.drawable.ic_wifi, WifiColor, "Wi-Fi", Fmt.bytes(a.wifi.total))
-                    Tile(R.drawable.ic_cell, MobileColor, L.t("Mobile data", "Data seluler"), Fmt.bytes(a.mobile.total))
+                    Tile(R.drawable.ic_cell, MobileColor, L.s(R.string.mobile_data), Fmt.bytes(a.mobile.total))
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Tile(R.drawable.ic_up, ChartColors[3], "Upload", Fmt.bytes(a.all.tx))
-                    Tile(R.drawable.ic_down, ChartColors[2], "Download", Fmt.bytes(a.all.rx))
+                    Tile(R.drawable.ic_up, ChartColors[3], L.s(R.string.upload), Fmt.bytes(a.all.tx))
+                    Tile(R.drawable.ic_down, ChartColors[2], L.s(R.string.download), Fmt.bytes(a.all.rx))
                 }
             }
         }
         item {
             SCard {
-                Text(L.t("Foreground vs background", "Latar depan vs belakang"), fontWeight = FontWeight.Bold, fontSize = 17.sp)
+                Text(L.s(R.string.foreground_vs_background), fontWeight = FontWeight.Bold, fontSize = 17.sp)
                 Spacer(Modifier.height(12.dp))
                 val tot = a.all.total.coerceAtLeast(1)
-                Legend(Accent, L.t("While open", "Saat dibuka"), Fmt.bytes(a.foreground.total))
+                Legend(Accent, L.s(R.string.while_open), Fmt.bytes(a.foreground.total))
                 Bar(a.foreground.total.toFloat() / tot)
                 Spacer(Modifier.height(10.dp))
-                Legend(ChartColors[3], L.t("Background", "Latar belakang") + " (↑ ${Fmt.bytes(a.background.tx)})", Fmt.bytes(a.background.total))
+                Legend(ChartColors[3], L.s(R.string.background) + " (↑ ${Fmt.bytes(a.background.tx)})", Fmt.bytes(a.background.total))
                 Bar(a.background.total.toFloat() / tot, ChartColors[3])
             }
         }
         item {
             SCard {
-                Text(L.t("Last 14 days", "14 hari terakhir"), fontWeight = FontWeight.Bold, fontSize = 17.sp)
+                Text(L.s(R.string.last_14_days), fontWeight = FontWeight.Bold, fontSize = 17.sp)
                 Spacer(Modifier.height(12.dp))
                 if (vm.detailDays.isEmpty()) LinearProgressIndicator(Modifier.fillMaxWidth())
                 else DayBars(vm.detailDays, labelEvery = 2)
@@ -540,7 +534,7 @@ fun DetailScreen(vm: MainViewModel, a: AppUsage, label: String) {
         a.packageName?.let { pkg ->
             item {
                 FilledTonalButton({ UsageAccess.openAppSettings(ctx, pkg) }, Modifier.fillMaxWidth()) {
-                    Text(L.t("Open app info (restrict data / permissions)", "Buka info aplikasi (batasi data / izin)"))
+                    Text(L.s(R.string.open_app_info_restrict_data))
                 }
             }
         }
@@ -551,8 +545,8 @@ fun DetailScreen(vm: MainViewModel, a: AppUsage, label: String) {
 internal fun DayBars(days: List<DayUsage>, labelEvery: Int = 1, fmt: DateTimeFormatter = dmFmt) {
     val max = (days.maxOfOrNull { it.total } ?: 0L).coerceAtLeast(1)
     val track = MaterialTheme.colorScheme.surfaceVariant
-    Text(Fmt.ltr(L.t("Max", "Maks") + " ${Fmt.bytes(max)}"), fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
-    Canvas(Modifier.fillMaxWidth().height(140.dp).padding(top = 6.dp)) {
+    Text(L.s(R.string.max_value, Fmt.bytes(max)), fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Canvas(Modifier.fillMaxWidth().height(140.dp).padding(top = 6.dp).mirrorRtl()) {
         val slot = size.width / days.size
         val bw = slot * .55f
         days.forEachIndexed { i, d ->
@@ -579,13 +573,13 @@ internal fun DayBars(days: List<DayUsage>, labelEvery: Int = 1, fmt: DateTimeFor
         Box(Modifier.size(10.dp).clip(CircleShape).background(WifiColor))
         Text(" Wi-Fi   ", fontSize = 12.sp)
         Box(Modifier.size(10.dp).clip(CircleShape).background(MobileColor))
-        Text(L.t(" Mobile data", " Data seluler"), fontSize = 12.sp)
+        Text(" " + L.s(R.string.mobile_data), fontSize = 12.sp)
     }
 }
 
 @Composable
 fun ReportScreen(vm: MainViewModel) {
-    Page(L.t("Weekly report", "Laporan mingguan"), onBack = { vm.back() }) {
+    Page(L.s(R.string.weekly_report), onBack = { vm.back() }) {
         item {
             Row(
                 Modifier.fillMaxWidth().height(IntrinsicSize.Min).clip(RoundedCornerShape(50)).background(MaterialTheme.colorScheme.surfaceVariant).padding(4.dp),
@@ -613,21 +607,21 @@ fun ReportScreen(vm: MainViewModel) {
             SCard {
                 Text(weekLabel(w.start), color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Text(Fmt.bytes(total), fontSize = 32.sp, lineHeight = 38.sp, fontWeight = FontWeight.Bold)
-                Text(L.t("Average ${Fmt.bytes(total / counted)} per day", "Rata-rata ${Fmt.bytes(total / counted)} per hari"), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(L.s(R.string.average_per_day, Fmt.bytes(total / counted)), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(14.dp))
                 DayBars(w.days, fmt = dayFmt)
             }
         }
         item {
             SCard {
-                Text(L.t("Usage by hour", "Pemakaian per jam"), fontWeight = FontWeight.Bold, fontSize = 17.sp)
+                Text(L.s(R.string.usage_by_hour), fontWeight = FontWeight.Bold, fontSize = 17.sp)
                 Spacer(Modifier.height(12.dp))
                 Heatmap(w.hourly, w.start)
             }
         }
         val top = w.summary.appsBy(Net.ALL).take(3)
         if (top.isNotEmpty()) {
-            item { SectionTitle(L.t("Top apps", "Aplikasi teratas")) }
+            item { SectionTitle(L.s(R.string.top_apps)) }
             item {
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     top.forEachIndexed { i, a ->
@@ -668,7 +662,7 @@ internal fun Heatmap(m: Array<LongArray>, start: LocalDate) {
                 }
             }
         }
-        Canvas(Modifier.weight(1f).height(140.dp)) {
+        Canvas(Modifier.weight(1f).height(140.dp).mirrorRtl()) {
             val cw = size.width / 24
             val ch = size.height / 7
             for (d in 0 until 7) for (h in 0 until 24) {
@@ -690,24 +684,24 @@ fun WidgetsScreen(vm: MainViewModel) {
     val ctx = LocalContext.current
     val mgr = remember { AppWidgetManager.getInstance(ctx) }
     val ids = remember(vm.stack.size) { WidgetUpdater.ids(ctx).toList() }
-    Page("Widget", onBack = { vm.back() }) {
+    Page(L.s(R.string.widgets), onBack = { vm.back() }) {
         item {
             SCard {
                 Ico(R.drawable.ic_widgets, MaterialTheme.colorScheme.primary, 32.dp)
                 Spacer(Modifier.height(10.dp))
-                Text(L.t("Data usage widgets", "Widget pemakaian data"), fontWeight = FontWeight.Bold, fontSize = 18.sp, lineHeight = 24.sp)
+                Text(L.s(R.string.data_usage_widgets), fontWeight = FontWeight.Bold, fontSize = 18.sp, lineHeight = 24.sp)
                 Text(
-                    L.t("Set the period, network, content, colors, gradient, gallery image and transparency.", "Atur periode, Wi-Fi/data, isi, warna, gradien, gambar galeri dan transparansi."),
+                    L.s(R.string.set_the_period_network_content),
                     color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 14.sp, lineHeight = 20.sp,
                 )
                 Spacer(Modifier.height(14.dp))
-                Text(L.t("Choose a size", "Pilih ukuran"), fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
+                Text(L.s(R.string.choose_a_size), fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
                 Spacer(Modifier.height(6.dp))
                 val sizes = listOf(
-                    Triple("2x1", L.t("Mini · total, Wi-Fi, mobile", "Mini · total, Wi-Fi, seluler"), Widget2x1::class.java),
-                    Triple("2x2", L.t("Square · + ratio bar", "Kotak · + bar rasio"), Widget2x2::class.java),
-                    Triple("4x1", L.t("Row · total, Wi-Fi, mobile", "Baris · total, Wi-Fi, seluler"), Widget4x1::class.java),
-                    Triple("4x2", L.t("Full · + app list & donut", "Lengkap · + daftar aplikasi & donat"), UsageWidgetProvider::class.java),
+                    Triple("2x1", L.s(R.string.mini_total_wi_fi_mobile), Widget2x1::class.java),
+                    Triple("2x2", L.s(R.string.square_ratio_bar), Widget2x2::class.java),
+                    Triple("4x1", L.s(R.string.row_total_wi_fi_mobile), Widget4x1::class.java),
+                    Triple("4x2", L.s(R.string.full_app_list_donut), UsageWidgetProvider::class.java),
                 )
                 sizes.forEach { (size, desc, cls) ->
                     Row(
@@ -726,7 +720,7 @@ fun WidgetsScreen(vm: MainViewModel) {
                 }
             }
         }
-        if (ids.isNotEmpty()) item { SectionTitle(L.t("Active widgets", "Widget aktif")) }
+        if (ids.isNotEmpty()) item { SectionTitle(L.s(R.string.active_widgets)) }
         items(ids) { id ->
             Row(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(MaterialTheme.colorScheme.surface)
@@ -740,7 +734,7 @@ fun WidgetsScreen(vm: MainViewModel) {
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text("Widget #$id", Modifier.weight(1f), fontWeight = FontWeight.Medium)
-                Text(L.t("Edit", "Atur"), color = MaterialTheme.colorScheme.primary)
+                Text(L.s(R.string.edit), color = MaterialTheme.colorScheme.primary)
                 Ico(R.drawable.ic_chevron, MaterialTheme.colorScheme.primary, 18.dp)
             }
         }

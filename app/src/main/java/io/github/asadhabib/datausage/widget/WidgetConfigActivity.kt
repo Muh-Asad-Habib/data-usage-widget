@@ -100,10 +100,10 @@ private val Swatches = listOf(
 private const val DARK_TEXT = 0xFF15171A.toInt()
 private const val WHITE = 0xFFFFFFFF.toInt()
 
-private enum class Style(val en: String, val id: String) {
-    LIGHT("Light", "Terang"), DARK("Dark", "Gelap"), BLUE("Blue", "Biru"), SUNSET("Sunset", "Senja"),
-    CUSTOM("Color", "Warna"), GRADIENT("Gradient", "Gradien"), IMAGE("Image", "Gambar");
-    val label get() = L.t(en, id)
+private enum class Style(@androidx.annotation.StringRes val res: Int) {
+    LIGHT(R.string.style_light), DARK(R.string.style_dark), BLUE(R.string.style_blue), SUNSET(R.string.style_sunset),
+    CUSTOM(R.string.style_color), GRADIENT(R.string.style_gradient), IMAGE(R.string.style_image);
+    val label get() = L.s(res)
 }
 
 private fun styleOf(c: WidgetConfig): Style = when (c.bgType) {
@@ -130,7 +130,7 @@ private fun WidgetConfig.withStyle(s: Style): WidgetConfig = when (s) {
     Style.IMAGE -> copy(bgType = BgType.IMAGE)
 }
 
-private val blurNames get() = listOf(L.t("Off", "Mati"), L.t("Low", "Rendah"), L.t("Medium", "Sedang"), L.t("High", "Tinggi"))
+private val blurNames get() = listOf(L.s(R.string.blur_off), L.s(R.string.blur_low), L.s(R.string.blur_medium), L.s(R.string.blur_high))
 
 class WidgetConfigActivity : ComponentActivity() {
     companion object {
@@ -229,7 +229,7 @@ class WidgetConfigActivity : ComponentActivity() {
         Box(Modifier.fillMaxSize().background(cs.background).statusBarsPadding()) {
             Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
                 Text(
-                    L.t("Widget settings", "Pengaturan widget"), Modifier.padding(start = 10.dp, top = 40.dp, bottom = 22.dp),
+                    L.s(R.string.widget_settings), Modifier.padding(start = 10.dp, top = 40.dp, bottom = 22.dp),
                     fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.Bold,
                 )
                 // Live preview over a wallpaper-like backdrop
@@ -256,9 +256,9 @@ class WidgetConfigActivity : ComponentActivity() {
                 }
                 Spacer(Modifier.height(8.dp))
 
-                Header(L.t("Background", "Latar belakang"))
+                Header(L.s(R.string.background))
                 Group {
-                    SwitchRow(L.t("Show background", "Tampilkan latar"), cfg.showBg) { cfg = cfg.copy(showBg = it) }
+                    SwitchRow(L.s(R.string.show_background), cfg.showBg) { cfg = cfg.copy(showBg = it) }
                     if (cfg.showBg) {
                         Line()
                         ChipRow(Style.entries.map { s -> ChipSpec(s.label, styleBrush(s), s == style, light = s == Style.LIGHT) }) { i ->
@@ -271,65 +271,62 @@ class WidgetConfigActivity : ComponentActivity() {
                             Style.GRADIENT -> Pad {
                                 ColorPick(cfg.color1) { cfg = cfg.copy(color1 = it) }
                                 ColorPick(cfg.color2) { cfg = cfg.copy(color2 = it) }
-                                StepSlider(L.t("Gradient angle", "Sudut gradien"), "${cfg.gradientAngle}°", cfg.gradientAngle, 0..360, 0) { cfg = cfg.copy(gradientAngle = it) }
+                                StepSlider(L.s(R.string.gradient_angle), "${cfg.gradientAngle}°", cfg.gradientAngle, 0..360, 0) { cfg = cfg.copy(gradientAngle = it) }
                             }
                             Style.IMAGE -> {
                                 Line()
-                                ValueRow(L.t("Image", "Gambar"), L.t("Change", "Ganti")) { pickImage() }
-                                Pad { StepSlider(L.t("Darken", "Gelapkan"), "${cfg.dim}%", cfg.dim, 0..80, 0) { cfg = cfg.copy(dim = it) } }
+                                ValueRow(L.s(R.string.style_image), L.s(R.string.change)) { pickImage() }
+                                Pad { StepSlider(L.s(R.string.darken), "${cfg.dim}%", cfg.dim, 0..80, 0) { cfg = cfg.copy(dim = it) } }
                             }
                             else -> {}
                         }
                         Line()
                         Pad {
-                            StepSlider(L.t("Transparency", "Transparansi"), "${100 - cfg.opacity}%", 100 - cfg.opacity, 0..100, 0, checker = true) {
+                            StepSlider(L.s(R.string.transparency), "${100 - cfg.opacity}%", 100 - cfg.opacity, 0..100, 0, checker = true) {
                                 cfg = cfg.copy(opacity = 100 - it)
                             }
                         }
                         Line()
-                        Pad { StepSlider(L.t("Blur", "Keburaman"), blurNames[cfg.blur], cfg.blur, 0..3, 2) { cfg = cfg.copy(blur = it) } }
+                        Pad { StepSlider(L.s(R.string.blur), blurNames[cfg.blur], cfg.blur, 0..3, 2) { cfg = cfg.copy(blur = it) } }
                         Line()
-                        Pad { StepSlider(L.t("Corner radius", "Sudut membulat"), "${cfg.radius} dp", cfg.radius, 0..40, 0) { cfg = cfg.copy(radius = it) } }
+                        Pad { StepSlider(L.s(R.string.corner_radius), "${cfg.radius} dp", cfg.radius, 0..40, 0) { cfg = cfg.copy(radius = it) } }
                     }
                 }
-                if (cfg.showBg) Hint(L.t(
-                    "Blur gives the widget a frosted-glass look. Android doesn't let widgets blur the wallpaper behind them.",
-                    "Keburaman memberi efek kaca buram. Android tidak mengizinkan widget mengaburkan wallpaper di belakangnya.",
-                ))
+                if (cfg.showBg) Hint(L.s(R.string.blur_gives_the_widget_a))
 
-                Header(L.t("Text color", "Warna teks"))
+                Header(L.s(R.string.text_color))
                 Group {
                     val custom = cfg.textColor != DARK_TEXT && cfg.textColor != WHITE
                     ChipRow(listOf(
-                        ChipSpec(L.t("Dark", "Gelap"), SolidColor(Color(DARK_TEXT)), cfg.textColor == DARK_TEXT),
-                        ChipSpec(L.t("White", "Putih"), SolidColor(Color.White), cfg.textColor == WHITE, light = true),
-                        ChipSpec(L.t("Custom", "Kustom"), if (custom) SolidColor(Color(cfg.textColor)) else Rainbow, custom),
+                        ChipSpec(L.s(R.string.style_dark), SolidColor(Color(DARK_TEXT)), cfg.textColor == DARK_TEXT),
+                        ChipSpec(L.s(R.string.white), SolidColor(Color.White), cfg.textColor == WHITE, light = true),
+                        ChipSpec(L.s(R.string.custom_color), if (custom) SolidColor(Color(cfg.textColor)) else Rainbow, custom),
                     )) { i -> cfg = cfg.copy(textColor = when (i) { 0 -> DARK_TEXT; 1 -> WHITE; else -> if (custom) cfg.textColor else 0xFF3D7BFF.toInt() }) }
                     if (custom) Pad { ColorPick(cfg.textColor) { cfg = cfg.copy(textColor = it) } }
                 }
 
-                Header(L.t("Data", "Data"))
+                Header(L.s(R.string.data))
                 Group {
-                    ValueRow(L.t("Period", "Periode"), cfg.period.label) { dialog = "period" }
+                    ValueRow(L.s(R.string.period), cfg.period.label) { dialog = "period" }
                     Line()
-                    ValueRow(L.t("Network", "Jaringan"), cfg.net.label) { dialog = "net" }
+                    ValueRow(L.s(R.string.network), cfg.net.label) { dialog = "net" }
                     Line()
-                    ValueRow(L.t("Title", "Judul"), cfg.title.ifBlank { L.t("Automatic", "Otomatis") }) { dialog = "title" }
+                    ValueRow(L.s(R.string.title), cfg.title.ifBlank { L.s(R.string.automatic) }) { dialog = "title" }
                 }
-                Header(L.t("Show on widget", "Tampilkan di widget"))
+                Header(L.s(R.string.show_on_widget))
                 Group {
-                    SwitchRow(L.t("Donut chart", "Diagram donat"), cfg.showDonut) { cfg = cfg.copy(showDonut = it) }
+                    SwitchRow(L.s(R.string.donut_chart), cfg.showDonut) { cfg = cfg.copy(showDonut = it) }
                     Line()
-                    SwitchRow(L.t("Top apps", "Aplikasi teratas"), cfg.showApps) { cfg = cfg.copy(showApps = it) }
-                    if (cfg.showApps) Pad { StepSlider(L.t("Number of apps", "Jumlah aplikasi"), "${cfg.appCount}", cfg.appCount, 1..5, 3) { cfg = cfg.copy(appCount = it) } }
+                    SwitchRow(L.s(R.string.top_apps), cfg.showApps) { cfg = cfg.copy(showApps = it) }
+                    if (cfg.showApps) Pad { StepSlider(L.s(R.string.number_of_apps), "${cfg.appCount}", cfg.appCount, 1..5, 3) { cfg = cfg.copy(appCount = it) } }
                     Line()
-                    SwitchRow(L.t("Wi-Fi / mobile breakdown", "Rincian Wi-Fi / seluler"), cfg.showSplit) { cfg = cfg.copy(showSplit = it) }
+                    SwitchRow(L.s(R.string.wi_fi_mobile_breakdown), cfg.showSplit) { cfg = cfg.copy(showSplit = it) }
                     Line()
-                    SwitchRow(L.t("Upload / download", "Unggah / unduh"), cfg.showUpDown) { cfg = cfg.copy(showUpDown = it) }
+                    SwitchRow(L.s(R.string.upload_download), cfg.showUpDown) { cfg = cfg.copy(showUpDown = it) }
                     Line()
-                    SwitchRow(L.t("Refresh button", "Tombol refresh"), cfg.showRefresh) { cfg = cfg.copy(showRefresh = it) }
+                    SwitchRow(L.s(R.string.refresh_button), cfg.showRefresh) { cfg = cfg.copy(showRefresh = it) }
                 }
-                Hint(L.t("Small sizes always show total, Wi-Fi and mobile data.", "Ukuran kecil selalu menampilkan total, Wi-Fi, dan data seluler."))
+                Hint(L.s(R.string.small_sizes_always_show_total))
                 Spacer(Modifier.height(110.dp))
             }
 
@@ -340,29 +337,29 @@ class WidgetConfigActivity : ComponentActivity() {
                     .background(if (isSystemInDarkTheme()) cs.surfaceVariant else cs.surface).height(56.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                PillButton(L.t("Cancel", "Batal"), cs.onSurface) { finish() }
+                PillButton(L.s(R.string.cancel), cs.onSurface) { finish() }
                 Box(Modifier.width(1.dp).height(22.dp).background(cs.outlineVariant))
-                PillButton(L.t("Save", "Simpan"), cs.primary) { save(cfg) }
+                PillButton(L.s(R.string.save), cs.primary) { save(cfg) }
             }
         }
 
         when (dialog) {
             "period" -> {
                 val ps = Period.entries.filter { it != Period.CUSTOM }
-                Choice(L.t("Period", "Periode"), ps.map { it.label }, ps.indexOf(cfg.period), { dialog = null }) { cfg = cfg.copy(period = ps[it]) }
+                Choice(L.s(R.string.period), ps.map { it.label }, ps.indexOf(cfg.period), { dialog = null }) { cfg = cfg.copy(period = ps[it]) }
             }
-            "net" -> Choice(L.t("Network", "Jaringan"), Net.entries.map { it.label }, cfg.net.ordinal, { dialog = null }) { cfg = cfg.copy(net = Net.entries[it]) }
+            "net" -> Choice(L.s(R.string.network), Net.entries.map { it.label }, cfg.net.ordinal, { dialog = null }) { cfg = cfg.copy(net = Net.entries[it]) }
             "title" -> {
                 var t by remember { mutableStateOf(cfg.title) }
                 AlertDialog(
                     onDismissRequest = { dialog = null },
-                    title = { Text(L.t("Title", "Judul")) },
+                    title = { Text(L.s(R.string.title)) },
                     text = {
                         OutlinedTextField(t, { t = it.take(40) }, Modifier.fillMaxWidth(), singleLine = true,
-                            label = { Text(L.t("Leave blank for automatic", "Kosongkan untuk otomatis")) })
+                            label = { Text(L.s(R.string.leave_blank_for_automatic)) })
                     },
-                    confirmButton = { TextButton({ cfg = cfg.copy(title = t.trim()); dialog = null }) { Text(L.t("Done", "Selesai")) } },
-                    dismissButton = { TextButton({ dialog = null }) { Text(L.t("Cancel", "Batal")) } },
+                    confirmButton = { TextButton({ cfg = cfg.copy(title = t.trim()); dialog = null }) { Text(L.s(R.string.done)) } },
+                    dismissButton = { TextButton({ dialog = null }) { Text(L.s(R.string.cancel)) } },
                 )
             }
         }
@@ -535,7 +532,7 @@ private fun Choice(title: String, options: List<String>, selected: Int, dismiss:
                 }
             }
         },
-        confirmButton = { TextButton(dismiss) { Text(L.t("Cancel", "Batal")) } },
+        confirmButton = { TextButton(dismiss) { Text(L.s(R.string.cancel)) } },
     )
 }
 

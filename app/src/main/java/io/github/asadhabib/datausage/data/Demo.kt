@@ -1,5 +1,6 @@
 package io.github.asadhabib.datausage.data
 
+import io.github.asadhabib.datausage.R
 import android.content.Context
 import android.graphics.BitmapFactory
 import android.graphics.drawable.BitmapDrawable
@@ -106,8 +107,8 @@ object Demo {
     fun ssids(r: Range): List<SsidUsage> {
         val wifi = bytes(ConnectivityManager.TYPE_WIFI, r.start, r.end)
         return listOf(
-            L.t("Home_5G", "Rumah_5G") to .64, L.t("Office-Staff", "Kantor-Staf") to .21,
-            L.t("Coffee Shop Free WiFi", "WiFi Gratis Kafe") to .10, L.t("Airport Free WiFi", "WiFi Bandara") to .05,
+            L.s(R.string.home_5g) to .64, L.s(R.string.office_staff) to .21,
+            L.s(R.string.coffee_shop_free_wifi) to .10, L.s(R.string.airport_free_wifi) to .05,
         )
             .map { SsidUsage(it.first, (wifi * it.second).toLong()) }
             .filter { it.bytes > 0 }

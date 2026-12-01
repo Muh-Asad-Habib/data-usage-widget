@@ -20,8 +20,8 @@ android {
         applicationId = "io.github.asadhabib.datausage"
         minSdk = 26
         targetSdk = 36
-        versionCode = 10
-        versionName = "1.2.7"
+        versionCode = 11
+        versionName = "1.3.0"
     }
 
     signingConfigs {
@@ -51,6 +51,9 @@ android {
     }
 
     buildFeatures { compose = true; buildConfig = true }
+    lint {
+        error += listOf("MissingTranslation", "StringFormatInvalid", "StringFormatCount", "ExtraTranslation")
+    }
 
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
 }

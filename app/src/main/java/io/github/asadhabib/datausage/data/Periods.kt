@@ -1,18 +1,20 @@
 package io.github.asadhabib.datausage.data
 
+import android.text.format.DateFormat
+import io.github.asadhabib.datausage.R
 import java.time.LocalDate
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-enum class Period(private val en: String, private val idn: String) {
-    TODAY("Today", "Hari ini"),
-    YESTERDAY("Yesterday", "Kemarin"),
-    LAST_7("Last 7 days", "7 hari"),
-    THIS_MONTH("This month", "Bulan ini"),
-    LAST_MONTH("Last month", "Bulan lalu"),
-    CUSTOM("Custom", "Rentang");
-    val label get() = L.t(en, idn)
+enum class Period(@androidx.annotation.StringRes private val res: Int) {
+    TODAY(R.string.today),
+    YESTERDAY(R.string.yesterday),
+    LAST_7(R.string.last_7_days),
+    THIS_MONTH(R.string.this_month),
+    LAST_MONTH(R.string.last_month),
+    CUSTOM(R.string.period_custom);
+    val label get() = L.s(res)
 }
 
 data class Range(val start: Long, val end: Long)
@@ -41,8 +43,12 @@ object Periods {
         }
     }
 
-    private val dm get() = DateTimeFormatter.ofPattern("d MMM", locale)
-    private val my get() = DateTimeFormatter.ofPattern("MMMM yyyy", locale)
+    /** Locale-correct pattern for the given skeleton (e.g. "dMMM" → "MMM d" in en, "M月d日" in zh). */
+    fun fmt(skeleton: String): DateTimeFormatter =
+        DateTimeFormatter.ofPattern(DateFormat.getBestDateTimePattern(locale, skeleton), locale)
+
+    private val dm get() = fmt("dMMM")
+    private val my get() = fmt("MMMMyyyy")
 
     fun describe(p: Period, r: Range): String {
         val s = java.time.Instant.ofEpochMilli(r.start).atZone(zone).toLocalDate()

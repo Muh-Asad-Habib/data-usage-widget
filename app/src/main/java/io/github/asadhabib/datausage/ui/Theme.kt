@@ -27,6 +27,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
@@ -141,4 +143,11 @@ fun AppIcon(pkg: String?, size: Dp = 40.dp, fallback: Color = OtherColor) {
     else Box(Modifier.size(size).clip(CircleShape).background(fallback.copy(alpha = .25f)), contentAlignment = Alignment.Center) {
         Box(Modifier.size(size * .35f).clip(CircleShape).background(fallback))
     }
+}
+
+/** Canvas charts don't follow RTL automatically; flip them so bars line up with the mirrored labels. */
+fun Modifier.mirrorRtl(): Modifier = drawWithContent {
+    if (layoutDirection == androidx.compose.ui.unit.LayoutDirection.Rtl) {
+        scale(-1f, 1f) { this@drawWithContent.drawContent() }
+    } else drawContent()
 }

@@ -1,20 +1,28 @@
 package io.github.asadhabib.datausage.data
 
+import io.github.asadhabib.datausage.R
 import android.app.usage.NetworkStats
 import android.content.Context
 import android.graphics.drawable.Drawable
 
 object AppNames {
     private val cache = HashMap<Int, Pair<String, String?>>()
+    private var cacheLocale: String? = null
 
     @Synchronized
-    fun resolve(ctx: Context, uid: Int): Pair<String, String?> = cache.getOrPut(uid) {
+    fun resolve(ctx: Context, uid: Int): Pair<String, String?> {
+        val tag = ctx.resources.configuration.locales.toLanguageTags()
+        if (tag != cacheLocale) { cache.clear(); cacheLocale = tag }
+        return cache.getOrPut(uid) { load(ctx, uid) }
+    }
+
+    private fun load(ctx: Context, uid: Int): Pair<String, String?> {
         val pm = ctx.packageManager
-        when (uid) {
-            NetworkStats.Bucket.UID_REMOVED -> L.t("Removed apps", "Aplikasi yang sudah dihapus") to null
-            NetworkStats.Bucket.UID_TETHERING -> "Hotspot & tethering" to null
-            0 -> L.t("System (root)", "Sistem (root)") to null
-            1000 -> L.t("Android System", "Sistem Android") to "android"
+        return when (uid) {
+            NetworkStats.Bucket.UID_REMOVED -> L.s(R.string.removed_apps) to null
+            NetworkStats.Bucket.UID_TETHERING -> L.s(R.string.hotspot_tethering) to null
+            0 -> L.s(R.string.system_root) to null
+            1000 -> L.s(R.string.android_system) to "android"
             else -> {
                 val pkgs = pm.getPackagesForUid(uid).orEmpty()
                 val main = pkgs.firstOrNull { p ->
@@ -34,20 +42,20 @@ object AppNames {
 
     /** Android reserved UIDs (AOSP android_filesystem_config.h) that have no package. */
     private fun system(uid: Int): String? = when (uid) {
-        1001 -> L.t("Phone service", "Layanan telepon")
+        1001 -> L.s(R.string.phone_service)
         1002 -> "Bluetooth"
-        1010 -> L.t("Wi-Fi service", "Layanan Wi-Fi")
-        1013 -> L.t("Media server", "Server media")
+        1010 -> L.s(R.string.wi_fi_service)
+        1013 -> L.s(R.string.media_server)
         1016 -> "VPN"
-        1019, 1031 -> L.t("DRM (protected media)", "DRM (media terlindungi)")
-        1020 -> L.t("Network discovery (mDNS)", "Penemuan jaringan (mDNS)")
+        1019, 1031 -> L.s(R.string.drm_protected_media)
+        1020 -> L.s(R.string.network_discovery_mdns)
         1021 -> "GPS"
-        1029 -> L.t("Mobile network (CLAT)", "Jaringan seluler (CLAT)")
-        1051, 1052 -> L.t("DNS resolver", "Resolver DNS")
-        1061 -> L.t("System updates (OTA)", "Pembaruan sistem (OTA)")
-        1066 -> L.t("Statistics service", "Layanan statistik")
-        1073 -> L.t("Network stack", "Stack jaringan")
-        else -> if (uid in 1001..9999) L.t("System service", "Layanan sistem") + " ($uid)" else null
+        1029 -> L.s(R.string.mobile_network_clat)
+        1051, 1052 -> L.s(R.string.dns_resolver)
+        1061 -> L.s(R.string.system_updates_ota)
+        1066 -> L.s(R.string.statistics_service)
+        1073 -> L.s(R.string.network_stack)
+        else -> if (uid in 1001..9999) L.s(R.string.system_service_uid, uid) else null
     }
 
     fun icon(ctx: Context, pkg: String?): Drawable? = try {

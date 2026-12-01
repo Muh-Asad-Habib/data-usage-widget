@@ -76,9 +76,9 @@ private fun monday(d: LocalDate) = d.with(TemporalAdjusters.previousOrSame(DayOf
 internal fun dayLabel(d: LocalDate): String {
     val today = LocalDate.now(Periods.zone)
     return when (d) {
-        today -> L.t("Today", "Hari ini")
-        today.minusDays(1) -> L.t("Yesterday", "Kemarin")
-        else -> DateTimeFormatter.ofPattern(if (d.year == today.year) "EEEE, d MMMM" else "d MMMM yyyy", Periods.locale)
+        today -> L.s(R.string.today)
+        today.minusDays(1) -> L.s(R.string.yesterday)
+        else -> Periods.fmt(if (d.year == today.year) "EEEEdMMMM" else "dMMMMyyyy")
             .format(d).replaceFirstChar { it.uppercase() }
     }
 }
@@ -110,7 +110,7 @@ private fun RangePicker(onDismiss: () -> Unit, onPick: (LocalDate, LocalDate) ->
                 onPick(d(s), d(st.selectedEndDateMillis ?: s))
             }, enabled = st.selectedStartDateMillis != null) { Text("OK") }
         },
-        dismissButton = { TextButton(onDismiss) { Text(L.t("Cancel", "Batal")) } },
+        dismissButton = { TextButton(onDismiss) { Text(L.s(R.string.cancel)) } },
     ) { DateRangePicker(st, Modifier.weight(1f)) }
 }
 
@@ -140,10 +140,10 @@ fun DashboardScreen(vm: MainViewModel) {
     var picker by remember { mutableStateOf(false) }
     if (picker) RangePicker({ picker = false }) { s, e ->
         picker = false
-        val title = if (s == e) dayLabel(s) else "${DateTimeFormatter.ofPattern("d MMM", Periods.locale).format(s)} – ${DateTimeFormatter.ofPattern("d MMM yyyy", Periods.locale).format(e)}"
+        val title = if (s == e) dayLabel(s) else "${Periods.fmt("dMMM").format(s)} – ${Periods.fmt("dMMMyyyy").format(e)}"
         vm.openSpan(title, Range(Periods.startOf(s), minOf(Periods.startOf(e.plusDays(1)), System.currentTimeMillis())))
     }
-    Page(L.t("Dashboard", "Dasbor"), onBack = { vm.back() }) {
+    Page(L.s(R.string.dashboard), onBack = { vm.back() }) {
         stickyHeader { DateStrip(day) { vm.selectDay(it) } }
         item { Text(label, Modifier.padding(start = 6.dp, top = 6.dp), fontSize = 15.sp, color = MaterialTheme.colorScheme.onSurfaceVariant) }
         if (week == null) {
@@ -151,17 +151,17 @@ fun DashboardScreen(vm: MainViewModel) {
             return@Page
         }
         val open = { net: Net, title: String -> vm.open(Screen.Apps("$title · $label", week.days[idx], net)) }
-        item { UsageCard(L.t("Total", "Total"), Net.ALL, week.days, idx, last, { vm.selectDay(week.start.plusDays(it.toLong())) }, open) }
+        item { UsageCard(L.s(R.string.total), Net.ALL, week.days, idx, last, { vm.selectDay(week.start.plusDays(it.toLong())) }, open) }
         item { UsageCard("Wi-Fi", Net.WIFI, week.days, idx, last, { vm.selectDay(week.start.plusDays(it.toLong())) }, open) }
-        item { UsageCard(L.t("Mobile data", "Data seluler"), Net.MOBILE, week.days, idx, last, { vm.selectDay(week.start.plusDays(it.toLong())) }, open) }
+        item { UsageCard(L.s(R.string.mobile_data), Net.MOBILE, week.days, idx, last, { vm.selectDay(week.start.plusDays(it.toLong())) }, open) }
         if (vm.totals.isNotEmpty()) item {
             SCard {
-                Text(L.t("Totals", "Ringkasan"), fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
+                Text(L.s(R.string.totals), fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
                 Spacer(Modifier.height(6.dp))
                 vm.totals.forEach { (p, v) ->
                     SpanRow(p.label, Fmt.bytes(v)) { vm.openSpan(p.label, Periods.range(p)) }
                 }
-                SpanRow(L.t("Pick dates", "Pilih tanggal"), null) { picker = true }
+                SpanRow(L.s(R.string.pick_dates), null) { picker = true }
             }
         }
     }
@@ -220,10 +220,10 @@ private fun UsageCard(
         Spacer(Modifier.height(10.dp))
         top.forEachIndexed { i, a -> Legend(ChartColors[i], a.label, Fmt.bytes(a.of(net).total)) }
         val rest = total - top.sumOf { it.of(net).total }
-        if (rest > 0) Legend(OtherColor, L.t("Other", "Lainnya"), Fmt.bytes(rest))
-        if (top.isEmpty()) Text(L.t("No usage on this day.", "Tidak ada pemakaian di hari ini."), fontSize = 13.sp, color = cs.onSurfaceVariant)
+        if (rest > 0) Legend(OtherColor, L.s(R.string.other), Fmt.bytes(rest))
+        if (top.isEmpty()) Text(L.s(R.string.no_usage_on_this_day), fontSize = 13.sp, color = cs.onSurfaceVariant)
         else Text(
-            L.t("See all", "Lihat semua"),
+            L.s(R.string.see_all),
             Modifier.fillMaxWidth().padding(top = 8.dp).clip(RoundedCornerShape(50)).clickable { onSeeAll(net, title) }.padding(vertical = 12.dp),
             color = cs.primary, fontWeight = FontWeight.Medium, textAlign = TextAlign.Center,
         )
@@ -236,9 +236,13 @@ private fun StackedWeek(days: List<UsageSummary>, net: Net, uids: List<Int>, idx
     val totals = days.map { it.of(net).total }
     val max = (totals.maxOrNull() ?: 0L).coerceAtLeast(1)
     val track = cs.surfaceVariant
+    val rtl = androidx.compose.ui.platform.LocalLayoutDirection.current == androidx.compose.ui.unit.LayoutDirection.Rtl
     Canvas(
-        Modifier.fillMaxWidth().height(120.dp).pointerInput(days) {
-            detectTapGestures { o -> onDay((o.x / (size.width / 7f)).toInt().coerceIn(0, last)) }
+        Modifier.fillMaxWidth().height(120.dp).mirrorRtl().pointerInput(days, rtl) {
+            detectTapGestures { o ->
+                val x = if (rtl) size.width - o.x else o.x
+                onDay((x / (size.width / 7f)).toInt().coerceIn(0, last))
+            }
         },
     ) {
         val slot = size.width / 7

@@ -4,11 +4,11 @@ import java.text.DecimalFormat
 import java.text.DecimalFormatSymbols
 
 object Fmt {
-    private val sym = DecimalFormatSymbols(Periods.locale)
-    private val one = DecimalFormat("0.#", sym)
-    private val two = DecimalFormat("0.##", sym)
+    private val sym get() = DecimalFormatSymbols(Periods.locale)
+    private val one get() = DecimalFormat("0.#", sym)
+    private val two get() = DecimalFormat("0.##", sym)
 
-    private val rtl = android.text.TextUtils.getLayoutDirectionFromLocale(Periods.locale) ==
+    private val rtl get() = android.text.TextUtils.getLayoutDirectionFromLocale(Periods.locale) ==
         android.view.View.LAYOUT_DIRECTION_RTL
 
     // In RTL locales keep "41.2 MB" in LTR order (otherwise shown as "MB 41.2").
@@ -27,5 +27,6 @@ object Fmt {
         }
     }
 
-    fun percent(part: Long, total: Long) = if (total <= 0) "0%" else "${(part * 100 / total)}%"
+    fun percent(part: Long, total: Long): String =
+        java.text.NumberFormat.getPercentInstance(Periods.locale).format(if (total <= 0) 0.0 else (part * 100 / total) / 100.0)
 }

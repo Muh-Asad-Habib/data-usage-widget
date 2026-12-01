@@ -1,8 +1,10 @@
 package io.github.asadhabib.datausage.data
 
-enum class Net(private val en: String, private val idn: String) {
-    ALL("All", "Semua"), WIFI("Wi-Fi", "Wi-Fi"), MOBILE("Mobile data", "Data seluler");
-    val label get() = L.t(en, idn)
+import io.github.asadhabib.datausage.R
+
+enum class Net(@androidx.annotation.StringRes private val res: Int) {
+    ALL(R.string.net_all), WIFI(R.string.wifi), MOBILE(R.string.mobile_data);
+    val label get() = L.s(res)
 }
 
 data class Traffic(val rx: Long = 0, val tx: Long = 0) {

@@ -132,8 +132,8 @@ object WidgetRenderer {
         val s = data.summary
         if (s == null) {
             v.setTextViewText(R.id.total, "—")
-            v.setTextViewText(R.id.wifi_val, L.t("Grant access", "Beri izin"))
-            v.setTextViewText(R.id.cell_val, L.t("in the app", "di aplikasi"))
+            v.setTextViewText(R.id.wifi_val, L.s(R.string.grant_access))
+            v.setTextViewText(R.id.cell_val, L.s(R.string.in_the_app))
             if (!strip) v.setViewVisibility(R.id.bar, View.GONE)
         } else {
             v.setTextViewText(R.id.total, Fmt.bytes(s.all.total))
@@ -163,6 +163,8 @@ object WidgetRenderer {
         if (sum <= 0) {
             p.color = (textColor and 0x00FFFFFF) or (0x26 shl 24); c.drawRect(all, p); return bmp
         }
+        val rtl = android.text.TextUtils.getLayoutDirectionFromLocale(io.github.asadhabib.datausage.data.Periods.locale) == View.LAYOUT_DIRECTION_RTL
+        if (rtl) c.scale(-1f, 1f, w / 2f, h / 2f)
         val split = w * (wifi.toFloat() / sum)
         p.color = WIFI_COLOR; c.drawRect(0f, 0f, split, h.toFloat(), p)
         p.color = CELL_COLOR; c.drawRect(split, 0f, w.toFloat(), h.toFloat(), p)
@@ -188,7 +190,7 @@ object WidgetRenderer {
         val s = data.summary
         if (s == null) {
             v.setTextViewText(R.id.total, "—")
-            v.setTextViewText(R.id.split, L.t("Open the app to grant usage access", "Buka aplikasi untuk memberi izin akses penggunaan"))
+            v.setTextViewText(R.id.split, L.s(R.string.open_the_app_to_grant))
             v.setViewVisibility(R.id.split, View.VISIBLE)
             v.setViewVisibility(R.id.apps, View.GONE)
             v.setViewVisibility(R.id.donut, View.GONE)
@@ -196,7 +198,7 @@ object WidgetRenderer {
             val t = s.of(net)
             v.setTextViewText(R.id.total, Fmt.bytes(t.total))
             val parts = buildList {
-                if (cfg.showSplit && net == Net.ALL) add("Wi-Fi ${Fmt.bytes(s.wifi.total)} · Data ${Fmt.bytes(s.mobile.total)}")
+                if (cfg.showSplit && net == Net.ALL) add("Wi-Fi ${Fmt.bytes(s.wifi.total)} · ${L.s(R.string.mobile)} ${Fmt.bytes(s.mobile.total)}")
                 if (cfg.showUpDown) add("↑ ${Fmt.bytes(t.tx)}  ↓ ${Fmt.bytes(t.rx)}")
             }
             v.setTextViewText(R.id.split, parts.joinToString("\n"))
