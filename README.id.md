@@ -8,21 +8,28 @@
 
 **Lihat ke mana setiap megabyte pergi.** Pemakaian Wi-Fi dan data seluler per aplikasi dan per jaringan Wi-Fi, langsung di layar utama.
 
-[![Rilis](https://img.shields.io/badge/Rilis-v1.2.7-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
+[![Rilis](https://img.shields.io/badge/Rilis-v1.3.0-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
 [![Unduhan](https://img.shields.io/github/downloads/Muh-Asad-Habib/data-usage-widget/total?style=flat-square&color=2F6BFF&label=Unduhan&cacheSeconds=3600)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-34A853?style=flat-square&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Tanpa internet](https://img.shields.io/badge/Izin-Tanpa%20internet-111827?style=flat-square)
 [![Lisensi: MIT](https://img.shields.io/badge/Lisensi-MIT-6B7280?style=flat-square)](LICENSE)
 
-<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.7/DataWatch-v1.2.7.apk"><img src="https://img.shields.io/badge/Unduh%20APK-v1.2.7%20%C2%B7%201.4%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Unduh APK" height="44"></a>
+<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.3.0/DataWatch-v1.3.0.apk"><img src="https://img.shields.io/badge/Unduh%20APK-v1.3.0%20%C2%B7%202.0%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Unduh APK" height="44"></a>
 
 <sub>Ada juga untuk komputer: <a href="https://github.com/Muh-Asad-Habib/data-watch-desktop/blob/main/README.id.md">Data Watch Desktop</a> untuk Windows, Linux, dan macOS.</sub>
 </div>
 
 ---
 
-## Yang baru di v1.2.7
+## Yang baru di v1.3.0
+
+- **Baru:** mengikuti bahasa HP, tersedia 79 bahasa termasuk Arab, Persia, Ibrani, Urdu, Mandarin, Jepang, Korea, Hindi, dan Thai
+- **Baru:** tata letak kanan-ke-kiri penuh untuk Arab, Persia, Ibrani, dan Urdu, termasuk grafik dan bar widget
+- **Ditingkatkan:** tanggal, angka, dan persen mengikuti format bahasa, termasuk angka lokal
+- **Diperbaiki:** nama aplikasi langsung berganti saat bahasa diubah
+
+### v1.2.7
 
 - **Diperbaiki:** teks bertumpuk atau terpotong saat ukuran huruf sistem diperbesar
 - **Diperbaiki:** teks widget terpotong pada huruf besar; judul widget kini mengecil otomatis agar jam tidak terpotong
@@ -30,10 +37,6 @@
 - **Diperbaiki:** urutan angka dan satuan terbalik pada bahasa kanan-ke-kiri seperti Arab
 - Layar izin kini diterjemahkan ke semua bahasa yang didukung
 
-### v1.2.6
-
-- **Diperbaiki:** terhubung ke beberapa jaringan Wi-Fi saat aplikasi tertutup tercatat sebagai satu SSID. Wi-Fi kini dicek setiap 15 menit di latar belakang
-- Jika Android menyembunyikan nama jaringan, jaringan dicatat sebagai **Wi-Fi tanpa nama**, bukan masuk ke SSID sebelumnya. Izinkan Lokasi **Sepanjang waktu** agar nama tetap tercatat saat aplikasi tertutup
 
 [Riwayat perubahan lengkap](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 
@@ -108,10 +111,11 @@ Aplikasi yang mengirim data di latar belakang ditandai, petunjuk berguna saat me
 - Transparansi, efek blur, dan sudut membulat
 
 ### Ringan, cepat, dan privat
-- Sekitar 1,4 MB, tanpa layanan latar belakang yang memakan RAM
+- Sekitar 2 MB, tanpa layanan latar belakang yang memakan RAM
 - **Tanpa izin internet**: tidak ada data yang keluar dari HP Anda
 - Tidak ikut cadangan cloud dan transfer perangkat; riwayat Wi-Fi disimpan 90 hari lalu dihapus otomatis
-- Tema terang dan gelap, mengikuti bahasa sistem
+- Tema terang dan gelap
+- 79 bahasa dengan dukungan kanan-ke-kiri penuh, mengikuti bahasa sistem
 
 </td>
 <td width="45%" align="center">
@@ -122,7 +126,7 @@ Aplikasi yang mengirim data di latar belakang ditandai, petunjuk berguna saat me
 
 ## Instalasi
 
-1. [Unduh APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.7/DataWatch-v1.2.7.apk) lalu buka (izinkan "Instal aplikasi tidak dikenal").
+1. [Unduh APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.3.0/DataWatch-v1.3.0.apk) lalu buka (izinkan "Instal aplikasi tidak dikenal").
 2. Buka **Data Watch** dan berikan **Akses penggunaan**.
 3. Opsional: izinkan **Lokasi** untuk menampilkan nama Wi-Fi (Android memerlukannya untuk membaca SSID). Pilih **Sepanjang waktu** agar nama tetap tercatat saat aplikasi tertutup.
 4. Tekan lama layar utama, ketuk **Widget**, lalu tambahkan **Data Watch**.

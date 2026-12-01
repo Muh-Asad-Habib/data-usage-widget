@@ -8,21 +8,28 @@
 
 **See where every megabyte goes.** Wi-Fi and mobile data usage per app and per Wi-Fi network, right on your home screen.
 
-[![Release](https://img.shields.io/badge/Release-v1.2.7-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.3.0-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Muh-Asad-Habib/data-usage-widget/total?style=flat-square&color=2F6BFF&label=Downloads&cacheSeconds=3600)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-34A853?style=flat-square&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![No internet](https://img.shields.io/badge/Permission-No%20internet-111827?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6B7280?style=flat-square)](LICENSE)
 
-<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.7/DataWatch-v1.2.7.apk"><img src="https://img.shields.io/badge/Download%20APK-v1.2.7%20%C2%B7%201.4%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="44"></a>
+<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.3.0/DataWatch-v1.3.0.apk"><img src="https://img.shields.io/badge/Download%20APK-v1.3.0%20%C2%B7%202.0%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="44"></a>
 
 <sub>Also on your computer: <a href="https://github.com/Muh-Asad-Habib/data-watch-desktop">Data Watch Desktop</a> for Windows, Linux and macOS.</sub>
 </div>
 
 ---
 
-## What's new in v1.2.7
+## What's new in v1.3.0
+
+- **New:** follows your phone's language, with 79 languages available, including Arabic, Persian, Hebrew, Urdu, Chinese, Japanese, Korean, Hindi and Thai
+- **New:** full right-to-left layout for Arabic, Persian, Hebrew and Urdu, including charts and the widget bar
+- **Improved:** dates, numbers and percentages use your language's format, including local digits
+- **Fixed:** app names update right away when you change the language
+
+### v1.2.7
 
 - **Fixed:** text overlapping or getting cut off when the system font size is set large
 - **Fixed:** widget text clipped at large font sizes; the widget title now shrinks to fit so the time is not cut off
@@ -30,10 +37,6 @@
 - **Fixed:** numbers and units shown in the wrong order in right-to-left languages such as Arabic
 - The permission screen is now translated into every supported language
 
-### v1.2.6
-
-- **Fixed:** connecting to several Wi-Fi networks while the app was closed was recorded as a single SSID. Wi-Fi is now checked every 15 minutes in the background
-- If Android hides a network's name, it is listed as **Unknown Wi-Fi** instead of being counted under the previous SSID. Allow Location **All the time** to record names while the app is closed
 [Full changelog](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 
 ## Why Data Watch?
@@ -107,10 +110,11 @@ Apps that send data in the background are highlighted, a useful hint when checki
 - Transparency, frosted blur and corner radius
 
 ### Light, fast and private
-- About 1.4 MB, no background services eating RAM
+- About 2 MB, no background services eating RAM
 - **No internet permission**: nothing ever leaves your phone
 - Excluded from cloud backup and device transfer; Wi-Fi history is kept for 90 days, then removed automatically
-- Light and dark theme, follows the system language
+- Light and dark theme
+- 79 languages with full right-to-left support, follows the system language
 
 </td>
 <td width="45%" align="center">
@@ -121,7 +125,7 @@ Apps that send data in the background are highlighted, a useful hint when checki
 
 ## Install
 
-1. [Download the APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.2.7/DataWatch-v1.2.7.apk) and open it (allow "Install unknown apps").
+1. [Download the APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.3.0/DataWatch-v1.3.0.apk) and open it (allow "Install unknown apps").
 2. Open **Data Watch** and grant **Usage access**.
 3. Optional: allow **Location** to show Wi-Fi names (Android needs it to read the SSID). Choose **All the time** so names are also recorded while the app is closed.
 4. Long-press your home screen, tap **Widgets** and add **Data Watch**.
