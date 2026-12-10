@@ -37,12 +37,11 @@
 - **Diperbaiki:** urutan angka dan satuan terbalik pada bahasa kanan-ke-kiri seperti Arab
 - Layar izin kini diterjemahkan ke semua bahasa yang didukung
 
-
 [Riwayat perubahan lengkap](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 
 ## Kenapa Data Watch?
 
-Android sebenarnya sudah mencatat pemakaian data, tetapi letaknya jauh di dalam Setelan dan tidak ada widgetnya. Data Watch menampilkan angka itu ke depan: berapa yang terpakai hari ini, aplikasi mana yang memakainya, di jaringan Wi-Fi mana, dan aplikasi mana yang mengunggah data saat tidak sedang Anda pakai.
+Android sebenarnya sudah mencatat pemakaian data, tetapi catatannya tersembunyi jauh di Setelan dan tidak punya widget. Data Watch menampilkan angka itu di tempat yang mudah dilihat: berapa yang terpakai hari ini, aplikasi apa yang memakainya, lewat Wi-Fi mana, dan aplikasi mana yang mengunggah data saat tidak sedang Anda buka.
 
 <table>
 <tr>
@@ -61,7 +60,7 @@ Setiap aplikasi dengan rincian Wi-Fi, seluler, dan unggahan, plus pemakaian tiap
 <td width="33%" valign="top">
 
 ### Deteksi unggahan diam-diam
-Aplikasi yang mengirim data di latar belakang ditandai, petunjuk berguna saat memeriksa spyware.
+Aplikasi yang mengirim data di latar belakang ditandai, sehingga berguna sebagai petunjuk saat memeriksa spyware.
 
 </td>
 </tr>
@@ -93,7 +92,7 @@ Aplikasi yang mengirim data di latar belakang ditandai, petunjuk berguna saat me
 - Pemakaian per aplikasi dengan rincian latar depan dan latar belakang
 - Filter Semua, Wi-Fi, atau Data seluler
 - Pemakaian per jaringan Wi-Fi (SSID), dicatat di perangkat
-- Daftar unggahan latar belakang untuk menangkap aplikasi yang diam-diam mengirim data
+- Daftar unggahan latar belakang untuk menemukan aplikasi yang diam-diam mengirim data
 
 </td>
 <td width="45%" align="center">
@@ -150,7 +149,7 @@ Aplikasi yang mengirim data di latar belakang ditandai, petunjuk berguna saat me
 <details>
 <summary><b>Apakah ini bisa memberi tahu kalau saya sedang dimata-matai?</b></summary>
 
-Tidak bisa membuktikannya, tetapi memberi petunjuk kuat. Spyware harus mengirim data yang dikumpulkannya ke suatu tempat, jadi lihat bagian **Upload di latar belakang**: aplikasi yang jarang Anda buka tetapi banyak mengunggah di latar belakang patut diperiksa atau dihapus.
+Aplikasi ini tidak bisa membuktikannya, tetapi bisa memberi petunjuk kuat. Spyware harus mengirim data yang dikumpulkannya ke suatu tempat, jadi lihat bagian **Upload di latar belakang**: aplikasi yang jarang Anda buka tetapi banyak mengunggah di latar belakang patut diperiksa atau dihapus.
 </details>
 
 <details>
@@ -162,19 +161,19 @@ Dari statistik jaringan bawaan Android (sumber yang sama dengan Setelan > Koneks
 <details>
 <summary><b>Kenapa perlu izin Lokasi?</b></summary>
 
-Android hanya memperlihatkan nama Wi-Fi (SSID) ke aplikasi yang punya izin Lokasi. Izin ini opsional; fitur lain tetap berjalan tanpanya. Android menyembunyikan nama Wi-Fi dari aplikasi yang tertutup kecuali Lokasi diatur ke "Sepanjang waktu", jadi izinkan itu agar catatan lengkap (aplikasi mengecek Wi-Fi setiap 15 menit). Nama Wi-Fi tetap di perangkat dan dihapus otomatis setelah 90 hari. Jika Lokasi dimatikan, nama Wi-Fi disembunyikan (riwayat tetap disimpan dan muncul lagi saat diizinkan).
+Android hanya memperlihatkan nama Wi-Fi (SSID) ke aplikasi yang punya izin Lokasi. Izin ini opsional; fitur lain tetap berjalan tanpanya. Android menyembunyikan nama Wi-Fi dari aplikasi yang sedang tertutup kecuali Lokasi diatur ke "Sepanjang waktu", jadi pilih opsi itu agar catatannya lengkap (aplikasi mengecek Wi-Fi setiap 15 menit). Nama Wi-Fi hanya disimpan di perangkat dan dihapus otomatis setelah 90 hari. Jika Lokasi dimatikan, nama Wi-Fi disembunyikan, tetapi riwayatnya tetap disimpan dan muncul lagi setelah izin diberikan.
 </details>
 
 <details>
 <summary><b>Apakah data saya dicadangkan atau dibagikan?</b></summary>
 
-Tidak. Data Watch tidak punya izin internet, dan datanya (riwayat Wi-Fi, pengaturan widget, gambar) dikecualikan dari cadangan cloud Google dan transfer antarperangkat. Menghapus aplikasi akan menghapus semuanya.
+Tidak. Data Watch tidak punya izin internet, dan datanya (riwayat Wi-Fi, pengaturan widget, gambar) tidak ikut dicadangkan ke cloud Google maupun dipindahkan saat transfer antarperangkat. Semua data terhapus saat aplikasi di-uninstall.
 </details>
 
 <details>
 <summary><b>Apakah boros baterai?</b></summary>
 
-Tidak. Tidak ada layanan yang terus berjalan. Widget diperbarui sesuai jadwal dan saat Anda mengetuk segarkan. Dengan izin Lokasi, aplikasi mengecek nama Wi-Fi setiap 15 menit: hanya beberapa milidetik, tanpa GPS atau internet, dan Android menggabungkan atau menundanya saat HP diam atau dalam mode hemat baterai.
+Tidak. Tidak ada layanan yang terus berjalan. Widget diperbarui sesuai jadwal dan saat Anda mengetuk segarkan. Dengan izin Lokasi, aplikasi mengecek nama Wi-Fi setiap 15 menit. Pengecekan ini hanya butuh beberapa milidetik, tanpa GPS atau internet, dan Android menggabungkan atau menundanya saat HP diam atau dalam mode hemat baterai.
 </details>
 
 ## Build dari kode sumber
