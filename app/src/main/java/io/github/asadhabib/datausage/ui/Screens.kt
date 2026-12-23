@@ -740,6 +740,18 @@ fun WidgetsScreen(vm: MainViewModel) {
                         Text("+", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = MaterialTheme.colorScheme.primary)
                     }
                 }
+                Row(
+                    Modifier.fillMaxWidth().padding(top = 9.dp).clip(RoundedCornerShape(14.dp))
+                        .background(MaterialTheme.colorScheme.surfaceVariant)
+                        .clickable { addQuickTile(ctx) }.padding(horizontal = 14.dp, vertical = 12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Box(Modifier.widthIn(min = 44.dp).padding(end = 10.dp)) {
+                        Ico(R.drawable.ic_tile, MaterialTheme.colorScheme.onSurface, 20.dp)
+                    }
+                    Text(L.s(R.string.add_quick_tile), Modifier.weight(1f), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("+", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = MaterialTheme.colorScheme.primary)
+                }
             }
         }
         if (ids.isNotEmpty()) item { SectionTitle(L.s(R.string.active_widgets)) }
@@ -761,4 +773,16 @@ fun WidgetsScreen(vm: MainViewModel) {
             }
         }
     }
+}
+
+private fun addQuickTile(ctx: android.content.Context) {
+    if (Build.VERSION.SDK_INT >= 33) {
+        val sbm = ctx.getSystemService(android.app.StatusBarManager::class.java)
+        sbm.requestAddTileService(
+            ComponentName(ctx, io.github.asadhabib.datausage.widget.UsageTile::class.java),
+            ctx.getString(R.string.app_name),
+            android.graphics.drawable.Icon.createWithResource(ctx, R.drawable.ic_tile),
+            ctx.mainExecutor,
+        ) { }
+    } else android.widget.Toast.makeText(ctx, L.s(R.string.quick_tile_hint), android.widget.Toast.LENGTH_LONG).show()
 }

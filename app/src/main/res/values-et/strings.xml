@@ -147,4 +147,6 @@
     <string name="export_saved">CSV salvestati</string>
     <string name="export_failed">Faili ei õnnestunud salvestada</string>
     <string name="data_saver_on">Andmemahu säästja on sees. Rakendused ei pruugi taustal sünkroonida.</string>
+    <string name="add_quick_tile">Lisa kiirseadetesse</string>
+    <string name="quick_tile_hint">Avage kiirseaded, puudutage pliiatsit ja lohistage Data Watch sisse.</string>
 </resources>

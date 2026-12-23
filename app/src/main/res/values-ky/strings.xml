@@ -147,4 +147,6 @@
     <string name="export_saved">CSV сакталды</string>
     <string name="export_failed">Файл сакталган жок</string>
     <string name="data_saver_on">Трафикти үнөмдөө күйүк. Колдонмолор фондо шайкештелбей калышы мүмкүн.</string>
+    <string name="add_quick_tile">Ыкчам жөндөөлөргө кошуу</string>
+    <string name="quick_tile_hint">Ыкчам жөндөөлөрдү ачып, карандашты таптап, Data Watch\'ту сүйрөп келиңиз.</string>
 </resources>

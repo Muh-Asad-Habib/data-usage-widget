@@ -147,4 +147,6 @@
     <string name="export_saved">CSV сақталды</string>
     <string name="export_failed">Файлды сақтау мүмкін болмады</string>
     <string name="data_saver_on">Трафикті үнемдеу қосулы. Қолданбалар фондық режимде синхрондалмауы мүмкін.</string>
+    <string name="add_quick_tile">Жылдам параметрлерге қосу</string>
+    <string name="quick_tile_hint">Жылдам параметрлерді ашып, қарындашты түртіңіз де, Data Watch-ты сүйреп әкеліңіз.</string>
 </resources>

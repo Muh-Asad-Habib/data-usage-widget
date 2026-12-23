@@ -147,4 +147,6 @@
     <string name="export_saved">CSV je shranjen</string>
     <string name="export_failed">Datoteke ni bilo mogoče shraniti</string>
     <string name="data_saver_on">Varčevanje s podatki je vklopljeno. Aplikacije se morda ne bodo sinhronizirale v ozadju.</string>
+    <string name="add_quick_tile">Dodaj v hitre nastavitve</string>
+    <string name="quick_tile_hint">Odprite hitre nastavitve, dotaknite se svinčnika in povlecite Data Watch.</string>
 </resources>

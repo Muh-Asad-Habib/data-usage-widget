@@ -147,4 +147,6 @@
     <string name="export_saved">CSV salvat</string>
     <string name="export_failed">Fișierul nu a putut fi salvat</string>
     <string name="data_saver_on">Economizorul de date este activat. Este posibil ca aplicațiile să nu se sincronizeze în fundal.</string>
+    <string name="add_quick_tile">Adăugați în Setări rapide</string>
+    <string name="quick_tile_hint">Deschideți Setări rapide, atingeți creionul, apoi trageți Data Watch.</string>
 </resources>

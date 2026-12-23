@@ -147,4 +147,6 @@
     <string name="export_saved">CSV saqlandi</string>
     <string name="export_failed">Faylni saqlab bo\'lmadi</string>
     <string name="data_saver_on">Trafikni tejash yoqilgan. Ilovalar fonda sinxronlanmasligi mumkin.</string>
+    <string name="add_quick_tile">Tezkor sozlamalarga qo\'shish</string>
+    <string name="quick_tile_hint">Tezkor sozlamalarni oching, qalamni bosing va Data Watch\'ni sudrab kiriting.</string>
 </resources>

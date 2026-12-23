@@ -147,4 +147,6 @@
     <string name="export_saved">CSV je spremljen</string>
     <string name="export_failed">Datoteka se nije mogla spremiti</string>
     <string name="data_saver_on">Štednja podatkovnog prometa je uključena. Aplikacije se možda neće sinkronizirati u pozadini.</string>
+    <string name="add_quick_tile">Dodaj u Brze postavke</string>
+    <string name="quick_tile_hint">Otvorite Brze postavke, dodirnite olovku pa povucite Data Watch.</string>
 </resources>

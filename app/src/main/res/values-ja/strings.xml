@@ -147,4 +147,6 @@
     <string name="export_saved">CSV を保存しました</string>
     <string name="export_failed">ファイルを保存できませんでした</string>
     <string name="data_saver_on">データセーバーがオンです。アプリがバックグラウンドで同期されない場合があります。</string>
+    <string name="add_quick_tile">クイック設定に追加</string>
+    <string name="quick_tile_hint">クイック設定を開き、鉛筆アイコンをタップして Data Watch をドラッグします。</string>
 </resources>

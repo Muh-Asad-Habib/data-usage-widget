@@ -147,4 +147,6 @@
     <string name="export_saved">บันทึก CSV แล้ว</string>
     <string name="export_failed">บันทึกไฟล์ไม่ได้</string>
     <string name="data_saver_on">โปรแกรมประหยัดอินเทอร์เน็ตเปิดอยู่ แอปอาจไม่ซิงค์ในเบื้องหลัง</string>
+    <string name="add_quick_tile">เพิ่มในการตั้งค่าด่วน</string>
+    <string name="quick_tile_hint">เปิดการตั้งค่าด่วน แตะรูปดินสอ แล้วลาก Data Watch เข้าไป</string>
 </resources>

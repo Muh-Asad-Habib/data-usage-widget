@@ -147,4 +147,6 @@
     <string name="export_saved">CSV ذخیره شد</string>
     <string name="export_failed">فایل ذخیره نشد</string>
     <string name="data_saver_on">صرفه‌جویی داده روشن است. ممکن است برنامه‌ها در پس‌زمینه همگام‌سازی نشوند.</string>
+    <string name="add_quick_tile">افزودن به تنظیمات سریع</string>
+    <string name="quick_tile_hint">تنظیمات سریع را باز کنید، روی مداد ضربه بزنید، سپس Data Watch را بکشید.</string>
 </resources>

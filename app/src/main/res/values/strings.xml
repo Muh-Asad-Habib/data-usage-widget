@@ -149,4 +149,6 @@
     <string name="export_saved">CSV saved</string>
     <string name="export_failed">Couldn\'t save the file</string>
     <string name="data_saver_on">Data Saver is on. Apps may not sync in the background.</string>
+    <string name="add_quick_tile">Add to Quick Settings</string>
+    <string name="quick_tile_hint">Open Quick Settings, tap the pencil, then drag Data Watch in.</string>
 </resources>

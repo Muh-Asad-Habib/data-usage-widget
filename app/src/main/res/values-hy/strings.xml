@@ -147,4 +147,6 @@
     <string name="export_saved">CSV-ն պահվեց</string>
     <string name="export_failed">Չհաջողվեց պահել ֆայլը</string>
     <string name="data_saver_on">Թրաֆիկի տնտեսումը միացված է։ Հավելվածները կարող են ֆոնային ռեժիմում չհամաժամացվել։</string>
+    <string name="add_quick_tile">Ավելացնել Արագ կարգավորումներում</string>
+    <string name="quick_tile_hint">Բացեք Արագ կարգավորումները, հպեք մատիտին, ապա քաշեք Data Watch-ը։</string>
 </resources>

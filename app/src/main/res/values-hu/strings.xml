@@ -147,4 +147,6 @@
     <string name="export_saved">CSV mentve</string>
     <string name="export_failed">Nem sikerült menteni a fájlt</string>
     <string name="data_saver_on">Az Adatforgalom-csökkentő be van kapcsolva. Előfordulhat, hogy az alkalmazások nem szinkronizálnak a háttérben.</string>
+    <string name="add_quick_tile">Hozzáadás a Gyorsbeállításokhoz</string>
+    <string name="quick_tile_hint">Nyissa meg a Gyorsbeállításokat, koppintson a ceruzára, majd húzza be a Data Watch csempét.</string>
 </resources>

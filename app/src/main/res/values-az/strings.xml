@@ -147,4 +147,6 @@
     <string name="export_saved">CSV yadda saxlanıldı</string>
     <string name="export_failed">Faylı yadda saxlamaq olmadı</string>
     <string name="data_saver_on">Trafikə qənaət aktivdir. Tətbiqlər arxa fonda sinxronlaşmaya bilər.</string>
+    <string name="add_quick_tile">Sürətli Ayarlara əlavə edin</string>
+    <string name="quick_tile_hint">Sürətli Ayarları açın, karandaşa toxunun, sonra Data Watch-u daxil sürüşdürün.</string>
 </resources>

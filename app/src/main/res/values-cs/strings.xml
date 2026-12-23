@@ -147,4 +147,6 @@
     <string name="export_saved">CSV uloženo</string>
     <string name="export_failed">Soubor se nepodařilo uložit</string>
     <string name="data_saver_on">Spořič dat je zapnutý. Aplikace se nemusí synchronizovat na pozadí.</string>
+    <string name="add_quick_tile">Přidat do Rychlého nastavení</string>
+    <string name="quick_tile_hint">Otevřete Rychlé nastavení, klepněte na tužku a přetáhněte Data Watch.</string>
 </resources>

@@ -147,4 +147,6 @@
     <string name="export_saved">CSV lagret</string>
     <string name="export_failed">Kunne ikke lagre filen</string>
     <string name="data_saver_on">Datasparing er på. Apper synkroniserer kanskje ikke i bakgrunnen.</string>
+    <string name="add_quick_tile">Legg til i hurtiginnstillingene</string>
+    <string name="quick_tile_hint">Åpne hurtiginnstillingene, trykk på blyanten og dra inn Data Watch.</string>
 </resources>

@@ -147,4 +147,6 @@
     <string name="export_saved">CSV guardado</string>
     <string name="export_failed">Não foi possível guardar o ficheiro</string>
     <string name="data_saver_on">A Poupança de dados está ativada. As apps podem não sincronizar em segundo plano.</string>
+    <string name="add_quick_tile">Adicionar às Definições rápidas</string>
+    <string name="quick_tile_hint">Abra as Definições rápidas, toque no lápis e arraste o Data Watch.</string>
 </resources>

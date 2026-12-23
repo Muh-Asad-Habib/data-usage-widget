@@ -147,4 +147,6 @@
     <string name="export_saved">CSV 已保存</string>
     <string name="export_failed">无法保存文件</string>
     <string name="data_saver_on">流量节省程序已开启。应用可能无法在后台同步。</string>
+    <string name="add_quick_tile">添加到快捷设置</string>
+    <string name="quick_tile_hint">打开快捷设置，点按铅笔图标，然后将 Data Watch 拖入。</string>
 </resources>

@@ -147,4 +147,6 @@
     <string name="export_saved">CSV disimpan</string>
     <string name="export_failed">Tidak dapat menyimpan fail</string>
     <string name="data_saver_on">Penjimat Data dihidupkan. Apl mungkin tidak menyegerak di latar belakang.</string>
+    <string name="add_quick_tile">Tambah pada Tetapan Pantas</string>
+    <string name="quick_tile_hint">Buka Tetapan Pantas, ketik pensel, kemudian seret Data Watch ke dalam.</string>
 </resources>

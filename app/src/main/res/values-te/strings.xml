@@ -147,4 +147,6 @@
     <string name="export_saved">CSV సేవ్ చేయబడింది</string>
     <string name="export_failed">ఫైల్‌ను సేవ్ చేయడం సాధ్యపడలేదు</string>
     <string name="data_saver_on">డేటా సేవర్ ఆన్‌లో ఉంది. యాప్‌లు బ్యాక్‌గ్రౌండ్‌లో సింక్ కాకపోవచ్చు.</string>
+    <string name="add_quick_tile">క్విక్ సెట్టింగ్‌లకు జోడించండి</string>
+    <string name="quick_tile_hint">క్విక్ సెట్టింగ్‌లను తెరిచి, పెన్సిల్‌ను ట్యాప్ చేసి, Data Watchను లాగండి.</string>
 </resources>

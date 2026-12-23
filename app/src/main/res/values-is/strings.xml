@@ -147,4 +147,6 @@
     <string name="export_saved">CSV vistað</string>
     <string name="export_failed">Ekki tókst að vista skrána</string>
     <string name="data_saver_on">Gagnasparnaður er virkur. Forrit samstillast hugsanlega ekki í bakgrunni.</string>
+    <string name="add_quick_tile">Bæta við flýtistillingar</string>
+    <string name="quick_tile_hint">Opnaðu flýtistillingar, ýttu á blýantinn og dragðu Data Watch inn.</string>
 </resources>

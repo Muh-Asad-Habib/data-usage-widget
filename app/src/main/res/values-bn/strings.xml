@@ -147,4 +147,6 @@
     <string name="export_saved">CSV সেভ হয়েছে</string>
     <string name="export_failed">ফাইলটি সেভ করা যায়নি</string>
     <string name="data_saver_on">ডেটা সেভার চালু আছে। অ্যাপগুলি ব্যাকগ্রাউন্ডে সিঙ্ক নাও করতে পারে।</string>
+    <string name="add_quick_tile">দ্রুত সেটিংসে যোগ করুন</string>
+    <string name="quick_tile_hint">দ্রুত সেটিংস খুলুন, পেন্সিলে ট্যাপ করুন, তারপর Data Watch টেনে আনুন।</string>
 </resources>

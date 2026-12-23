@@ -147,4 +147,6 @@
     <string name="export_saved">CSV ସେଭ ହେଲା</string>
     <string name="export_failed">ଫାଇଲ ସେଭ କରାଯାଇପାରିଲା ନାହିଁ</string>
     <string name="data_saver_on">ଡାଟା ସେଭର ଚାଲୁ ଅଛି। ଆପଗୁଡ଼ିକ ପୃଷ୍ଠପଟରେ ସିଙ୍କ ନ କରିପାରନ୍ତି।</string>
+    <string name="add_quick_tile">କ୍ୱିକ ସେଟିଂସରେ ଯୋଗ କରନ୍ତୁ</string>
+    <string name="quick_tile_hint">କ୍ୱିକ ସେଟିଂସ ଖୋଲନ୍ତୁ, ପେନସିଲ ଟାପ କରନ୍ତୁ, ତା\'ପରେ Data Watch ଟାଣି ଆଣନ୍ତୁ।</string>
 </resources>

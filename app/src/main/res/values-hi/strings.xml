@@ -147,4 +147,6 @@
     <string name="export_saved">CSV सेव हो गई</string>
     <string name="export_failed">फ़ाइल सेव नहीं की जा सकी</string>
     <string name="data_saver_on">डेटा सेवर चालू है. हो सकता है कि ऐप्लिकेशन बैकग्राउंड में सिंक न हों.</string>
+    <string name="add_quick_tile">फटाफट सेटिंग में जोड़ें</string>
+    <string name="quick_tile_hint">फटाफट सेटिंग खोलें, पेंसिल पर टैप करें, फिर Data Watch को खींचकर लाएं.</string>
 </resources>

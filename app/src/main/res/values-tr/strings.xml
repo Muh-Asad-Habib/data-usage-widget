@@ -147,4 +147,6 @@
     <string name="export_saved">CSV kaydedildi</string>
     <string name="export_failed">Dosya kaydedilemedi</string>
     <string name="data_saver_on">Veri Tasarrufu açık. Uygulamalar arka planda senkronize olmayabilir.</string>
+    <string name="add_quick_tile">Hızlı Ayarlar\'a ekle</string>
+    <string name="quick_tile_hint">Hızlı Ayarlar\'ı açın, kaleme dokunun, ardından Data Watch\'ı sürükleyin.</string>
 </resources>

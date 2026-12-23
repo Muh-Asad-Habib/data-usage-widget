@@ -147,4 +147,6 @@
     <string name="export_saved">CSV ተቀምጧል</string>
     <string name="export_failed">ፋይሉን ማስቀመጥ አልተቻለም</string>
     <string name="data_saver_on">ዳታ ቆጣቢ በርቷል። መተግበሪያዎች ከበስተጀርባ ላያመሳስሉ ይችላሉ።</string>
+    <string name="add_quick_tile">ወደ ፈጣን ቅንብሮች አክል</string>
+    <string name="quick_tile_hint">ፈጣን ቅንብሮችን ይክፈቱ፣ እርሳሱን መታ ያድርጉ፣ ከዚያ Data Watchን ይጎትቱ።</string>
 </resources>

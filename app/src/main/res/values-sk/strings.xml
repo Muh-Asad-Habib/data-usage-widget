@@ -147,4 +147,6 @@
     <string name="export_saved">CSV bolo uložené</string>
     <string name="export_failed">Súbor sa nepodarilo uložiť</string>
     <string name="data_saver_on">Šetrič dát je zapnutý. Aplikácie sa nemusia synchronizovať na pozadí.</string>
+    <string name="add_quick_tile">Pridať do Rýchlych nastavení</string>
+    <string name="quick_tile_hint">Otvorte Rýchle nastavenia, klepnite na ceruzku a presuňte Data Watch.</string>
 </resources>
