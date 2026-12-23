@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d. diena</string>
     <string name="cycle_hint">Izvēlieties dienu, kad mobilā tarifa plāns tiek atjaunots. 1. diena = kalendārais mēnesis.</string>
     <string name="roaming">Viesabonēšana</string>
+    <string name="export_csv">Eksportēt CSV</string>
+    <string name="export_saved">CSV saglabāts</string>
+    <string name="export_failed">Neizdevās saglabāt failu</string>
 </resources>

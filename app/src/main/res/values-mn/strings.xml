@@ -143,4 +143,7 @@
     <string name="cycle_day">Өдөр %1$d</string>
     <string name="cycle_hint">Мобайл багц шинэчлэгддэг өдрийг сонгоно уу. Өдөр 1 = хуанлийн сар.</string>
     <string name="roaming">Роуминг</string>
+    <string name="export_csv">CSV экспортлох</string>
+    <string name="export_saved">CSV хадгалагдлаа</string>
+    <string name="export_failed">Файлыг хадгалж чадсангүй</string>
 </resources>

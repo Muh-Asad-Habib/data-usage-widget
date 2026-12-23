@@ -143,4 +143,7 @@
     <string name="cycle_day">Día %1$d</string>
     <string name="cycle_hint">Elige el día en que se renueva tu plan móvil. Día 1 = mes calendario.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="export_saved">CSV guardado</string>
+    <string name="export_failed">No se pudo guardar el archivo</string>
 </resources>

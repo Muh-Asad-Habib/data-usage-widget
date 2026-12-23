@@ -143,4 +143,7 @@
     <string name="cycle_day">ଦିନ %1$d</string>
     <string name="cycle_hint">ଆପଣଙ୍କ ମୋବାଇଲ ପ୍ଲାନ ରିସେଟ ହେଉଥିବା ଦିନ ବାଛନ୍ତୁ। ଦିନ 1 = କ୍ୟାଲେଣ୍ଡର ମାସ।</string>
     <string name="roaming">ରୋମିଂ</string>
+    <string name="export_csv">CSV ରପ୍ତାନି କରନ୍ତୁ</string>
+    <string name="export_saved">CSV ସେଭ ହେଲା</string>
+    <string name="export_failed">ଫାଇଲ ସେଭ କରାଯାଇପାରିଲା ନାହିଁ</string>
 </resources>

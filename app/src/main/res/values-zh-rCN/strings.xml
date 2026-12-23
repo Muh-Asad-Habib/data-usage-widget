@@ -143,4 +143,7 @@
     <string name="cycle_day">每月 %1$d 日</string>
     <string name="cycle_hint">选择移动套餐重置的日期。1 日 = 自然月。</string>
     <string name="roaming">漫游</string>
+    <string name="export_csv">导出 CSV</string>
+    <string name="export_saved">CSV 已保存</string>
+    <string name="export_failed">无法保存文件</string>
 </resources>

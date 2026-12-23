@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d. päivä</string>
     <string name="cycle_hint">Valitse päivä, jolloin liittymän datapaketti nollautuu. Päivä 1 = kalenterikuukausi.</string>
     <string name="roaming">Verkkovierailu</string>
+    <string name="export_csv">Vie CSV</string>
+    <string name="export_saved">CSV tallennettu</string>
+    <string name="export_failed">Tiedostoa ei voitu tallentaa</string>
 </resources>

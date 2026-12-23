@@ -143,4 +143,7 @@
     <string name="cycle_day">每月 %1$d 日</string>
     <string name="cycle_hint">選擇行動方案重設的日期。1 日 = 日曆月。</string>
     <string name="roaming">漫遊</string>
+    <string name="export_csv">匯出 CSV</string>
+    <string name="export_saved">已儲存 CSV</string>
+    <string name="export_failed">無法儲存檔案</string>
 </resources>

@@ -143,4 +143,7 @@
     <string name="cycle_day">วันที่ %1$d</string>
     <string name="cycle_hint">เลือกวันที่แพ็กเกจมือถือรีเซ็ต วันที่ 1 = เดือนตามปฏิทิน</string>
     <string name="roaming">โรมมิ่ง</string>
+    <string name="export_csv">ส่งออก CSV</string>
+    <string name="export_saved">บันทึก CSV แล้ว</string>
+    <string name="export_failed">บันทึกไฟล์ไม่ได้</string>
 </resources>

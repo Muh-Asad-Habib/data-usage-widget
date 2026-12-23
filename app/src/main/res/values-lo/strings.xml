@@ -143,4 +143,7 @@
     <string name="cycle_day">ວັນທີ %1$d</string>
     <string name="cycle_hint">ເລືອກວັນທີ່ແພັກເກດມືຖືຣີເຊັດ. ວັນທີ 1 = ເດືອນຕາມປະຕິທິນ.</string>
     <string name="roaming">ໂຣມມິງ</string>
+    <string name="export_csv">ສົ່ງອອກ CSV</string>
+    <string name="export_saved">ບັນທຶກ CSV ແລ້ວ</string>
+    <string name="export_failed">ບໍ່ສາມາດບັນທຶກໄຟລ໌ໄດ້</string>
 </resources>

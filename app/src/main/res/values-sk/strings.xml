@@ -143,4 +143,7 @@
     <string name="cycle_day">Deň %1$d</string>
     <string name="cycle_hint">Vyberte deň, keď sa obnovuje mobilný tarif. Deň 1 = kalendárny mesiac.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Exportovať CSV</string>
+    <string name="export_saved">CSV bolo uložené</string>
+    <string name="export_failed">Súbor sa nepodarilo uložiť</string>
 </resources>

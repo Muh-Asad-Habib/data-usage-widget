@@ -143,4 +143,7 @@
     <string name="cycle_day">Dan %1$d</string>
     <string name="cycle_hint">Izberite dan, ko se mobilni paket ponastavi. Dan 1 = koledarski mesec.</string>
     <string name="roaming">Gostovanje</string>
+    <string name="export_csv">Izvozi CSV</string>
+    <string name="export_saved">CSV je shranjen</string>
+    <string name="export_failed">Datoteke ni bilo mogoče shraniti</string>
 </resources>

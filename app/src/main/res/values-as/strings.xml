@@ -143,4 +143,7 @@
     <string name="cycle_day">দিন %1$d</string>
     <string name="cycle_hint">আপোনাৰ মোবাইল প্লেন নবীকৰণ হোৱা দিনটো বাছক। দিন 1 = কেলেণ্ডাৰ মাহ।</string>
     <string name="roaming">ৰোমিং</string>
+    <string name="export_csv">CSV ৰপ্তানি কৰক</string>
+    <string name="export_saved">CSV ছেভ কৰা হ\'ল</string>
+    <string name="export_failed">ফাইলটো ছেভ কৰিব পৰা নগ\'ল</string>
 </resources>

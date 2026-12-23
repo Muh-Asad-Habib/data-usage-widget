@@ -143,4 +143,7 @@
     <string name="cycle_day">Usuku %1$d</string>
     <string name="cycle_hint">Khetha usuku uhlelo lweselula oluqala kabusha ngalo. Usuku 1 = inyanga yekhalenda.</string>
     <string name="roaming">Iroming</string>
+    <string name="export_csv">Thumela i-CSV</string>
+    <string name="export_saved">I-CSV ilondoloziwe</string>
+    <string name="export_failed">Ayikwazanga ukulondoloza ifayela</string>
 </resources>

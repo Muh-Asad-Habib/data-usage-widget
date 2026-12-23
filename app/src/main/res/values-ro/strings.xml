@@ -143,4 +143,7 @@
     <string name="cycle_day">Ziua %1$d</string>
     <string name="cycle_hint">Alegeți ziua în care se reînnoiește abonamentul mobil. Ziua 1 = luna calendaristică.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Exportați CSV</string>
+    <string name="export_saved">CSV salvat</string>
+    <string name="export_failed">Fișierul nu a putut fi salvat</string>
 </resources>

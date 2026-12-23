@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d. nap</string>
     <string name="cycle_hint">Válassza ki, melyik napon újul meg a mobiltarifa. 1. nap = naptári hónap.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">CSV exportálása</string>
+    <string name="export_saved">CSV mentve</string>
+    <string name="export_failed">Nem sikerült menteni a fájlt</string>
 </resources>

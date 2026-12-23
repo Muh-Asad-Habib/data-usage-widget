@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d-kun</string>
     <string name="cycle_hint">Mobil tarif yangilanadigan kunni tanlang. 1-kun = kalendar oy.</string>
     <string name="roaming">Rouming</string>
+    <string name="export_csv">CSV eksport qilish</string>
+    <string name="export_saved">CSV saqlandi</string>
+    <string name="export_failed">Faylni saqlab bo\'lmadi</string>
 </resources>

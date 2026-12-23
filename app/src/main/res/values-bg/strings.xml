@@ -143,4 +143,7 @@
     <string name="cycle_day">Ден %1$d</string>
     <string name="cycle_hint">Изберете деня, в който мобилният план се подновява. Ден 1 = календарен месец.</string>
     <string name="roaming">Роуминг</string>
+    <string name="export_csv">Експортиране на CSV</string>
+    <string name="export_saved">CSV файлът е запазен</string>
+    <string name="export_failed">Файлът не можа да бъде запазен</string>
 </resources>

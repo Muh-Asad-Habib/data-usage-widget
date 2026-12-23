@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d-күн</string>
     <string name="cycle_hint">Мобилдик тариф жаңыланган күндү тандаңыз. 1-күн = календардык ай.</string>
     <string name="roaming">Роуминг</string>
+    <string name="export_csv">CSV экспорттоо</string>
+    <string name="export_saved">CSV сакталды</string>
+    <string name="export_failed">Файл сакталган жок</string>
 </resources>

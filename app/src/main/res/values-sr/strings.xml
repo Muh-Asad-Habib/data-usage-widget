@@ -143,4 +143,7 @@
     <string name="cycle_day">Дан %1$d</string>
     <string name="cycle_hint">Изаберите дан када се мобилни пакет обнавља. Дан 1 = календарски месец.</string>
     <string name="roaming">Роминг</string>
+    <string name="export_csv">Извези CSV</string>
+    <string name="export_saved">CSV је сачуван</string>
+    <string name="export_failed">Чување фајла није успело</string>
 </resources>

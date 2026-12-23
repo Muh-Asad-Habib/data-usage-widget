@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d일</string>
     <string name="cycle_hint">모바일 요금제가 초기화되는 날을 선택하세요. 1일 = 달력 기준 월.</string>
     <string name="roaming">로밍</string>
+    <string name="export_csv">CSV 내보내기</string>
+    <string name="export_saved">CSV 저장됨</string>
+    <string name="export_failed">파일을 저장할 수 없음</string>
 </resources>

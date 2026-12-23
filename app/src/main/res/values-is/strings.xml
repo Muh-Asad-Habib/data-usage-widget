@@ -143,4 +143,7 @@
     <string name="cycle_day">Dagur %1$d</string>
     <string name="cycle_hint">Veldu daginn sem farsímaáskriftin endurnýjast. Dagur 1 = almanaksmánuður.</string>
     <string name="roaming">Reiki</string>
+    <string name="export_csv">Flytja út CSV</string>
+    <string name="export_saved">CSV vistað</string>
+    <string name="export_failed">Ekki tókst að vista skrána</string>
 </resources>

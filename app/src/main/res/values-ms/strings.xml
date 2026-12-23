@@ -143,4 +143,7 @@
     <string name="cycle_day">Hari %1$d</string>
     <string name="cycle_hint">Pilih hari pelan mudah alih ditetapkan semula. Hari 1 = bulan kalendar.</string>
     <string name="roaming">Perayauan</string>
+    <string name="export_csv">Eksport CSV</string>
+    <string name="export_saved">CSV disimpan</string>
+    <string name="export_failed">Tidak dapat menyimpan fail</string>
 </resources>

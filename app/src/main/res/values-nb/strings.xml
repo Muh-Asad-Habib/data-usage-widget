@@ -143,4 +143,7 @@
     <string name="cycle_day">Dag %1$d</string>
     <string name="cycle_hint">Velg dagen mobilabonnementet nullstilles. Dag 1 = kalendermåned.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Eksporter CSV</string>
+    <string name="export_saved">CSV lagret</string>
+    <string name="export_failed">Kunne ikke lagre filen</string>
 </resources>

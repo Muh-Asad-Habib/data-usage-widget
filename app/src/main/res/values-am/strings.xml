@@ -143,4 +143,7 @@
     <string name="cycle_day">ቀን %1$d</string>
     <string name="cycle_hint">የሞባይል ጥቅልዎ የሚታደስበትን ቀን ይምረጡ። ቀን 1 = የቀን መቁጠሪያ ወር።</string>
     <string name="roaming">ሮሚንግ</string>
+    <string name="export_csv">CSV ላክ</string>
+    <string name="export_saved">CSV ተቀምጧል</string>
+    <string name="export_failed">ፋይሉን ማስቀመጥ አልተቻለም</string>
 </resources>

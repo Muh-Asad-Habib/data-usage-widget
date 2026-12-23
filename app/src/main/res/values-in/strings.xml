@@ -143,4 +143,7 @@
     <string name="cycle_day">Tanggal %1$d</string>
     <string name="cycle_hint">Pilih tanggal paket seluler direset. Tanggal 1 = bulan kalender.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Ekspor CSV</string>
+    <string name="export_saved">CSV disimpan</string>
+    <string name="export_failed">Gagal menyimpan file</string>
 </resources>

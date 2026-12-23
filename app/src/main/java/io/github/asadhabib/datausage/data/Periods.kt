@@ -25,6 +25,8 @@ object Periods {
 
     fun startOf(d: LocalDate) = d.atStartOfDay(zone).toInstant().toEpochMilli()
 
+    fun day(ms: Long): LocalDate = java.time.Instant.ofEpochMilli(ms).atZone(zone).toLocalDate()
+
     fun range(p: Period, customStart: Long = 0, customEnd: Long = 0, now: Long = System.currentTimeMillis()): Range {
         val today = LocalDate.now(zone)
         return when (p) {

@@ -145,4 +145,7 @@
     <string name="cycle_day">Day %1$d</string>
     <string name="cycle_hint">Pick the day your mobile plan resets. Day 1 = calendar month.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_saved">CSV saved</string>
+    <string name="export_failed">Couldn\'t save the file</string>
 </resources>

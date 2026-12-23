@@ -143,4 +143,7 @@
     <string name="cycle_day">اليوم %1$d</string>
     <string name="cycle_hint">اختر اليوم الذي تتجدد فيه باقة الجوال. اليوم 1 = الشهر الميلادي.</string>
     <string name="roaming">التجوال</string>
+    <string name="export_csv">تصدير CSV</string>
+    <string name="export_saved">تم حفظ ملف CSV</string>
+    <string name="export_failed">تعذّر حفظ الملف</string>
 </resources>

@@ -143,4 +143,7 @@
     <string name="cycle_day">နေ့ %1$d</string>
     <string name="cycle_hint">မိုဘိုင်းအစီအစဉ် ပြန်စသည့်နေ့ကို ရွေးပါ။ နေ့ 1 = ပြက္ခဒိန်လ။</string>
     <string name="roaming">ရိုမင်း</string>
+    <string name="export_csv">CSV ထုတ်ယူရန်</string>
+    <string name="export_saved">CSV သိမ်းပြီးပါပြီ</string>
+    <string name="export_failed">ဖိုင်ကို သိမ်း၍မရပါ</string>
 </resources>

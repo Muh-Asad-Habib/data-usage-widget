@@ -197,6 +197,23 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
+    /** Writes [s] and the daily totals of [r] as CSV to [uri]; reports success on the main thread. */
+    fun exportCsv(uri: android.net.Uri, r: Range, s: UsageSummary, done: (Boolean) -> Unit) {
+        val ctx = getApplication<Application>()
+        viewModelScope.launch {
+            val ok = withContext(Dispatchers.IO) {
+                try {
+                    val first = Periods.day(r.start)
+                    val last = Periods.day(r.end - 1)
+                    val n = (java.time.temporal.ChronoUnit.DAYS.between(first, last) + 1).toInt().coerceIn(1, 731)
+                    val text = io.github.asadhabib.datausage.data.Csv.build(repo.daily(n, null, last), s)
+                    ctx.contentResolver.openOutputStream(uri, "wt")?.use { it.write(text.toByteArray()) } != null
+                } catch (_: Exception) { false }
+            }
+            done(ok)
+        }
+    }
+
     fun open(s: Screen) {
         stack += s
         when (s) {

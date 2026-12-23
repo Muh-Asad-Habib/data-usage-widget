@@ -143,4 +143,7 @@
     <string name="cycle_day">Giorno %1$d</string>
     <string name="cycle_hint">Scegli il giorno in cui si rinnova il piano mobile. Giorno 1 = mese solare.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Esporta CSV</string>
+    <string name="export_saved">CSV salvato</string>
+    <string name="export_failed">Impossibile salvare il file</string>
 </resources>

@@ -143,4 +143,7 @@
     <string name="cycle_day">Дзень %1$d</string>
     <string name="cycle_hint">Выберыце дзень, калі абнаўляецца мабільны тарыф. Дзень 1 = каляндарны месяц.</string>
     <string name="roaming">Роўмінг</string>
+    <string name="export_csv">Экспартаваць CSV</string>
+    <string name="export_saved">CSV захаваны</string>
+    <string name="export_failed">Не ўдалося захаваць файл</string>
 </resources>

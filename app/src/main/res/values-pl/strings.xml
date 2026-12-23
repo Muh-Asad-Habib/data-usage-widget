@@ -143,4 +143,7 @@
     <string name="cycle_day">Dzień %1$d</string>
     <string name="cycle_hint">Wybierz dzień, w którym odnawia się pakiet komórkowy. Dzień 1 = miesiąc kalendarzowy.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Eksportuj CSV</string>
+    <string name="export_saved">Zapisano CSV</string>
+    <string name="export_failed">Nie udało się zapisać pliku</string>
 </resources>

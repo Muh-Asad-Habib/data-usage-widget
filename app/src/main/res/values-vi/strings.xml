@@ -143,4 +143,7 @@
     <string name="cycle_day">Ngày %1$d</string>
     <string name="cycle_hint">Chọn ngày gói di động được đặt lại. Ngày 1 = tháng theo lịch.</string>
     <string name="roaming">Chuyển vùng</string>
+    <string name="export_csv">Xuất CSV</string>
+    <string name="export_saved">Đã lưu CSV</string>
+    <string name="export_failed">Không lưu được tệp</string>
 </resources>

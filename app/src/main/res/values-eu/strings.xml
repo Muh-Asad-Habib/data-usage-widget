@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d. eguna</string>
     <string name="cycle_hint">Aukeratu mugikorreko plana berrezartzen den eguna. 1. eguna = egutegiko hilabetea.</string>
     <string name="roaming">Ibiltaritza</string>
+    <string name="export_csv">Esportatu CSV</string>
+    <string name="export_saved">Gorde da CSVa</string>
+    <string name="export_failed">Ezin izan da gorde fitxategia</string>
 </resources>

@@ -143,4 +143,7 @@
     <string name="cycle_day">Օր %1$d</string>
     <string name="cycle_hint">Ընտրեք այն օրը, երբ բջջային փաթեթը թարմացվում է։ Օր 1 = օրացուցային ամիս։</string>
     <string name="roaming">Ռոումինգ</string>
+    <string name="export_csv">Արտահանել CSV</string>
+    <string name="export_saved">CSV-ն պահվեց</string>
+    <string name="export_failed">Չհաջողվեց պահել ֆայլը</string>
 </resources>

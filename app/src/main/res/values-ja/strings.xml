@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d日</string>
     <string name="cycle_hint">モバイルプランがリセットされる日を選んでください。1日 = 暦月。</string>
     <string name="roaming">ローミング</string>
+    <string name="export_csv">CSV をエクスポート</string>
+    <string name="export_saved">CSV を保存しました</string>
+    <string name="export_failed">ファイルを保存できませんでした</string>
 </resources>

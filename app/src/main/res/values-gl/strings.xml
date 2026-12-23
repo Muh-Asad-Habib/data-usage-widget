@@ -143,4 +143,7 @@
     <string name="cycle_day">Día %1$d</string>
     <string name="cycle_hint">Escolle o día en que se renova o plan móbil. Día 1 = mes natural.</string>
     <string name="roaming">Itinerancia</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="export_saved">Gardouse o CSV</string>
+    <string name="export_failed">Non se puido gardar o ficheiro</string>
 </resources>

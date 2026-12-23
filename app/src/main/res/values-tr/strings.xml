@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d. gün</string>
     <string name="cycle_hint">Mobil tarifenizin sıfırlandığı günü seçin. 1. gün = takvim ayı.</string>
     <string name="roaming">Dolaşım</string>
+    <string name="export_csv">CSV olarak dışa aktar</string>
+    <string name="export_saved">CSV kaydedildi</string>
+    <string name="export_failed">Dosya kaydedilemedi</string>
 </resources>

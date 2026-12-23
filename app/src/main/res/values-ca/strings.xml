@@ -143,4 +143,7 @@
     <string name="cycle_day">Dia %1$d</string>
     <string name="cycle_hint">Tria el dia en què es renova el pla mòbil. Dia 1 = mes natural.</string>
     <string name="roaming">Itinerància</string>
+    <string name="export_csv">Exporta CSV</string>
+    <string name="export_saved">S\'ha desat el CSV</string>
+    <string name="export_failed">No s\'ha pogut desar el fitxer</string>
 </resources>

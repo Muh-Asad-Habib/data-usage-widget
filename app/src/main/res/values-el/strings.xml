@@ -143,4 +143,7 @@
     <string name="cycle_day">Ημέρα %1$d</string>
     <string name="cycle_hint">Επιλέξτε την ημέρα που ανανεώνεται το πρόγραμμα κινητής. Ημέρα 1 = ημερολογιακός μήνας.</string>
     <string name="roaming">Περιαγωγή</string>
+    <string name="export_csv">Εξαγωγή CSV</string>
+    <string name="export_saved">Το CSV αποθηκεύτηκε</string>
+    <string name="export_failed">Δεν ήταν δυνατή η αποθήκευση του αρχείου</string>
 </resources>

@@ -143,4 +143,7 @@
     <string name="cycle_day">Tag %1$d</string>
     <string name="cycle_hint">Wähle den Tag, an dem dein Mobilfunktarif neu startet. Tag 1 = Kalendermonat.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">CSV exportieren</string>
+    <string name="export_saved">CSV gespeichert</string>
+    <string name="export_failed">Datei konnte nicht gespeichert werden</string>
 </resources>

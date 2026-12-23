@@ -143,4 +143,7 @@
     <string name="cycle_day">Gün %1$d</string>
     <string name="cycle_hint">Mobil tarifinizin yeniləndiyi günü seçin. Gün 1 = təqvim ayı.</string>
     <string name="roaming">Rouminq</string>
+    <string name="export_csv">CSV ixrac edin</string>
+    <string name="export_saved">CSV yadda saxlanıldı</string>
+    <string name="export_failed">Faylı yadda saxlamaq olmadı</string>
 </resources>

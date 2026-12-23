@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d. päev</string>
     <string name="cycle_hint">Valige päev, mil mobiilipakett lähtestub. Päev 1 = kalendrikuu.</string>
     <string name="roaming">Rändlus</string>
+    <string name="export_csv">Ekspordi CSV</string>
+    <string name="export_saved">CSV salvestati</string>
+    <string name="export_failed">Faili ei õnnestunud salvestada</string>
 </resources>

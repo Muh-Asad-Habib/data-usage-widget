@@ -143,4 +143,7 @@
     <string name="cycle_day">День %1$d</string>
     <string name="cycle_hint">Виберіть день, коли оновлюється мобільний тариф. День 1 = календарний місяць.</string>
     <string name="roaming">Роумінг</string>
+    <string name="export_csv">Експортувати CSV</string>
+    <string name="export_saved">CSV збережено</string>
+    <string name="export_failed">Не вдалося зберегти файл</string>
 </resources>

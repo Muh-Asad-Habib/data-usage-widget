@@ -143,4 +143,7 @@
     <string name="cycle_day">நாள் %1$d</string>
     <string name="cycle_hint">உங்கள் மொபைல் திட்டம் மீட்டமைக்கப்படும் நாளைத் தேர்ந்தெடுக்கவும். நாள் 1 = காலண்டர் மாதம்.</string>
     <string name="roaming">ரோமிங்</string>
+    <string name="export_csv">CSV ஏற்றுமதி செய்</string>
+    <string name="export_saved">CSV சேமிக்கப்பட்டது</string>
+    <string name="export_failed">கோப்பைச் சேமிக்க முடியவில்லை</string>
 </resources>

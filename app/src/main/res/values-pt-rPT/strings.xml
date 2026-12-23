@@ -143,4 +143,7 @@
     <string name="cycle_day">Dia %1$d</string>
     <string name="cycle_hint">Escolha o dia em que o seu tarifário móvel é renovado. Dia 1 = mês civil.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="export_saved">CSV guardado</string>
+    <string name="export_failed">Não foi possível guardar o ficheiro</string>
 </resources>

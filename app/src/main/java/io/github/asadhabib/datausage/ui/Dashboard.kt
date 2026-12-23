@@ -1,5 +1,8 @@
 package io.github.asadhabib.datausage.ui
 
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Canvas
@@ -47,6 +50,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import io.github.asadhabib.datausage.data.Csv
+import androidx.compose.ui.platform.LocalContext
 import io.github.asadhabib.datausage.data.Fmt
 import io.github.asadhabib.datausage.data.L
 import io.github.asadhabib.datausage.data.Net
@@ -132,10 +137,26 @@ fun SpanScreen(vm: MainViewModel, s: Screen.Span) {
         item { NetSelector(vm.spanNet) { vm.spanNet = it } }
         appList(sum, vm.spanNet, showAll, { showAll = !showAll }) { vm.open(Screen.Detail(it, s.title)) }
         item { BackgroundWatch(sum) { vm.open(Screen.Detail(it, s.title)) } }
-        if (s.period == Period.THIS_MONTH || s.period == Period.LAST_MONTH) item {
-            SCard { SpanRow(L.s(R.string.cycle_starts), L.s(R.string.cycle_day, Settings.cycleDay)) { cycle = true } }
+        item {
+            SCard {
+                if (s.period == Period.THIS_MONTH || s.period == Period.LAST_MONTH)
+                    SpanRow(L.s(R.string.cycle_starts), L.s(R.string.cycle_day, Settings.cycleDay)) { cycle = true }
+                ExportRow(vm, s.r, sum)
+            }
         }
     }
+}
+
+/** Saves [r] as a CSV file through the system file picker; no storage permission needed. */
+@Composable
+fun ExportRow(vm: MainViewModel, r: Range, sum: UsageSummary) {
+    val ctx = LocalContext.current
+    val save = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/csv")) { uri ->
+        if (uri != null) vm.exportCsv(uri, r, sum) { ok ->
+            Toast.makeText(ctx, L.s(if (ok) R.string.export_saved else R.string.export_failed), Toast.LENGTH_SHORT).show()
+        }
+    }
+    SpanRow(L.s(R.string.export_csv), null) { save.launch(Csv.fileName(r)) }
 }
 
 @Composable

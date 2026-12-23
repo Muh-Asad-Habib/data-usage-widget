@@ -143,4 +143,7 @@
     <string name="cycle_day">દિવસ %1$d</string>
     <string name="cycle_hint">તમારો મોબાઇલ પ્લાન રીસેટ થાય તે દિવસ પસંદ કરો. દિવસ 1 = કૅલેન્ડર મહિનો.</string>
     <string name="roaming">રોમિંગ</string>
+    <string name="export_csv">CSV નિકાસ કરો</string>
+    <string name="export_saved">CSV સાચવી</string>
+    <string name="export_failed">ફાઇલ સાચવી શકાઈ નથી</string>
 </resources>

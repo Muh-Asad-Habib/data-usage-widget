@@ -143,4 +143,7 @@
     <string name="cycle_day">Jour %1$d</string>
     <string name="cycle_hint">Choisissez le jour où votre forfait mobile se renouvelle. Jour 1 = mois civil.</string>
     <string name="roaming">Itinérance</string>
+    <string name="export_csv">Exporter en CSV</string>
+    <string name="export_saved">CSV enregistré</string>
+    <string name="export_failed">Impossible d\'enregistrer le fichier</string>
 </resources>

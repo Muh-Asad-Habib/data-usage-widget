@@ -143,4 +143,7 @@
     <string name="cycle_day">Dan %1$d</string>
     <string name="cycle_hint">Odaberite dan kad se mobilna tarifa obnavlja. Dan 1 = kalendarski mjesec.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Izvezi CSV</string>
+    <string name="export_saved">CSV je spremljen</string>
+    <string name="export_failed">Datoteka se nije mogla spremiti</string>
 </resources>

@@ -143,4 +143,7 @@
     <string name="cycle_day">%1$d diena</string>
     <string name="cycle_hint">Pasirinkite dieną, kai atnaujinamas mobiliojo ryšio planas. 1 diena = kalendorinis mėnuo.</string>
     <string name="roaming">Tarptinklinis ryšys</string>
+    <string name="export_csv">Eksportuoti CSV</string>
+    <string name="export_saved">CSV išsaugotas</string>
+    <string name="export_failed">Nepavyko išsaugoti failo</string>
 </resources>

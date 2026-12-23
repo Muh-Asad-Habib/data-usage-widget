@@ -645,6 +645,10 @@ fun ReportScreen(vm: MainViewModel) {
             }
         }
         item { BackgroundWatch(w.summary) { vm.open(Screen.Detail(it, weekLabel(w.start))) } }
+        item {
+            val end = minOf(Periods.startOf(w.start.plusDays(7)), System.currentTimeMillis())
+            SCard { ExportRow(vm, Range(Periods.startOf(w.start), end), w.summary) }
+        }
     }
 }
 

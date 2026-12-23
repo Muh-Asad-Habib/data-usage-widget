@@ -143,4 +143,7 @@
     <string name="cycle_day">יום %1$d</string>
     <string name="cycle_hint">בחרו את היום שבו חבילת הסלולר מתאפסת. יום 1 = חודש קלנדרי.</string>
     <string name="roaming">נדידה</string>
+    <string name="export_csv">ייצוא CSV</string>
+    <string name="export_saved">קובץ ה-CSV נשמר</string>
+    <string name="export_failed">לא ניתן היה לשמור את הקובץ</string>
 </resources>

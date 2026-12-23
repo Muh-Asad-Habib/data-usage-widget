@@ -143,4 +143,7 @@
     <string name="cycle_day">დღე %1$d</string>
     <string name="cycle_hint">აირჩიეთ დღე, როცა მობილური პაკეტი განახლდება. დღე 1 = კალენდარული თვე.</string>
     <string name="roaming">როუმინგი</string>
+    <string name="export_csv">CSV-ის ექსპორტი</string>
+    <string name="export_saved">CSV შენახულია</string>
+    <string name="export_failed">ფაილის შენახვა ვერ მოხერხდა</string>
 </resources>

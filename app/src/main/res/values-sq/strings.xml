@@ -143,4 +143,7 @@
     <string name="cycle_day">Dita %1$d</string>
     <string name="cycle_hint">Zgjidhni ditën kur rinovohet plani celular. Dita 1 = muaji kalendarik.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">Eksporto CSV</string>
+    <string name="export_saved">CSV u ruajt</string>
+    <string name="export_failed">Skedari nuk mund të ruhej</string>
 </resources>

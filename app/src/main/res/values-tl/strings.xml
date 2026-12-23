@@ -143,4 +143,7 @@
     <string name="cycle_day">Araw %1$d</string>
     <string name="cycle_hint">Piliin ang araw kung kailan nire-reset ang mobile plan. Araw 1 = buwan sa kalendaryo.</string>
     <string name="roaming">Roaming</string>
+    <string name="export_csv">I-export ang CSV</string>
+    <string name="export_saved">Na-save ang CSV</string>
+    <string name="export_failed">Hindi ma-save ang file</string>
 </resources>

@@ -143,4 +143,7 @@
     <string name="cycle_day">ថ្ងៃទី %1$d</string>
     <string name="cycle_hint">ជ្រើសរើសថ្ងៃដែលគម្រោងទូរសព្ទចល័តកំណត់ឡើងវិញ។ ថ្ងៃទី 1 = ខែប្រតិទិន។</string>
     <string name="roaming">រ៉ូមីង</string>
+    <string name="export_csv">នាំចេញ CSV</string>
+    <string name="export_saved">បានរក្សាទុក CSV</string>
+    <string name="export_failed">មិនអាចរក្សាទុកឯកសារបានទេ</string>
 </resources>

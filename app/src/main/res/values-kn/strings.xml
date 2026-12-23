@@ -143,4 +143,7 @@
     <string name="cycle_day">ದಿನ %1$d</string>
     <string name="cycle_hint">ನಿಮ್ಮ ಮೊಬೈಲ್ ಪ್ಲಾನ್ ರೀಸೆಟ್ ಆಗುವ ದಿನವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ದಿನ 1 = ಕ್ಯಾಲೆಂಡರ್ ತಿಂಗಳು.</string>
     <string name="roaming">ರೋಮಿಂಗ್</string>
+    <string name="export_csv">CSV ರಫ್ತು ಮಾಡಿ</string>
+    <string name="export_saved">CSV ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="export_failed">ಫೈಲ್ ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
 </resources>
