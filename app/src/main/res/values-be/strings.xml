@@ -147,6 +147,4 @@
     <string name="export_saved">CSV захаваны</string>
     <string name="export_failed">Не ўдалося захаваць файл</string>
     <string name="data_saver_on">Эканомія трафіка ўключана. Праграмы могуць не сінхранізавацца ў фоне.</string>
-    <string name="add_quick_tile">Дадаць у Хуткія налады</string>
-    <string name="quick_tile_hint">Адкрыйце Хуткія налады, націсніце на аловак і перацягніце Data Watch.</string>
 </resources>

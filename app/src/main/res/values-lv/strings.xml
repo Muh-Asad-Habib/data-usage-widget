@@ -147,6 +147,4 @@
     <string name="export_saved">CSV saglabāts</string>
     <string name="export_failed">Neizdevās saglabāt failu</string>
     <string name="data_saver_on">Datu lietojuma samazinātājs ir ieslēgts. Lietotnes var nesinhronizēt fonā.</string>
-    <string name="add_quick_tile">Pievienot ātrajiem iestatījumiem</string>
-    <string name="quick_tile_hint">Atveriet ātros iestatījumus, pieskarieties zīmulim un ievelciet Data Watch.</string>
 </resources>

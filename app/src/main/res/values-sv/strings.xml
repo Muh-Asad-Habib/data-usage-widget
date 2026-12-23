@@ -147,6 +147,4 @@
     <string name="export_saved">CSV sparad</string>
     <string name="export_failed">Det gick inte att spara filen</string>
     <string name="data_saver_on">Databesparing är på. Appar kanske inte synkroniseras i bakgrunden.</string>
-    <string name="add_quick_tile">Lägg till i snabbinställningarna</string>
-    <string name="quick_tile_hint">Öppna snabbinställningarna, tryck på pennan och dra in Data Watch.</string>
 </resources>

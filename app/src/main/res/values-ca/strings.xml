@@ -147,6 +147,4 @@
     <string name="export_saved">S\'ha desat el CSV</string>
     <string name="export_failed">No s\'ha pogut desar el fitxer</string>
     <string name="data_saver_on">L\'Estalvi de dades està activat. És possible que les aplicacions no se sincronitzin en segon pla.</string>
-    <string name="add_quick_tile">Afegeix a la configuració ràpida</string>
-    <string name="quick_tile_hint">Obre la configuració ràpida, toca el llapis i arrossega Data Watch.</string>
 </resources>

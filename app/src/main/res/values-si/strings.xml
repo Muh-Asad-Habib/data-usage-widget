@@ -147,6 +147,4 @@
     <string name="export_saved">CSV සුරැකිණි</string>
     <string name="export_failed">ගොනුව සුරැකීමට නොහැකි විය</string>
     <string name="data_saver_on">දත්ත සුරැකුම ක්‍රියාත්මකයි. යෙදුම් පසුබිමේ සමමුහුර්ත නොවිය හැක.</string>
-    <string name="add_quick_tile">ඉක්මන් සැකසීම් වෙත එක් කරන්න</string>
-    <string name="quick_tile_hint">ඉක්මන් සැකසීම් විවෘත කර, පැන්සල තට්ටු කර, Data Watch ඇදගෙන එන්න.</string>
 </resources>

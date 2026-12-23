@@ -147,6 +147,4 @@
     <string name="export_saved">Đã lưu CSV</string>
     <string name="export_failed">Không lưu được tệp</string>
     <string name="data_saver_on">Trình tiết kiệm dữ liệu đang bật. Ứng dụng có thể không đồng bộ trong nền.</string>
-    <string name="add_quick_tile">Thêm vào Cài đặt nhanh</string>
-    <string name="quick_tile_hint">Mở Cài đặt nhanh, nhấn vào bút chì rồi kéo Data Watch vào.</string>
 </resources>

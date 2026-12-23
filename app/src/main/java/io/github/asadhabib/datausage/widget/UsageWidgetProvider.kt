@@ -6,6 +6,8 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
+import io.github.asadhabib.datausage.R
+import io.github.asadhabib.datausage.data.L
 import io.github.asadhabib.datausage.data.WifiLog
 
 class Widget2x1 : UsageWidgetProvider()
@@ -58,6 +60,13 @@ object WidgetUpdater {
     private val providers = listOf(
         UsageWidgetProvider::class.java, Widget2x1::class.java, Widget2x2::class.java, Widget4x1::class.java,
     )
+
+    private val labels = intArrayOf(R.string.widget_name, R.string.widget_name_2x1, R.string.widget_name_2x2, R.string.widget_name_4x1)
+
+    fun label(ctx: Context, id: Int): String {
+        val cls = AppWidgetManager.getInstance(ctx).getAppWidgetInfo(id)?.provider?.className
+        return L.s(labels.getOrElse(providers.indexOfFirst { it.name == cls }) { R.string.widget_name })
+    }
 
     fun ids(ctx: Context): IntArray {
         val mgr = AppWidgetManager.getInstance(ctx)

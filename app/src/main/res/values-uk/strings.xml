@@ -147,6 +147,4 @@
     <string name="export_saved">CSV збережено</string>
     <string name="export_failed">Не вдалося зберегти файл</string>
     <string name="data_saver_on">Заощадження трафіку ввімкнено. Додатки можуть не синхронізуватися у фоновому режимі.</string>
-    <string name="add_quick_tile">Додати у Швидкі налаштування</string>
-    <string name="quick_tile_hint">Відкрийте Швидкі налаштування, натисніть олівець і перетягніть Data Watch.</string>
 </resources>

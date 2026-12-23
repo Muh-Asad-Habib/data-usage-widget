@@ -147,6 +147,4 @@
     <string name="export_saved">CSV gespeichert</string>
     <string name="export_failed">Datei konnte nicht gespeichert werden</string>
     <string name="data_saver_on">Datensparmodus ist an. Apps werden im Hintergrund eventuell nicht synchronisiert.</string>
-    <string name="add_quick_tile">Zu Schnelleinstellungen hinzufügen</string>
-    <string name="quick_tile_hint">Öffne die Schnelleinstellungen, tippe auf den Stift und ziehe Data Watch hinein.</string>
 </resources>

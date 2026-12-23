@@ -147,6 +147,4 @@
     <string name="export_saved">CSV သိမ်းပြီးပါပြီ</string>
     <string name="export_failed">ဖိုင်ကို သိမ်း၍မရပါ</string>
     <string name="data_saver_on">ဒေတာချွေတာမှု ဖွင့်ထားသည်။ နောက်ခံတွင် အက်ပ်များ စင့်ခ်မလုပ်နိုင်ပါ။</string>
-    <string name="add_quick_tile">အမြန်ဆက်တင်များသို့ ထည့်ရန်</string>
-    <string name="quick_tile_hint">အမြန်ဆက်တင်များကိုဖွင့်ပြီး ခဲတံကိုတို့ကာ Data Watch ကို ဆွဲထည့်ပါ။</string>
 </resources>

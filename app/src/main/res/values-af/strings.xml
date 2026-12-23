@@ -147,6 +147,4 @@
     <string name="export_saved">CSV gestoor</string>
     <string name="export_failed">Kon nie die lêer stoor nie</string>
     <string name="data_saver_on">Databespaarder is aan. Programme sinkroniseer dalk nie in die agtergrond nie.</string>
-    <string name="add_quick_tile">Voeg by Kitsinstellings</string>
-    <string name="quick_tile_hint">Maak Kitsinstellings oop, tik op die potlood en sleep Data Watch in.</string>
 </resources>

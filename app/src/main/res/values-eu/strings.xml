@@ -147,6 +147,4 @@
     <string name="export_saved">Gorde da CSVa</string>
     <string name="export_failed">Ezin izan da gorde fitxategia</string>
     <string name="data_saver_on">Datu-aurrezlea aktibatuta dago. Baliteke aplikazioak atzeko planoan ez sinkronizatzea.</string>
-    <string name="add_quick_tile">Gehitu Ezarpen bizkorretan</string>
-    <string name="quick_tile_hint">Ireki Ezarpen bizkorrak, sakatu arkatza eta arrastatu Data Watch.</string>
 </resources>

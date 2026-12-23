@@ -147,6 +147,4 @@
     <string name="export_saved">Το CSV αποθηκεύτηκε</string>
     <string name="export_failed">Δεν ήταν δυνατή η αποθήκευση του αρχείου</string>
     <string name="data_saver_on">Η Εξοικονόμηση δεδομένων είναι ενεργή. Οι εφαρμογές ίσως δεν συγχρονίζονται στο παρασκήνιο.</string>
-    <string name="add_quick_tile">Προσθήκη στις Γρήγορες ρυθμίσεις</string>
-    <string name="quick_tile_hint">Ανοίξτε τις Γρήγορες ρυθμίσεις, πατήστε το μολύβι και σύρετε το Data Watch.</string>
 </resources>

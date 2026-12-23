@@ -147,6 +147,4 @@
     <string name="export_saved">CSV ছেভ কৰা হ\'ল</string>
     <string name="export_failed">ফাইলটো ছেভ কৰিব পৰা নগ\'ল</string>
     <string name="data_saver_on">ডেটা সঞ্চয়কাৰী অন আছে। এপসমূহে নেপথ্যত ছিংক নকৰিব পাৰে।</string>
-    <string name="add_quick_tile">ক্ষিপ্ৰ ছেটিঙত যোগ কৰক</string>
-    <string name="quick_tile_hint">ক্ষিপ্ৰ ছেটিং খোলক, পেন্সিলত টিপক, তাৰ পিছত Data Watch টানি আনক।</string>
 </resources>

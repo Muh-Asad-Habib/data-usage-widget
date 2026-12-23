@@ -147,6 +147,4 @@
     <string name="export_saved">CSV सेभ भयो</string>
     <string name="export_failed">फाइल सेभ गर्न सकिएन</string>
     <string name="data_saver_on">डेटा सेभर अन छ। एपहरू ब्याकग्राउन्डमा सिंक नहुन सक्छन्।</string>
-    <string name="add_quick_tile">द्रुत सेटिङमा थप्नुहोस्</string>
-    <string name="quick_tile_hint">द्रुत सेटिङ खोल्नुहोस्, पेन्सिलमा ट्याप गर्नुहोस्, अनि Data Watch तान्नुहोस्।</string>
 </resources>

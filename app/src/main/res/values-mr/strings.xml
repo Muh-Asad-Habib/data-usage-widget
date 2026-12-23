@@ -147,6 +147,4 @@
     <string name="export_saved">CSV सेव्ह केली</string>
     <string name="export_failed">फाइल सेव्ह करता आली नाही</string>
     <string name="data_saver_on">डेटा सेव्हर सुरू आहे. ॲप्स बॅकग्राउंडमध्ये सिंक होणार नाहीत असे होऊ शकते.</string>
-    <string name="add_quick_tile">क्विक सेटिंग्जमध्ये जोडा</string>
-    <string name="quick_tile_hint">क्विक सेटिंग्ज उघडा, पेन्सिलवर टॅप करा, मग Data Watch ओढून आणा.</string>
 </resources>

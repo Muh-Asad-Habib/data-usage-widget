@@ -21,6 +21,11 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.isSpecified
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.material3.LocalContentColor
+import androidx.compose.material3.LocalTextStyle
 import io.github.asadhabib.datausage.data.WifiLog
 import kotlin.math.roundToInt
 import android.content.ComponentName
@@ -104,7 +109,6 @@ import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneOffset
 import java.time.format.DateTimeFormatter
-import java.time.temporal.WeekFields
 
 internal val dayFmt: DateTimeFormatter get() = DateTimeFormatter.ofPattern("EEE", Periods.locale)
 internal val dmFmt: DateTimeFormatter get() = Periods.fmt("dMMM")
@@ -603,14 +607,20 @@ fun ReportScreen(vm: MainViewModel) {
                 Modifier.fillMaxWidth().height(IntrinsicSize.Min).clip(RoundedCornerShape(50)).background(MaterialTheme.colorScheme.surfaceVariant).padding(4.dp),
             ) {
                 (0..3).forEach { i ->
-                    val w = vm.weekStart(i).get(WeekFields.ISO.weekOfWeekBasedYear())
                     val sel = i == vm.weekIndex
                     Box(
                         Modifier.weight(1f).clip(RoundedCornerShape(50))
                             .background(if (sel) MaterialTheme.colorScheme.surface else Color.Transparent)
                             .clickable { vm.loadWeek(i) }.padding(vertical = 10.dp),
                         contentAlignment = Alignment.Center,
-                    ) { Text("W$w", fontWeight = if (sel) FontWeight.Bold else FontWeight.Normal) }
+                    ) {
+                        val style = LocalTextStyle.current.copy(color = LocalContentColor.current, fontWeight = if (sel) FontWeight.Bold else FontWeight.Normal)
+                        // Shrinks long dates ("21 de dez.") instead of wrapping them at large font scales.
+                        BasicText(
+                            dmFmt.format(vm.weekStart(i)), Modifier.padding(horizontal = 4.dp), style = style, maxLines = 1, softWrap = false,
+                            autoSize = TextAutoSize.StepBased(minFontSize = 10.sp, maxFontSize = style.fontSize.takeIf { it.isSpecified } ?: 16.sp),
+                        )
+                    }
                 }
             }
         }
@@ -740,18 +750,6 @@ fun WidgetsScreen(vm: MainViewModel) {
                         Text("+", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = MaterialTheme.colorScheme.primary)
                     }
                 }
-                Row(
-                    Modifier.fillMaxWidth().padding(top = 9.dp).clip(RoundedCornerShape(14.dp))
-                        .background(MaterialTheme.colorScheme.surfaceVariant)
-                        .clickable { addQuickTile(ctx) }.padding(horizontal = 14.dp, vertical = 12.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Box(Modifier.widthIn(min = 44.dp).padding(end = 10.dp)) {
-                        Ico(R.drawable.ic_tile, MaterialTheme.colorScheme.onSurface, 20.dp)
-                    }
-                    Text(L.s(R.string.add_quick_tile), Modifier.weight(1f), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Text("+", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = MaterialTheme.colorScheme.primary)
-                }
             }
         }
         if (ids.isNotEmpty()) item { SectionTitle(L.s(R.string.active_widgets)) }
@@ -767,22 +765,10 @@ fun WidgetsScreen(vm: MainViewModel) {
                     }.padding(18.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Text("Widget #$id", Modifier.weight(1f), fontWeight = FontWeight.Medium)
+                Text(WidgetUpdater.label(ctx, id), Modifier.weight(1f), fontWeight = FontWeight.Medium)
                 Text(L.s(R.string.edit), color = MaterialTheme.colorScheme.primary)
                 Ico(R.drawable.ic_chevron, MaterialTheme.colorScheme.primary, 18.dp)
             }
         }
     }
-}
-
-private fun addQuickTile(ctx: android.content.Context) {
-    if (Build.VERSION.SDK_INT >= 33) {
-        val sbm = ctx.getSystemService(android.app.StatusBarManager::class.java)
-        sbm.requestAddTileService(
-            ComponentName(ctx, io.github.asadhabib.datausage.widget.UsageTile::class.java),
-            ctx.getString(R.string.app_name),
-            android.graphics.drawable.Icon.createWithResource(ctx, R.drawable.ic_tile),
-            ctx.mainExecutor,
-        ) { }
-    } else android.widget.Toast.makeText(ctx, L.s(R.string.quick_tile_hint), android.widget.Toast.LENGTH_LONG).show()
 }

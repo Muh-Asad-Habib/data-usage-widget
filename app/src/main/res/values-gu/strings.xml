@@ -147,6 +147,4 @@
     <string name="export_saved">CSV સાચવી</string>
     <string name="export_failed">ફાઇલ સાચવી શકાઈ નથી</string>
     <string name="data_saver_on">ડેટા સેવર ચાલુ છે. ઍપ બૅકગ્રાઉન્ડમાં સિંક ન કરે તેવું બની શકે.</string>
-    <string name="add_quick_tile">ઝડપી સેટિંગમાં ઉમેરો</string>
-    <string name="quick_tile_hint">ઝડપી સેટિંગ ખોલો, પેન્સિલ પર ટૅપ કરો, પછી Data Watch ખેંચીને લાવો.</string>
 </resources>

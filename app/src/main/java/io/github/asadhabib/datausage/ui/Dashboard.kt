@@ -116,7 +116,7 @@ private fun RangePicker(onDismiss: () -> Unit, onPick: (LocalDate, LocalDate) ->
             TextButton({
                 val s = st.selectedStartDateMillis ?: return@TextButton
                 onPick(d(s), d(st.selectedEndDateMillis ?: s))
-            }, enabled = st.selectedStartDateMillis != null) { Text("OK") }
+            }, enabled = st.selectedStartDateMillis != null) { Text(L.s(R.string.done)) }
         },
         dismissButton = { TextButton(onDismiss) { Text(L.s(R.string.cancel)) } },
     ) { DateRangePicker(st, Modifier.weight(1f)) }

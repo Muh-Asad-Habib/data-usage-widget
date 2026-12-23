@@ -147,6 +147,4 @@
     <string name="export_saved">CSV ਰੱਖਿਅਤ ਕੀਤੀ ਗਈ</string>
     <string name="export_failed">ਫ਼ਾਈਲ ਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ</string>
     <string name="data_saver_on">ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੈ। ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਐਪਾਂ ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਸਿੰਕ ਨਾ ਹੋਣ।</string>
-    <string name="add_quick_tile">ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ</string>
-    <string name="quick_tile_hint">ਤਤਕਾਲ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ, ਪੈਨਸਿਲ \'ਤੇ ਟੈਪ ਕਰੋ, ਫਿਰ Data Watch ਨੂੰ ਘਸੀਟ ਕੇ ਲਿਆਓ।</string>
 </resources>

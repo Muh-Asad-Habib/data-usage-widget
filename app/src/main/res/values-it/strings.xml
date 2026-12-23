@@ -147,6 +147,4 @@
     <string name="export_saved">CSV salvato</string>
     <string name="export_failed">Impossibile salvare il file</string>
     <string name="data_saver_on">Risparmio dati è attivo. Le app potrebbero non sincronizzarsi in background.</string>
-    <string name="add_quick_tile">Aggiungi a Impostazioni rapide</string>
-    <string name="quick_tile_hint">Apri Impostazioni rapide, tocca la matita e trascina Data Watch.</string>
 </resources>

@@ -147,6 +147,4 @@
     <string name="export_saved">Zapisano CSV</string>
     <string name="export_failed">Nie udało się zapisać pliku</string>
     <string name="data_saver_on">Oszczędzanie danych jest włączone. Aplikacje mogą nie synchronizować się w tle.</string>
-    <string name="add_quick_tile">Dodaj do Szybkich ustawień</string>
-    <string name="quick_tile_hint">Otwórz Szybkie ustawienia, kliknij ołówek i przeciągnij Data Watch.</string>
 </resources>

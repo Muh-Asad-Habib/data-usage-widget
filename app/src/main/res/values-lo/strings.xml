@@ -147,6 +147,4 @@
     <string name="export_saved">ບັນທຶກ CSV ແລ້ວ</string>
     <string name="export_failed">ບໍ່ສາມາດບັນທຶກໄຟລ໌ໄດ້</string>
     <string name="data_saver_on">ຕົວປະຢັດຂໍ້ມູນເປີດຢູ່. ແອັບອາດບໍ່ຊິ້ງຂໍ້ມູນໃນພື້ນຫຼັງ.</string>
-    <string name="add_quick_tile">ເພີ່ມໃສ່ການຕັ້ງຄ່າດ່ວນ</string>
-    <string name="quick_tile_hint">ເປີດການຕັ້ງຄ່າດ່ວນ, ແຕະດິນສໍ, ແລ້ວລາກ Data Watch ເຂົ້າ.</string>
 </resources>

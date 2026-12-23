@@ -147,6 +147,4 @@
     <string name="export_saved">CSV файлът е запазен</string>
     <string name="export_failed">Файлът не можа да бъде запазен</string>
     <string name="data_saver_on">Икономията на данни е включена. Приложенията може да не се синхронизират на заден план.</string>
-    <string name="add_quick_tile">Добавяне към Бързите настройки</string>
-    <string name="quick_tile_hint">Отворете Бързите настройки, докоснете молива и плъзнете Data Watch.</string>
 </resources>

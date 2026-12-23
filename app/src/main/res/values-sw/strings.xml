@@ -147,6 +147,4 @@
     <string name="export_saved">CSV imehifadhiwa</string>
     <string name="export_failed">Imeshindwa kuhifadhi faili</string>
     <string name="data_saver_on">Kiokoa Data kimewashwa. Huenda programu zisisawazishe chinichini.</string>
-    <string name="add_quick_tile">Ongeza kwenye Mipangilio ya Haraka</string>
-    <string name="quick_tile_hint">Fungua Mipangilio ya Haraka, gusa penseli, kisha uburute Data Watch ndani.</string>
 </resources>

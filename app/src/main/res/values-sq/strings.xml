@@ -147,6 +147,4 @@
     <string name="export_saved">CSV u ruajt</string>
     <string name="export_failed">Skedari nuk mund të ruhej</string>
     <string name="data_saver_on">Kursyesi i të dhënave është aktiv. Aplikacionet mund të mos sinkronizohen në sfond.</string>
-    <string name="add_quick_tile">Shto te Cilësimet e shpejta</string>
-    <string name="quick_tile_hint">Hap Cilësimet e shpejta, trokit lapsin, pastaj zvarrit Data Watch.</string>
 </resources>

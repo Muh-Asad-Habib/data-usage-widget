@@ -147,6 +147,4 @@
     <string name="export_saved">CSV gemt</string>
     <string name="export_failed">Filen kunne ikke gemmes</string>
     <string name="data_saver_on">Datasparefunktion er slået til. Apps synkroniserer muligvis ikke i baggrunden.</string>
-    <string name="add_quick_tile">Føj til Kvikindstillinger</string>
-    <string name="quick_tile_hint">Åbn Kvikindstillinger, tryk på blyanten, og træk Data Watch ind.</string>
 </resources>

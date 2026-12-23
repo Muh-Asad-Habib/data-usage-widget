@@ -147,6 +147,4 @@
     <string name="export_saved">CSV tallennettu</string>
     <string name="export_failed">Tiedostoa ei voitu tallentaa</string>
     <string name="data_saver_on">Datan säästö on päällä. Sovellukset eivät ehkä synkronoi taustalla.</string>
-    <string name="add_quick_tile">Lisää pika-asetuksiin</string>
-    <string name="quick_tile_hint">Avaa pika-asetukset, napauta kynää ja vedä Data Watch paikalleen.</string>
 </resources>

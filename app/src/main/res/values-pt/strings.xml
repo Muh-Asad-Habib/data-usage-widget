@@ -147,6 +147,4 @@
     <string name="export_saved">CSV salvo</string>
     <string name="export_failed">Não foi possível salvar o arquivo</string>
     <string name="data_saver_on">A Economia de dados está ativada. Os apps podem não sincronizar em segundo plano.</string>
-    <string name="add_quick_tile">Adicionar às Configurações rápidas</string>
-    <string name="quick_tile_hint">Abra as Configurações rápidas, toque no lápis e arraste o Data Watch.</string>
 </resources>

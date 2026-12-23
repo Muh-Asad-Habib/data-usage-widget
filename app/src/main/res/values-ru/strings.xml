@@ -147,6 +147,4 @@
     <string name="export_saved">CSV сохранён</string>
     <string name="export_failed">Не удалось сохранить файл</string>
     <string name="data_saver_on">Экономия трафика включена. Приложения могут не синхронизироваться в фоновом режиме.</string>
-    <string name="add_quick_tile">Добавить в Быстрые настройки</string>
-    <string name="quick_tile_hint">Откройте Быстрые настройки, нажмите на карандаш и перетащите Data Watch.</string>
 </resources>

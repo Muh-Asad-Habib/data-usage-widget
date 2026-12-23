@@ -147,6 +147,4 @@
     <string name="export_saved">I-CSV ilondoloziwe</string>
     <string name="export_failed">Ayikwazanga ukulondoloza ifayela</string>
     <string name="data_saver_on">Isilondolozi sedatha sivuliwe. Ama-app angahle angavumelanisi ngemuva.</string>
-    <string name="add_quick_tile">Engeza Kuzilungiselelo Ezisheshayo</string>
-    <string name="quick_tile_hint">Vula Izilungiselelo Ezisheshayo, thepha ipensela, bese uhudula i-Data Watch.</string>
 </resources>

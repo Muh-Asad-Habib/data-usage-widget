@@ -147,6 +147,4 @@
     <string name="export_saved">CSV disimpan</string>
     <string name="export_failed">Gagal menyimpan file</string>
     <string name="data_saver_on">Penghemat Data aktif. Aplikasi mungkin tidak disinkronkan di latar belakang.</string>
-    <string name="add_quick_tile">Tambahkan ke Setelan Cepat</string>
-    <string name="quick_tile_hint">Buka Setelan Cepat, ketuk ikon pensil, lalu seret Data Watch ke dalamnya.</string>
 </resources>

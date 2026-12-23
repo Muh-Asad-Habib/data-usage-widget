@@ -147,6 +147,4 @@
     <string name="export_saved">CSV சேமிக்கப்பட்டது</string>
     <string name="export_failed">கோப்பைச் சேமிக்க முடியவில்லை</string>
     <string name="data_saver_on">டேட்டா சேமிப்பான் இயக்கத்தில் உள்ளது. ஆப்ஸ் பின்னணியில் ஒத்திசைக்காமல் போகலாம்.</string>
-    <string name="add_quick_tile">விரைவு அமைப்புகளில் சேர்</string>
-    <string name="quick_tile_hint">விரைவு அமைப்புகளைத் திறந்து, பென்சிலைத் தட்டி, Data Watch-ஐ இழுத்துச் சேர்க்கவும்.</string>
 </resources>

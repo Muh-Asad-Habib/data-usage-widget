@@ -147,6 +147,4 @@
     <string name="export_saved">CSV സംരക്ഷിച്ചു</string>
     <string name="export_failed">ഫയൽ സംരക്ഷിക്കാനായില്ല</string>
     <string name="data_saver_on">ഡാറ്റ സേവർ ഓണാണ്. ആപ്പുകൾ പശ്ചാത്തലത്തിൽ സമന്വയിപ്പിക്കാതിരിക്കാം.</string>
-    <string name="add_quick_tile">ദ്രുത ക്രമീകരണത്തിലേക്ക് ചേർക്കുക</string>
-    <string name="quick_tile_hint">ദ്രുത ക്രമീകരണം തുറന്ന്, പെൻസിലിൽ ടാപ്പ് ചെയ്‌ത്, Data Watch വലിച്ചിടുക.</string>
 </resources>

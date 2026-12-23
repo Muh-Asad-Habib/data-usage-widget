@@ -147,6 +147,4 @@
     <string name="export_saved">CSV хадгалагдлаа</string>
     <string name="export_failed">Файлыг хадгалж чадсангүй</string>
     <string name="data_saver_on">Дата хэмнэгч асаалттай байна. Аппууд арын горимд синк хийхгүй байж магадгүй.</string>
-    <string name="add_quick_tile">Шуурхай тохиргоонд нэмэх</string>
-    <string name="quick_tile_hint">Шуурхай тохиргоог нээгээд харандаа дээр товшиж, Data Watch-г чирж оруулна уу.</string>
 </resources>

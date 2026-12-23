@@ -147,6 +147,4 @@
     <string name="export_saved">CSV ಉಳಿಸಲಾಗಿದೆ</string>
     <string name="export_failed">ಫೈಲ್ ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
     <string name="data_saver_on">ಡೇಟಾ ಸೇವರ್ ಆನ್ ಆಗಿದೆ. ಆ್ಯಪ್‌ಗಳು ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಸಿಂಕ್ ಆಗದಿರಬಹುದು.</string>
-    <string name="add_quick_tile">ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಸೇರಿಸಿ</string>
-    <string name="quick_tile_hint">ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ, ಪೆನ್ಸಿಲ್ ಟ್ಯಾಪ್ ಮಾಡಿ, ನಂತರ Data Watch ಅನ್ನು ಎಳೆಯಿರಿ.</string>
 </resources>

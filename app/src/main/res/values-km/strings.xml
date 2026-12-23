@@ -147,6 +147,4 @@
     <string name="export_saved">បានរក្សាទុក CSV</string>
     <string name="export_failed">មិនអាចរក្សាទុកឯកសារបានទេ</string>
     <string name="data_saver_on">កម្មវិធីសន្សំសំចៃទិន្នន័យកំពុងបើក។ កម្មវិធីអាចនឹងមិនធ្វើសមកាលកម្មនៅផ្ទៃខាងក្រោយទេ។</string>
-    <string name="add_quick_tile">បញ្ចូលទៅការកំណត់រហ័ស</string>
-    <string name="quick_tile_hint">បើកការកំណត់រហ័ស ចុចខ្មៅដៃ រួចអូស Data Watch ចូល។</string>
 </resources>

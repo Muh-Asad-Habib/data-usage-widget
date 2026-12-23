@@ -147,6 +147,4 @@
     <string name="export_saved">CSV opgeslagen</string>
     <string name="export_failed">Kan bestand niet opslaan</string>
     <string name="data_saver_on">Databesparing staat aan. Apps synchroniseren mogelijk niet op de achtergrond.</string>
-    <string name="add_quick_tile">Toevoegen aan Snelle instellingen</string>
-    <string name="quick_tile_hint">Open Snelle instellingen, tik op het potlood en sleep Data Watch erin.</string>
 </resources>

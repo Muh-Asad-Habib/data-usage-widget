@@ -147,6 +147,4 @@
     <string name="export_saved">CSV е зачуван</string>
     <string name="export_failed">Датотеката не можеше да се зачува</string>
     <string name="data_saver_on">Штедачот на интернет е вклучен. Апликациите можеби нема да се синхронизираат во заднина.</string>
-    <string name="add_quick_tile">Додај во Брзи поставки</string>
-    <string name="quick_tile_hint">Отворете ги Брзите поставки, допрете го моливот, па повлечете го Data Watch.</string>
 </resources>

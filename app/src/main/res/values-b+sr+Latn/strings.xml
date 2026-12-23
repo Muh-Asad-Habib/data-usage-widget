@@ -147,6 +147,4 @@
     <string name="export_saved">CSV je sačuvan</string>
     <string name="export_failed">Čuvanje fajla nije uspelo</string>
     <string name="data_saver_on">Ušteda podataka je uključena. Aplikacije možda neće sinhronizovati u pozadini.</string>
-    <string name="add_quick_tile">Dodaj u Brza podešavanja</string>
-    <string name="quick_tile_hint">Otvorite Brza podešavanja, dodirnite olovku, pa prevucite Data Watch.</string>
 </resources>
