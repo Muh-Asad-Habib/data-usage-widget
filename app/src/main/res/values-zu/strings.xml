@@ -146,4 +146,5 @@
     <string name="export_csv">Thumela i-CSV</string>
     <string name="export_saved">I-CSV ilondoloziwe</string>
     <string name="export_failed">Ayikwazanga ukulondoloza ifayela</string>
+    <string name="data_saver_on">Isilondolozi sedatha sivuliwe. Ama-app angahle angavumelanisi ngemuva.</string>
 </resources>

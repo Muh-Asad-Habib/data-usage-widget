@@ -146,4 +146,5 @@
     <string name="export_csv">Eksportuoti CSV</string>
     <string name="export_saved">CSV išsaugotas</string>
     <string name="export_failed">Nepavyko išsaugoti failo</string>
+    <string name="data_saver_on">Duomenų taupymo priemonė įjungta. Programos gali nesinchronizuoti fone.</string>
 </resources>

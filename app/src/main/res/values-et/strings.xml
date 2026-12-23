@@ -146,4 +146,5 @@
     <string name="export_csv">Ekspordi CSV</string>
     <string name="export_saved">CSV salvestati</string>
     <string name="export_failed">Faili ei õnnestunud salvestada</string>
+    <string name="data_saver_on">Andmemahu säästja on sees. Rakendused ei pruugi taustal sünkroonida.</string>
 </resources>

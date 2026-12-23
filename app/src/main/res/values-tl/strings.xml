@@ -146,4 +146,5 @@
     <string name="export_csv">I-export ang CSV</string>
     <string name="export_saved">Na-save ang CSV</string>
     <string name="export_failed">Hindi ma-save ang file</string>
+    <string name="data_saver_on">Naka-on ang Data Saver. Maaaring hindi mag-sync ang mga app sa background.</string>
 </resources>

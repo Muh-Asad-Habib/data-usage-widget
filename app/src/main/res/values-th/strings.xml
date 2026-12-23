@@ -146,4 +146,5 @@
     <string name="export_csv">ส่งออก CSV</string>
     <string name="export_saved">บันทึก CSV แล้ว</string>
     <string name="export_failed">บันทึกไฟล์ไม่ได้</string>
+    <string name="data_saver_on">โปรแกรมประหยัดอินเทอร์เน็ตเปิดอยู่ แอปอาจไม่ซิงค์ในเบื้องหลัง</string>
 </resources>

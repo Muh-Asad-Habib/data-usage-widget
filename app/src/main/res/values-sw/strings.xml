@@ -146,4 +146,5 @@
     <string name="export_csv">Hamisha CSV</string>
     <string name="export_saved">CSV imehifadhiwa</string>
     <string name="export_failed">Imeshindwa kuhifadhi faili</string>
+    <string name="data_saver_on">Kiokoa Data kimewashwa. Huenda programu zisisawazishe chinichini.</string>
 </resources>

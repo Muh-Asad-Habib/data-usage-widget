@@ -146,4 +146,5 @@
     <string name="export_csv">تصدير CSV</string>
     <string name="export_saved">تم حفظ ملف CSV</string>
     <string name="export_failed">تعذّر حفظ الملف</string>
+    <string name="data_saver_on">توفير البيانات مفعّل. قد لا تتم مزامنة التطبيقات في الخلفية.</string>
 </resources>

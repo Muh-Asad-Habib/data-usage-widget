@@ -146,4 +146,5 @@
     <string name="export_csv">CSV をエクスポート</string>
     <string name="export_saved">CSV を保存しました</string>
     <string name="export_failed">ファイルを保存できませんでした</string>
+    <string name="data_saver_on">データセーバーがオンです。アプリがバックグラウンドで同期されない場合があります。</string>
 </resources>

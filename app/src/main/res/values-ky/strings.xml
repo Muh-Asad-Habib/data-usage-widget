@@ -146,4 +146,5 @@
     <string name="export_csv">CSV экспорттоо</string>
     <string name="export_saved">CSV сакталды</string>
     <string name="export_failed">Файл сакталган жок</string>
+    <string name="data_saver_on">Трафикти үнөмдөө күйүк. Колдонмолор фондо шайкештелбей калышы мүмкүн.</string>
 </resources>

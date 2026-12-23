@@ -146,4 +146,5 @@
     <string name="export_csv">Vie CSV</string>
     <string name="export_saved">CSV tallennettu</string>
     <string name="export_failed">Tiedostoa ei voitu tallentaa</string>
+    <string name="data_saver_on">Datan säästö on päällä. Sovellukset eivät ehkä synkronoi taustalla.</string>
 </resources>

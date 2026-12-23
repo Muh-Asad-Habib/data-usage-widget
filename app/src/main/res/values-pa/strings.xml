@@ -146,4 +146,5 @@
     <string name="export_csv">CSV ਨਿਰਯਾਤ ਕਰੋ</string>
     <string name="export_saved">CSV ਰੱਖਿਅਤ ਕੀਤੀ ਗਈ</string>
     <string name="export_failed">ਫ਼ਾਈਲ ਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ</string>
+    <string name="data_saver_on">ਡਾਟਾ ਸੇਵਰ ਚਾਲੂ ਹੈ। ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਐਪਾਂ ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਸਿੰਕ ਨਾ ਹੋਣ।</string>
 </resources>

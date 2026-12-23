@@ -146,4 +146,5 @@
     <string name="export_csv">CSV eksport qilish</string>
     <string name="export_saved">CSV saqlandi</string>
     <string name="export_failed">Faylni saqlab bo\'lmadi</string>
+    <string name="data_saver_on">Trafikni tejash yoqilgan. Ilovalar fonda sinxronlanmasligi mumkin.</string>
 </resources>

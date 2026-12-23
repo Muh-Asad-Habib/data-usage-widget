@@ -82,6 +82,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     var ssids by mutableStateOf<List<SsidUsage>>(emptyList())
     var location by mutableStateOf(WifiLog.hasLocation(app))
     var locationOn by mutableStateOf(WifiLog.locationOn(app))
+    var dataSaver by mutableStateOf(false)
     var updatedAt by mutableStateOf(0L)
 
     var dashDay by mutableStateOf(LocalDate.now(Periods.zone))
@@ -132,6 +133,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         granted = UsageAccess.granted(ctx)
         location = WifiLog.hasLocation(ctx)
         locationOn = WifiLog.locationOn(ctx)
+        dataSaver = ctx.getSystemService(android.net.ConnectivityManager::class.java)?.restrictBackgroundStatus
+            .let { it != null && it != android.net.ConnectivityManager.RESTRICT_BACKGROUND_STATUS_DISABLED }
         if (!granted) return
         val r = Periods.range(Period.TODAY)
         range = r

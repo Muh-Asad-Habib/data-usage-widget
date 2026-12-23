@@ -146,4 +146,5 @@
     <string name="export_csv">ສົ່ງອອກ CSV</string>
     <string name="export_saved">ບັນທຶກ CSV ແລ້ວ</string>
     <string name="export_failed">ບໍ່ສາມາດບັນທຶກໄຟລ໌ໄດ້</string>
+    <string name="data_saver_on">ຕົວປະຢັດຂໍ້ມູນເປີດຢູ່. ແອັບອາດບໍ່ຊິ້ງຂໍ້ມູນໃນພື້ນຫຼັງ.</string>
 </resources>

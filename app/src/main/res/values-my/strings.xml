@@ -146,4 +146,5 @@
     <string name="export_csv">CSV ထုတ်ယူရန်</string>
     <string name="export_saved">CSV သိမ်းပြီးပါပြီ</string>
     <string name="export_failed">ဖိုင်ကို သိမ်း၍မရပါ</string>
+    <string name="data_saver_on">ဒေတာချွေတာမှု ဖွင့်ထားသည်။ နောက်ခံတွင် အက်ပ်များ စင့်ခ်မလုပ်နိုင်ပါ။</string>
 </resources>

@@ -146,4 +146,5 @@
     <string name="export_csv">Exportera CSV</string>
     <string name="export_saved">CSV sparad</string>
     <string name="export_failed">Det gick inte att spara filen</string>
+    <string name="data_saver_on">Databesparing är på. Appar kanske inte synkroniseras i bakgrunden.</string>
 </resources>

@@ -146,4 +146,5 @@
     <string name="export_csv">CSV exportálása</string>
     <string name="export_saved">CSV mentve</string>
     <string name="export_failed">Nem sikerült menteni a fájlt</string>
+    <string name="data_saver_on">Az Adatforgalom-csökkentő be van kapcsolva. Előfordulhat, hogy az alkalmazások nem szinkronizálnak a háttérben.</string>
 </resources>

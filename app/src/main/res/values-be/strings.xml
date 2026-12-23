@@ -146,4 +146,5 @@
     <string name="export_csv">Экспартаваць CSV</string>
     <string name="export_saved">CSV захаваны</string>
     <string name="export_failed">Не ўдалося захаваць файл</string>
+    <string name="data_saver_on">Эканомія трафіка ўключана. Праграмы могуць не сінхранізавацца ў фоне.</string>
 </resources>

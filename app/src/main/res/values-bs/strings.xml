@@ -146,4 +146,5 @@
     <string name="export_csv">Izvezi CSV</string>
     <string name="export_saved">CSV je sačuvan</string>
     <string name="export_failed">Nije moguće sačuvati fajl</string>
+    <string name="data_saver_on">Ušteda podataka je uključena. Aplikacije se možda neće sinhronizirati u pozadini.</string>
 </resources>

@@ -146,4 +146,5 @@
     <string name="export_csv">Esporta CSV</string>
     <string name="export_saved">CSV salvato</string>
     <string name="export_failed">Impossibile salvare il file</string>
+    <string name="data_saver_on">Risparmio dati è attivo. Le app potrebbero non sincronizzarsi in background.</string>
 </resources>

@@ -146,4 +146,5 @@
     <string name="export_csv">Εξαγωγή CSV</string>
     <string name="export_saved">Το CSV αποθηκεύτηκε</string>
     <string name="export_failed">Δεν ήταν δυνατή η αποθήκευση του αρχείου</string>
+    <string name="data_saver_on">Η Εξοικονόμηση δεδομένων είναι ενεργή. Οι εφαρμογές ίσως δεν συγχρονίζονται στο παρασκήνιο.</string>
 </resources>

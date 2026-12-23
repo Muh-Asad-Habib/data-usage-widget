@@ -146,4 +146,5 @@
     <string name="export_csv">Արտահանել CSV</string>
     <string name="export_saved">CSV-ն պահվեց</string>
     <string name="export_failed">Չհաջողվեց պահել ֆայլը</string>
+    <string name="data_saver_on">Թրաֆիկի տնտեսումը միացված է։ Հավելվածները կարող են ֆոնային ռեժիմում չհամաժամացվել։</string>
 </resources>

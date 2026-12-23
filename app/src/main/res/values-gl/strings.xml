@@ -146,4 +146,5 @@
     <string name="export_csv">Exportar CSV</string>
     <string name="export_saved">Gardouse o CSV</string>
     <string name="export_failed">Non se puido gardar o ficheiro</string>
+    <string name="data_saver_on">O Aforro de datos está activado. É posible que as aplicacións non se sincronicen en segundo plano.</string>
 </resources>

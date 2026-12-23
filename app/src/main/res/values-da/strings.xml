@@ -146,4 +146,5 @@
     <string name="export_csv">Eksportér CSV</string>
     <string name="export_saved">CSV gemt</string>
     <string name="export_failed">Filen kunne ikke gemmes</string>
+    <string name="data_saver_on">Datasparefunktion er slået til. Apps synkroniserer muligvis ikke i baggrunden.</string>
 </resources>

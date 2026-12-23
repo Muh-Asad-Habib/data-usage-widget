@@ -146,4 +146,5 @@
     <string name="export_csv">صادر کردن CSV</string>
     <string name="export_saved">CSV ذخیره شد</string>
     <string name="export_failed">فایل ذخیره نشد</string>
+    <string name="data_saver_on">صرفه‌جویی داده روشن است. ممکن است برنامه‌ها در پس‌زمینه همگام‌سازی نشوند.</string>
 </resources>

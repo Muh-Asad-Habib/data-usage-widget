@@ -146,4 +146,5 @@
     <string name="export_csv">CSV ላክ</string>
     <string name="export_saved">CSV ተቀምጧል</string>
     <string name="export_failed">ፋይሉን ማስቀመጥ አልተቻለም</string>
+    <string name="data_saver_on">ዳታ ቆጣቢ በርቷል። መተግበሪያዎች ከበስተጀርባ ላያመሳስሉ ይችላሉ።</string>
 </resources>

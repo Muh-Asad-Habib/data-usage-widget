@@ -146,4 +146,5 @@
     <string name="export_csv">CSV برآمد کریں</string>
     <string name="export_saved">CSV محفوظ ہو گئی</string>
     <string name="export_failed">فائل محفوظ نہیں ہو سکی</string>
+    <string name="data_saver_on">ڈیٹا سیور آن ہے۔ ہو سکتا ہے ایپس پس منظر میں مطابقت پذیر نہ ہوں۔</string>
 </resources>

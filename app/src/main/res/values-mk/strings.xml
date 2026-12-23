@@ -146,4 +146,5 @@
     <string name="export_csv">Извези CSV</string>
     <string name="export_saved">CSV е зачуван</string>
     <string name="export_failed">Датотеката не можеше да се зачува</string>
+    <string name="data_saver_on">Штедачот на интернет е вклучен. Апликациите можеби нема да се синхронизираат во заднина.</string>
 </resources>

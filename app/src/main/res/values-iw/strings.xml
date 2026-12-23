@@ -146,4 +146,5 @@
     <string name="export_csv">ייצוא CSV</string>
     <string name="export_saved">קובץ ה-CSV נשמר</string>
     <string name="export_failed">לא ניתן היה לשמור את הקובץ</string>
+    <string name="data_saver_on">חוסך הנתונים מופעל. ייתכן שאפליקציות לא יסתנכרנו ברקע.</string>
 </resources>

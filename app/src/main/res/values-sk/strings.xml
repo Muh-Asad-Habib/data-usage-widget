@@ -146,4 +146,5 @@
     <string name="export_csv">Exportovať CSV</string>
     <string name="export_saved">CSV bolo uložené</string>
     <string name="export_failed">Súbor sa nepodarilo uložiť</string>
+    <string name="data_saver_on">Šetrič dát je zapnutý. Aplikácie sa nemusia synchronizovať na pozadí.</string>
 </resources>

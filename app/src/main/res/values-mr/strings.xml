@@ -146,4 +146,5 @@
     <string name="export_csv">CSV एक्सपोर्ट करा</string>
     <string name="export_saved">CSV सेव्ह केली</string>
     <string name="export_failed">फाइल सेव्ह करता आली नाही</string>
+    <string name="data_saver_on">डेटा सेव्हर सुरू आहे. ॲप्स बॅकग्राउंडमध्ये सिंक होणार नाहीत असे होऊ शकते.</string>
 </resources>

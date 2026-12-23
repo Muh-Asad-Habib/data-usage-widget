@@ -146,4 +146,5 @@
     <string name="export_csv">Xuất CSV</string>
     <string name="export_saved">Đã lưu CSV</string>
     <string name="export_failed">Không lưu được tệp</string>
+    <string name="data_saver_on">Trình tiết kiệm dữ liệu đang bật. Ứng dụng có thể không đồng bộ trong nền.</string>
 </resources>

@@ -146,4 +146,5 @@
     <string name="export_csv">Експортиране на CSV</string>
     <string name="export_saved">CSV файлът е запазен</string>
     <string name="export_failed">Файлът не можа да бъде запазен</string>
+    <string name="data_saver_on">Икономията на данни е включена. Приложенията може да не се синхронизират на заден план.</string>
 </resources>

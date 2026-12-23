@@ -189,6 +189,7 @@ fun HomeScreen(vm: MainViewModel) {
             item { PermissionCard() }
             return@Page
         }
+        if (vm.dataSaver) item { DataSaverHint() }
         item { HeroCard(L.s(R.string.today), vm.summary, vm.net, vm.loading) { vm.openDashboard() } }
         item { Tiles(vm.summary, vm.net) }
         if (vm.net != Net.MOBILE) item { SsidCard(vm) }
@@ -197,6 +198,18 @@ fun HomeScreen(vm: MainViewModel) {
         item { BackgroundWatch(vm.summary) { vm.open(Screen.Detail(it, L.s(R.string.today))) } }
     }
 
+}
+
+/** Shown while the system Data Saver is on; opens its settings page. */
+@Composable
+private fun DataSaverHint() {
+    val ctx = LocalContext.current
+    Hint(L.s(R.string.data_saver_on)) {
+        val pages = listOf("android.settings.DATA_SAVER_SETTINGS", Settings.ACTION_DATA_USAGE_SETTINGS, Settings.ACTION_WIRELESS_SETTINGS)
+        pages.firstOrNull { a ->
+            try { ctx.startActivity(android.content.Intent(a)); true } catch (_: android.content.ActivityNotFoundException) { false }
+        }
+    }
 }
 
 @Composable

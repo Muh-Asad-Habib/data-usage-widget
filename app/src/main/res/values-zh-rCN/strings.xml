@@ -146,4 +146,5 @@
     <string name="export_csv">导出 CSV</string>
     <string name="export_saved">CSV 已保存</string>
     <string name="export_failed">无法保存文件</string>
+    <string name="data_saver_on">流量节省程序已开启。应用可能无法在后台同步。</string>
 </resources>

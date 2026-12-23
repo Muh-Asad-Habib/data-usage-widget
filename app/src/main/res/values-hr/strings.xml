@@ -146,4 +146,5 @@
     <string name="export_csv">Izvezi CSV</string>
     <string name="export_saved">CSV je spremljen</string>
     <string name="export_failed">Datoteka se nije mogla spremiti</string>
+    <string name="data_saver_on">Štednja podatkovnog prometa je uključena. Aplikacije se možda neće sinkronizirati u pozadini.</string>
 </resources>

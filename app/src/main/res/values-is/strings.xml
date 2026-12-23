@@ -146,4 +146,5 @@
     <string name="export_csv">Flytja út CSV</string>
     <string name="export_saved">CSV vistað</string>
     <string name="export_failed">Ekki tókst að vista skrána</string>
+    <string name="data_saver_on">Gagnasparnaður er virkur. Forrit samstillast hugsanlega ekki í bakgrunni.</string>
 </resources>

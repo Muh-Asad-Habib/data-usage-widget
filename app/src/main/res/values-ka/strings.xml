@@ -146,4 +146,5 @@
     <string name="export_csv">CSV-ის ექსპორტი</string>
     <string name="export_saved">CSV შენახულია</string>
     <string name="export_failed">ფაილის შენახვა ვერ მოხერხდა</string>
+    <string name="data_saver_on">მონაცემთა დამზოგი ჩართულია. აპებმა შეიძლება ფონურ რეჟიმში ვერ შეასრულონ სინქრონიზაცია.</string>
 </resources>

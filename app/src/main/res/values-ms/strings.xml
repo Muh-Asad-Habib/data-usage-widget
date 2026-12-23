@@ -146,4 +146,5 @@
     <string name="export_csv">Eksport CSV</string>
     <string name="export_saved">CSV disimpan</string>
     <string name="export_failed">Tidak dapat menyimpan fail</string>
+    <string name="data_saver_on">Penjimat Data dihidupkan. Apl mungkin tidak menyegerak di latar belakang.</string>
 </resources>

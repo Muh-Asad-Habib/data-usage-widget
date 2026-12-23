@@ -146,4 +146,5 @@
     <string name="export_csv">Eksporto CSV</string>
     <string name="export_saved">CSV u ruajt</string>
     <string name="export_failed">Skedari nuk mund të ruhej</string>
+    <string name="data_saver_on">Kursyesi i të dhënave është aktiv. Aplikacionet mund të mos sinkronizohen në sfond.</string>
 </resources>

@@ -146,4 +146,5 @@
     <string name="export_csv">CSV экспорттау</string>
     <string name="export_saved">CSV сақталды</string>
     <string name="export_failed">Файлды сақтау мүмкін болмады</string>
+    <string name="data_saver_on">Трафикті үнемдеу қосулы. Қолданбалар фондық режимде синхрондалмауы мүмкін.</string>
 </resources>

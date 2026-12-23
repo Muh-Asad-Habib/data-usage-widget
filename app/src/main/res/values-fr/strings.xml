@@ -146,4 +146,5 @@
     <string name="export_csv">Exporter en CSV</string>
     <string name="export_saved">CSV enregistré</string>
     <string name="export_failed">Impossible d\'enregistrer le fichier</string>
+    <string name="data_saver_on">L\'économiseur de données est activé. Les applis risquent de ne pas se synchroniser en arrière-plan.</string>
 </resources>

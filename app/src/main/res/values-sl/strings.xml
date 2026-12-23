@@ -146,4 +146,5 @@
     <string name="export_csv">Izvozi CSV</string>
     <string name="export_saved">CSV je shranjen</string>
     <string name="export_failed">Datoteke ni bilo mogoče shraniti</string>
+    <string name="data_saver_on">Varčevanje s podatki je vklopljeno. Aplikacije se morda ne bodo sinhronizirale v ozadju.</string>
 </resources>

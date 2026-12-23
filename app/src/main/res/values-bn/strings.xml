@@ -146,4 +146,5 @@
     <string name="export_csv">CSV এক্সপোর্ট করুন</string>
     <string name="export_saved">CSV সেভ হয়েছে</string>
     <string name="export_failed">ফাইলটি সেভ করা যায়নি</string>
+    <string name="data_saver_on">ডেটা সেভার চালু আছে। অ্যাপগুলি ব্যাকগ্রাউন্ডে সিঙ্ক নাও করতে পারে।</string>
 </resources>
