@@ -22,7 +22,10 @@
 
 ---
 
-## What's new in v1.4.0
+## What's new
+
+<details open>
+<summary><b>v1.4.0</b></summary>
 
 - **New:** billing cycle start day, so This month and Last month match your carrier's bill (set it at the bottom of either screen)
 - **New:** roaming data shown under Mobile data when you have used any
@@ -30,20 +33,28 @@
 - **New:** a hint on Home when Data Saver is on, with a shortcut to its setting
 - **New:** Quick Settings tile with today's usage; add it from the Widgets screen
 
-### v1.3.0
+</details>
+
+<details>
+<summary><b>v1.3.0</b></summary>
 
 - **New:** follows your phone's language, with 79 languages available, including Arabic, Persian, Hebrew, Urdu, Chinese, Japanese, Korean, Hindi and Thai
 - **New:** full right-to-left layout for Arabic, Persian, Hebrew and Urdu, including charts and the widget bar
 - **Improved:** dates, numbers and percentages use your language's format, including local digits
 - **Fixed:** app names update right away when you change the language
 
-### v1.2.7
+</details>
+
+<details>
+<summary><b>v1.2.7</b></summary>
 
 - **Fixed:** text overlapping or getting cut off when the system font size is set large
 - **Fixed:** widget text clipped at large font sizes; the widget title now shrinks to fit so the time is not cut off
 - **Fixed:** chip labels in widget settings no longer overflow
 - **Fixed:** numbers and units shown in the wrong order in right-to-left languages such as Arabic
 - The permission screen is now translated into every supported language
+
+</details>
 
 [Full changelog](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 

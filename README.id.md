@@ -22,7 +22,10 @@
 
 ---
 
-## Yang baru di v1.4.0
+## Yang baru
+
+<details open>
+<summary><b>v1.4.0</b></summary>
 
 - **Baru:** tanggal awal siklus tagihan, sehingga Bulan ini dan Bulan lalu sesuai tagihan operator (atur di bagian bawah kedua layar itu)
 - **Baru:** data roaming tampil di bawah Data seluler bila pernah terpakai
@@ -30,20 +33,28 @@
 - **Baru:** petunjuk di Beranda saat Penghemat Data aktif, dengan pintasan ke setelannya
 - **Baru:** tile Setelan Cepat berisi pemakaian hari ini; tambahkan dari layar Widget
 
-### v1.3.0
+</details>
+
+<details>
+<summary><b>v1.3.0</b></summary>
 
 - **Baru:** mengikuti bahasa HP, tersedia 79 bahasa termasuk Arab, Persia, Ibrani, Urdu, Mandarin, Jepang, Korea, Hindi, dan Thai
 - **Baru:** tata letak kanan-ke-kiri penuh untuk Arab, Persia, Ibrani, dan Urdu, termasuk grafik dan bar widget
 - **Ditingkatkan:** tanggal, angka, dan persen mengikuti format bahasa, termasuk angka lokal
 - **Diperbaiki:** nama aplikasi langsung berganti saat bahasa diubah
 
-### v1.2.7
+</details>
+
+<details>
+<summary><b>v1.2.7</b></summary>
 
 - **Diperbaiki:** teks bertumpuk atau terpotong saat ukuran huruf sistem diperbesar
 - **Diperbaiki:** teks widget terpotong pada huruf besar; judul widget kini mengecil otomatis agar jam tidak terpotong
 - **Diperbaiki:** label pilihan di pengaturan widget tidak lagi meluber
 - **Diperbaiki:** urutan angka dan satuan terbalik pada bahasa kanan-ke-kiri seperti Arab
 - Layar izin kini diterjemahkan ke semua bahasa yang didukung
+
+</details>
 
 [Riwayat perubahan lengkap](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 
