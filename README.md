@@ -112,8 +112,10 @@ Apps that send data in the background are highlighted, a useful hint when checki
 ### Apps and networks
 - Per-app usage with foreground and background split
 - Filter by All, Wi-Fi or Mobile data
+- Roaming data shown under Mobile data when you have used any
 - Usage per Wi-Fi network (SSID), recorded on the device
 - Background uploads list to catch apps that quietly send data
+- A hint on Home when Data Saver is on, with a shortcut to its setting
 
 </td>
 <td width="45%" align="center">

@@ -112,8 +112,10 @@ Aplikasi yang mengirim data di latar belakang ditandai, sehingga berguna sebagai
 ### Aplikasi dan jaringan
 - Pemakaian per aplikasi dengan rincian latar depan dan latar belakang
 - Filter Semua, Wi-Fi, atau Data seluler
+- Data roaming tampil di bawah Data seluler bila pernah terpakai
 - Pemakaian per jaringan Wi-Fi (SSID), dicatat di perangkat
 - Daftar unggahan latar belakang untuk menemukan aplikasi yang diam-diam mengirim data
+- Petunjuk di Beranda saat Penghemat Data aktif, dengan pintasan ke setelannya
 
 </td>
 <td width="45%" align="center">
