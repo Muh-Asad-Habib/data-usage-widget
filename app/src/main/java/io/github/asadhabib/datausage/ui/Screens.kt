@@ -456,7 +456,7 @@ internal fun AppRow(a: AppUsage, net: Net, max: Long, onClick: (AppUsage) -> Uni
             Bar(v.total.toFloat() / max)
             Spacer(Modifier.height(4.dp))
             Text(
-                listOf("Wi-Fi " + Fmt.bytes(a.wifi.total), "Data " + Fmt.bytes(a.mobile.total), "↑" + Fmt.bytes(v.tx))
+                listOf("Wi-Fi " + Fmt.bytes(a.wifi.total), L.s(R.string.mobile) + " " + Fmt.bytes(a.mobile.total), "↑" + Fmt.bytes(v.tx))
                     .joinToString(" · ") { Fmt.ltr(it.replace(' ', '\u00A0')) },
                 fontSize = 12.sp, lineHeight = 16.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2,
             )
