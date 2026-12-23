@@ -8,14 +8,14 @@
 
 **Lihat ke mana setiap megabyte pergi.** Pemakaian Wi-Fi dan data seluler per aplikasi dan per jaringan Wi-Fi, langsung di layar utama.
 
-[![Rilis](https://img.shields.io/badge/Rilis-v1.4.0-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
+[![Rilis](https://img.shields.io/badge/Rilis-v1.4.1-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
 [![Unduhan](https://img.shields.io/github/downloads/Muh-Asad-Habib/data-usage-widget/total?style=flat-square&color=2F6BFF&label=Unduhan&cacheSeconds=3600)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-34A853?style=flat-square&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Tanpa internet](https://img.shields.io/badge/Izin-Tanpa%20internet-111827?style=flat-square)
 [![Lisensi: MIT](https://img.shields.io/badge/Lisensi-MIT-6B7280?style=flat-square)](LICENSE)
 
-<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.4.0/DataWatch-v1.4.0.apk"><img src="https://img.shields.io/badge/Unduh%20APK-v1.4.0%20%C2%B7%202.0%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Unduh APK" height="44"></a>
+<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.4.1/DataWatch-v1.4.1.apk"><img src="https://img.shields.io/badge/Unduh%20APK-v1.4.1%20%C2%B7%202.0%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Unduh APK" height="44"></a>
 
 <sub>Ada juga untuk komputer: <a href="https://github.com/Muh-Asad-Habib/data-watch-desktop/blob/main/README.id.md">Data Watch Desktop</a> untuk Windows, Linux, dan macOS.</sub>
 </div>
@@ -25,13 +25,20 @@
 ## Yang baru
 
 <details open>
+<summary><b>v1.4.1</b></summary>
+
+- **Diperbaiki:** tombol OK di pemilih rentang tanggal, tab laporan mingguan, dan nama widget di layar Widget kini mengikuti bahasa (tab minggu menampilkan tanggal awal)
+- **Dihapus:** tile Setelan Cepat, karena tidak pernah muncul sebelum ditambahkan manual; widget layar utama sudah menjalankan fungsi yang sama
+
+</details>
+
+<details>
 <summary><b>v1.4.0</b></summary>
 
 - **Baru:** tanggal awal siklus tagihan, sehingga Bulan ini dan Bulan lalu sesuai tagihan operator (atur di bagian bawah kedua layar itu)
 - **Baru:** data roaming tampil di bawah Data seluler bila pernah terpakai
 - **Baru:** ekspor rentang mana saja ke CSV dari bagian bawah layar periode dan laporan mingguan
 - **Baru:** petunjuk di Beranda saat Penghemat Data aktif, dengan pintasan ke setelannya
-- **Baru:** tile Setelan Cepat berisi pemakaian hari ini; tambahkan dari layar Widget
 
 </details>
 
@@ -42,17 +49,6 @@
 - **Baru:** tata letak kanan-ke-kiri penuh untuk Arab, Persia, Ibrani, dan Urdu, termasuk grafik dan bar widget
 - **Ditingkatkan:** tanggal, angka, dan persen mengikuti format bahasa, termasuk angka lokal
 - **Diperbaiki:** nama aplikasi langsung berganti saat bahasa diubah
-
-</details>
-
-<details>
-<summary><b>v1.2.7</b></summary>
-
-- **Diperbaiki:** teks bertumpuk atau terpotong saat ukuran huruf sistem diperbesar
-- **Diperbaiki:** teks widget terpotong pada huruf besar; judul widget kini mengecil otomatis agar jam tidak terpotong
-- **Diperbaiki:** label pilihan di pengaturan widget tidak lagi meluber
-- **Diperbaiki:** urutan angka dan satuan terbalik pada bahasa kanan-ke-kiri seperti Arab
-- Layar izin kini diterjemahkan ke semua bahasa yang didukung
 
 </details>
 
@@ -131,7 +127,6 @@ Aplikasi yang mengirim data di latar belakang ditandai, sehingga berguna sebagai
 - Pilih periode, jaringan, dan apa yang ditampilkan
 - Preset latar, warna sendiri, gradien, atau gambar Anda
 - Transparansi, efek blur, dan sudut membulat
-- Tile Setelan Cepat berisi pemakaian hari ini
 
 ### Ringan, cepat, dan privat
 - Sekitar 2 MB, tanpa layanan latar belakang yang memakan RAM
@@ -149,7 +144,7 @@ Aplikasi yang mengirim data di latar belakang ditandai, sehingga berguna sebagai
 
 ## Instalasi
 
-1. [Unduh APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.4.0/DataWatch-v1.4.0.apk) lalu buka (izinkan "Instal aplikasi tidak dikenal").
+1. [Unduh APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.4.1/DataWatch-v1.4.1.apk) lalu buka (izinkan "Instal aplikasi tidak dikenal").
 2. Buka **Data Watch** dan berikan **Akses penggunaan**.
 3. Opsional: izinkan **Lokasi** untuk menampilkan nama Wi-Fi (Android memerlukannya untuk membaca SSID). Pilih **Sepanjang waktu** agar nama tetap tercatat saat aplikasi tertutup.
 4. Tekan lama layar utama, ketuk **Widget**, lalu tambahkan **Data Watch**.
