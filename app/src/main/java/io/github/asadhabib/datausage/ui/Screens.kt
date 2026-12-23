@@ -247,7 +247,7 @@ internal fun HeroCard(label: String, s: UsageSummary, net: Net, loading: Boolean
             Spacer(Modifier.width(12.dp))
             Box(contentAlignment = Alignment.Center) {
                 Donut(apps.take(3).map { it.of(net).total }, total, Modifier.size(104.dp), stroke = 14.dp)
-                Text("${apps.size}\n" + L.s(R.string.apps), fontSize = 12.sp, lineHeight = 14.sp, textAlign = TextAlign.Center,
+                Text("%d\n".format(apps.size) + L.s(R.string.apps), fontSize = 12.sp, lineHeight = 14.sp, textAlign = TextAlign.Center,
                     color = MaterialTheme.colorScheme.onSurfaceVariant, fontWeight = FontWeight.SemiBold)
             }
         }
@@ -300,7 +300,7 @@ internal fun RowScope.Tile(icon: Int, c: Color, label: String, value: String, sh
                 Ico(icon, c, 18.dp)
             }
             Spacer(Modifier.weight(1f))
-            if (share != null) Text("${(share * 100).roundToInt()}%", fontSize = 12.sp, fontWeight = FontWeight.Bold, color = c)
+            if (share != null) Text("%d%%".format((share * 100).roundToInt()), fontSize = 12.sp, fontWeight = FontWeight.Bold, color = c)
         }
         Spacer(Modifier.height(12.dp))
         Text(value, fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 26.sp)
@@ -414,7 +414,7 @@ internal fun LazyListScope.appList(
 ) {
     val apps = s.appsBy(net)
     val max = apps.firstOrNull()?.of(net)?.total ?: 1L
-    item { SectionTitle(L.s(R.string.apps_2), "${apps.size}") }
+    item { SectionTitle(L.s(R.string.apps_2), "%d".format(apps.size)) }
     if (apps.isEmpty()) {
         item { SCard { Text(L.s(R.string.no_usage_for_this_period), color = MaterialTheme.colorScheme.onSurfaceVariant) } }
         return

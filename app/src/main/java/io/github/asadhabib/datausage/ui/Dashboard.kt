@@ -179,7 +179,7 @@ private fun CycleDialog(current: Int, onDismiss: () -> Unit, onPick: (Int) -> Un
                                 Modifier.weight(1f).padding(2.dp).height(36.dp).clip(CircleShape)
                                     .background(if (sel) cs.primary else Color.Transparent).clickable { onPick(d) },
                                 contentAlignment = Alignment.Center,
-                            ) { Text("$d", color = if (sel) cs.onPrimary else cs.onSurface, fontWeight = if (sel) FontWeight.Bold else FontWeight.Normal) }
+                            ) { Text("%d".format(d), color = if (sel) cs.onPrimary else cs.onSurface, fontWeight = if (sel) FontWeight.Bold else FontWeight.Normal) }
                         }
                         repeat(7 - week.size) { Spacer(Modifier.weight(1f)) }
                     }

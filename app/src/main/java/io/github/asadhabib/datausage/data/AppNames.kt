@@ -34,7 +34,7 @@ object AppNames {
                     val label = try {
                         pm.getApplicationLabel(pm.getApplicationInfo(main, 0)).toString()
                     } catch (_: Exception) { main }
-                    (if (pkgs.size > 1) "$label +${pkgs.size - 1}" else label) to main
+                    (if (pkgs.size > 1) "$label +" + "%d".format(pkgs.size - 1) else label) to main
                 }
             }
         }

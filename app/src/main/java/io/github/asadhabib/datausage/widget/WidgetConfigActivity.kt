@@ -271,25 +271,25 @@ class WidgetConfigActivity : ComponentActivity() {
                             Style.GRADIENT -> Pad {
                                 ColorPick(cfg.color1) { cfg = cfg.copy(color1 = it) }
                                 ColorPick(cfg.color2) { cfg = cfg.copy(color2 = it) }
-                                StepSlider(L.s(R.string.gradient_angle), "${cfg.gradientAngle}°", cfg.gradientAngle, 0..360, 0) { cfg = cfg.copy(gradientAngle = it) }
+                                StepSlider(L.s(R.string.gradient_angle), "%d°".format(cfg.gradientAngle), cfg.gradientAngle, 0..360, 0) { cfg = cfg.copy(gradientAngle = it) }
                             }
                             Style.IMAGE -> {
                                 Line()
                                 ValueRow(L.s(R.string.style_image), L.s(R.string.change)) { pickImage() }
-                                Pad { StepSlider(L.s(R.string.darken), "${cfg.dim}%", cfg.dim, 0..80, 0) { cfg = cfg.copy(dim = it) } }
+                                Pad { StepSlider(L.s(R.string.darken), "%d%%".format(cfg.dim), cfg.dim, 0..80, 0) { cfg = cfg.copy(dim = it) } }
                             }
                             else -> {}
                         }
                         Line()
                         Pad {
-                            StepSlider(L.s(R.string.transparency), "${100 - cfg.opacity}%", 100 - cfg.opacity, 0..100, 0, checker = true) {
+                            StepSlider(L.s(R.string.transparency), "%d%%".format(100 - cfg.opacity), 100 - cfg.opacity, 0..100, 0, checker = true) {
                                 cfg = cfg.copy(opacity = 100 - it)
                             }
                         }
                         Line()
                         Pad { StepSlider(L.s(R.string.blur), blurNames[cfg.blur], cfg.blur, 0..3, 2) { cfg = cfg.copy(blur = it) } }
                         Line()
-                        Pad { StepSlider(L.s(R.string.corner_radius), "${cfg.radius} dp", cfg.radius, 0..40, 0) { cfg = cfg.copy(radius = it) } }
+                        Pad { StepSlider(L.s(R.string.corner_radius), "%d dp".format(cfg.radius), cfg.radius, 0..40, 0) { cfg = cfg.copy(radius = it) } }
                     }
                 }
                 if (cfg.showBg) Hint(L.s(R.string.blur_gives_the_widget_a))
@@ -318,7 +318,7 @@ class WidgetConfigActivity : ComponentActivity() {
                     SwitchRow(L.s(R.string.donut_chart), cfg.showDonut) { cfg = cfg.copy(showDonut = it) }
                     Line()
                     SwitchRow(L.s(R.string.top_apps), cfg.showApps) { cfg = cfg.copy(showApps = it) }
-                    if (cfg.showApps) Pad { StepSlider(L.s(R.string.number_of_apps), "${cfg.appCount}", cfg.appCount, 1..5, 3) { cfg = cfg.copy(appCount = it) } }
+                    if (cfg.showApps) Pad { StepSlider(L.s(R.string.number_of_apps), "%d".format(cfg.appCount), cfg.appCount, 1..5, 3) { cfg = cfg.copy(appCount = it) } }
                     Line()
                     SwitchRow(L.s(R.string.wi_fi_mobile_breakdown), cfg.showSplit) { cfg = cfg.copy(showSplit = it) }
                     Line()
