@@ -139,4 +139,7 @@
     <string name="download">Transferência</string>
     <string name="widgets">Widgets</string>
     <string name="hotspot_tethering">Zona Wi-Fi e ligação via telemóvel</string>
+    <string name="cycle_starts">O ciclo de faturação começa no</string>
+    <string name="cycle_day">Dia %1$d</string>
+    <string name="cycle_hint">Escolha o dia em que o seu tarifário móvel é renovado. Dia 1 = mês civil.</string>
 </resources>

@@ -139,4 +139,7 @@
     <string name="download">ჩამოტვირთვა</string>
     <string name="widgets">ვიჯეტები</string>
     <string name="hotspot_tethering">უსადენო ქსელი და ტეტერინგი</string>
+    <string name="cycle_starts">ბილინგის ციკლი იწყება</string>
+    <string name="cycle_day">დღე %1$d</string>
+    <string name="cycle_hint">აირჩიეთ დღე, როცა მობილური პაკეტი განახლდება. დღე 1 = კალენდარული თვე.</string>
 </resources>

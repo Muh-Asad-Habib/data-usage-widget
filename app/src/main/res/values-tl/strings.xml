@@ -139,4 +139,7 @@
     <string name="download">Download</string>
     <string name="widgets">Mga widget</string>
     <string name="hotspot_tethering">Hotspot at tethering</string>
+    <string name="cycle_starts">Nagsisimula ang billing cycle sa</string>
+    <string name="cycle_day">Araw %1$d</string>
+    <string name="cycle_hint">Piliin ang araw kung kailan nire-reset ang mobile plan. Araw 1 = buwan sa kalendaryo.</string>
 </resources>

@@ -139,4 +139,7 @@
     <string name="download">Aflaai</string>
     <string name="widgets">Legstukke</string>
     <string name="hotspot_tethering">Warmkol en verbinding</string>
+    <string name="cycle_starts">Faktureringsiklus begin op</string>
+    <string name="cycle_day">Dag %1$d</string>
+    <string name="cycle_hint">Kies die dag waarop jou mobiele plan herstel. Dag 1 = kalendermaand.</string>
 </resources>

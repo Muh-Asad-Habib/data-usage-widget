@@ -139,4 +139,7 @@
     <string name="download">Download</string>
     <string name="widgets">Widgets</string>
     <string name="hotspot_tethering">Hotspot og netdeling</string>
+    <string name="cycle_starts">Faktureringsperioden starter</string>
+    <string name="cycle_day">Dag %1$d</string>
+    <string name="cycle_hint">Vælg den dag, dit mobilabonnement nulstilles. Dag 1 = kalendermåned.</string>
 </resources>

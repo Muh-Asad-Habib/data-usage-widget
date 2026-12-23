@@ -139,4 +139,7 @@
     <string name="download">ഡൗൺലോഡ്</string>
     <string name="widgets">വിജറ്റുകൾ</string>
     <string name="hotspot_tethering">ഹോട്ട്‌സ്‌പോട്ടും ടെതറിംഗും</string>
+    <string name="cycle_starts">ബില്ലിംഗ് സൈക്കിൾ ആരംഭിക്കുന്നത്</string>
+    <string name="cycle_day">ദിവസം %1$d</string>
+    <string name="cycle_hint">നിങ്ങളുടെ മൊബൈൽ പ്ലാൻ റീസെറ്റ് ആകുന്ന ദിവസം തിരഞ്ഞെടുക്കുക. ദിവസം 1 = കലണ്ടർ മാസം.</string>
 </resources>

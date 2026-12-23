@@ -139,4 +139,7 @@
     <string name="download">Nedladdning</string>
     <string name="widgets">Widgetar</string>
     <string name="hotspot_tethering">Surfzon och internetdelning</string>
+    <string name="cycle_starts">Faktureringsperioden börjar</string>
+    <string name="cycle_day">Dag %1$d</string>
+    <string name="cycle_hint">Välj dagen då mobilabonnemanget nollställs. Dag 1 = kalendermånad.</string>
 </resources>

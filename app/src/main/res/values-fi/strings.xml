@@ -139,4 +139,7 @@
     <string name="download">Lataus</string>
     <string name="widgets">Widgetit</string>
     <string name="hotspot_tethering">Hotspot ja jaettu yhteys</string>
+    <string name="cycle_starts">Laskutuskausi alkaa</string>
+    <string name="cycle_day">%1$d. päivä</string>
+    <string name="cycle_hint">Valitse päivä, jolloin liittymän datapaketti nollautuu. Päivä 1 = kalenterikuukausi.</string>
 </resources>

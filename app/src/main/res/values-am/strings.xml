@@ -139,4 +139,7 @@
     <string name="download">አውርድ</string>
     <string name="widgets">ምግብሮች</string>
     <string name="hotspot_tethering">መገናኛ ነጥብ እና ማገናኘት</string>
+    <string name="cycle_starts">የክፍያ ዑደት የሚጀምረው</string>
+    <string name="cycle_day">ቀን %1$d</string>
+    <string name="cycle_hint">የሞባይል ጥቅልዎ የሚታደስበትን ቀን ይምረጡ። ቀን 1 = የቀን መቁጠሪያ ወር።</string>
 </resources>

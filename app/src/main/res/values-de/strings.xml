@@ -139,4 +139,7 @@
     <string name="download">Download</string>
     <string name="widgets">Widgets</string>
     <string name="hotspot_tethering">Hotspot &amp; Tethering</string>
+    <string name="cycle_starts">Abrechnungszeitraum beginnt am</string>
+    <string name="cycle_day">Tag %1$d</string>
+    <string name="cycle_hint">Wähle den Tag, an dem dein Mobilfunktarif neu startet. Tag 1 = Kalendermonat.</string>
 </resources>

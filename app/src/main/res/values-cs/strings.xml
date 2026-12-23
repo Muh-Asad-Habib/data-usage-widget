@@ -139,4 +139,7 @@
     <string name="download">Stahování</string>
     <string name="widgets">Widgety</string>
     <string name="hotspot_tethering">Hotspot a tethering</string>
+    <string name="cycle_starts">Zúčtovací období začíná</string>
+    <string name="cycle_day">Den %1$d</string>
+    <string name="cycle_hint">Vyberte den, kdy se obnovuje mobilní tarif. Den 1 = kalendářní měsíc.</string>
 </resources>

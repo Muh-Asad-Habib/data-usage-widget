@@ -139,4 +139,7 @@
     <string name="download">Download</string>
     <string name="widgets">Widgets</string>
     <string name="hotspot_tethering">Ponto de acesso e tethering</string>
+    <string name="cycle_starts">O ciclo de cobrança começa no</string>
+    <string name="cycle_day">Dia %1$d</string>
+    <string name="cycle_hint">Escolha o dia em que seu plano móvel é renovado. Dia 1 = mês do calendário.</string>
 </resources>

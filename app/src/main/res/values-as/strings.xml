@@ -139,4 +139,7 @@
     <string name="download">ডাউনল\'ড</string>
     <string name="widgets">ৱিজেট</string>
     <string name="hotspot_tethering">হটস্পট আৰু টেডাৰিং</string>
+    <string name="cycle_starts">বিলিং চক্ৰ আৰম্ভ হয়</string>
+    <string name="cycle_day">দিন %1$d</string>
+    <string name="cycle_hint">আপোনাৰ মোবাইল প্লেন নবীকৰণ হোৱা দিনটো বাছক। দিন 1 = কেলেণ্ডাৰ মাহ।</string>
 </resources>

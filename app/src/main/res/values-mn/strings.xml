@@ -139,4 +139,7 @@
     <string name="download">Татах</string>
     <string name="widgets">Виджет</string>
     <string name="hotspot_tethering">Хотспот ба модем</string>
+    <string name="cycle_starts">Төлбөрийн мөчлөг эхлэх</string>
+    <string name="cycle_day">Өдөр %1$d</string>
+    <string name="cycle_hint">Мобайл багц шинэчлэгддэг өдрийг сонгоно уу. Өдөр 1 = хуанлийн сар.</string>
 </resources>

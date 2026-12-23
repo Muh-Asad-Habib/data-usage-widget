@@ -139,4 +139,7 @@
     <string name="download">Tải xuống</string>
     <string name="widgets">Tiện ích</string>
     <string name="hotspot_tethering">Điểm phát sóng và chia sẻ kết nối</string>
+    <string name="cycle_starts">Chu kỳ thanh toán bắt đầu vào</string>
+    <string name="cycle_day">Ngày %1$d</string>
+    <string name="cycle_hint">Chọn ngày gói di động được đặt lại. Ngày 1 = tháng theo lịch.</string>
 </resources>

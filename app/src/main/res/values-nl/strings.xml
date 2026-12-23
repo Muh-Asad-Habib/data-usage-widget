@@ -139,4 +139,7 @@
     <string name="download">Download</string>
     <string name="widgets">Widgets</string>
     <string name="hotspot_tethering">Hotspot en tethering</string>
+    <string name="cycle_starts">Factuurperiode begint op</string>
+    <string name="cycle_day">Dag %1$d</string>
+    <string name="cycle_hint">Kies de dag waarop je mobiele abonnement opnieuw begint. Dag 1 = kalendermaand.</string>
 </resources>

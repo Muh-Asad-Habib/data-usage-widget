@@ -139,4 +139,7 @@
     <string name="download">تنزيل</string>
     <string name="widgets">التطبيقات المصغّرة</string>
     <string name="hotspot_tethering">نقطة الاتصال والربط</string>
+    <string name="cycle_starts">تبدأ دورة الفوترة في</string>
+    <string name="cycle_day">اليوم %1$d</string>
+    <string name="cycle_hint">اختر اليوم الذي تتجدد فيه باقة الجوال. اليوم 1 = الشهر الميلادي.</string>
 </resources>

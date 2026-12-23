@@ -31,16 +31,23 @@ object Periods {
             Period.TODAY -> Range(startOf(today), now)
             Period.YESTERDAY -> Range(startOf(today.minusDays(1)), startOf(today))
             Period.LAST_7 -> Range(startOf(today.minusDays(6)), now)
-            Period.THIS_MONTH -> Range(startOf(today.withDayOfMonth(1)), now)
+            Period.THIS_MONTH -> Range(startOf(cycleStart(today)), now)
             Period.LAST_MONTH -> {
-                val first = today.withDayOfMonth(1)
-                Range(startOf(first.minusMonths(1)), startOf(first))
+                val first = cycleStart(today)
+                Range(startOf(cycleStart(first.minusDays(1))), startOf(first))
             }
             Period.CUSTOM -> {
                 if (customStart <= 0 || customEnd <= 0) Range(startOf(today), now)
                 else Range(customStart, minOf(customEnd, now))
             }
         }
+    }
+
+    /** Latest billing-cycle start on or before [d]; short months use their last day. */
+    fun cycleStart(d: LocalDate, day: Int = Settings.cycleDay): LocalDate {
+        fun on(m: LocalDate) = m.withDayOfMonth(minOf(day, m.lengthOfMonth()))
+        val c = on(d)
+        return if (c.isAfter(d)) on(d.minusMonths(1)) else c
     }
 
     /** Locale-correct pattern for the given skeleton (e.g. "dMMM" → "MMM d" in en, "M月d日" in zh). */
@@ -53,9 +60,10 @@ object Periods {
     fun describe(p: Period, r: Range): String {
         val s = java.time.Instant.ofEpochMilli(r.start).atZone(zone).toLocalDate()
         val e = java.time.Instant.ofEpochMilli(r.end - 1).atZone(zone).toLocalDate()
-        return when (p) {
-            Period.TODAY, Period.YESTERDAY -> "${p.label}, ${dm.format(s)}"
-            Period.LAST_MONTH, Period.THIS_MONTH -> my.format(s).replaceFirstChar { it.uppercase() }
+        val month = p == Period.LAST_MONTH || p == Period.THIS_MONTH
+        return when {
+            p == Period.TODAY || p == Period.YESTERDAY -> "${p.label}, ${dm.format(s)}"
+            month && Settings.cycleDay == 1 -> my.format(s).replaceFirstChar { it.uppercase() }
             else -> if (s == e) dm.format(s) else "${dm.format(s)} – ${dm.format(e)}"
         }
     }

@@ -139,4 +139,7 @@
     <string name="download">Жүктеп алу</string>
     <string name="widgets">Виджеттер</string>
     <string name="hotspot_tethering">Хотспот және тетеринг</string>
+    <string name="cycle_starts">Төлем циклі басталады</string>
+    <string name="cycle_day">%1$d-күн</string>
+    <string name="cycle_hint">Мобильдік тариф жаңартылатын күнді таңдаңыз. 1-күн = күнтізбелік ай.</string>
 </resources>

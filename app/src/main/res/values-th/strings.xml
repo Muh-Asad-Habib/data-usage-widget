@@ -139,4 +139,7 @@
     <string name="download">ดาวน์โหลด</string>
     <string name="widgets">วิดเจ็ต</string>
     <string name="hotspot_tethering">ฮอตสปอตและการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="cycle_starts">รอบบิลเริ่ม</string>
+    <string name="cycle_day">วันที่ %1$d</string>
+    <string name="cycle_hint">เลือกวันที่แพ็กเกจมือถือรีเซ็ต วันที่ 1 = เดือนตามปฏิทิน</string>
 </resources>

@@ -139,4 +139,7 @@
     <string name="download">डाउनलोड</string>
     <string name="widgets">विजेट</string>
     <string name="hotspot_tethering">हॉटस्पॉट आणि टेदरिंग</string>
+    <string name="cycle_starts">बिलिंग सायकल सुरू होते</string>
+    <string name="cycle_day">दिवस %1$d</string>
+    <string name="cycle_hint">तुमचा मोबाइल प्लॅन रीसेट होतो तो दिवस निवडा. दिवस 1 = कॅलेंडर महिना.</string>
 </resources>

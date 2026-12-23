@@ -139,4 +139,7 @@
     <string name="download">Endirmə</string>
     <string name="widgets">Vidcetlər</string>
     <string name="hotspot_tethering">Hotspot və modem</string>
+    <string name="cycle_starts">Hesab dövrü başlayır</string>
+    <string name="cycle_day">Gün %1$d</string>
+    <string name="cycle_hint">Mobil tarifinizin yeniləndiyi günü seçin. Gün 1 = təqvim ayı.</string>
 </resources>

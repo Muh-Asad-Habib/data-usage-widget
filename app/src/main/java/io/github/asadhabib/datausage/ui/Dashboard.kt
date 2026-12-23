@@ -50,9 +50,12 @@ import androidx.compose.ui.unit.sp
 import io.github.asadhabib.datausage.data.Fmt
 import io.github.asadhabib.datausage.data.L
 import io.github.asadhabib.datausage.data.Net
+import io.github.asadhabib.datausage.data.Period
 import io.github.asadhabib.datausage.data.Periods
 import io.github.asadhabib.datausage.data.Range
+import io.github.asadhabib.datausage.data.Settings
 import io.github.asadhabib.datausage.R
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.DateRangePicker
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -117,16 +120,52 @@ private fun RangePicker(onDismiss: () -> Unit, onPick: (LocalDate, LocalDate) ->
 @Composable
 fun SpanScreen(vm: MainViewModel, s: Screen.Span) {
     var showAll by remember { mutableStateOf(false) }
+    var cycle by remember { mutableStateOf(false) }
     val sum = vm.spanSummary
+    if (cycle) CycleDialog(Settings.cycleDay, { cycle = false }) { cycle = false; vm.setCycle(it) }
     Page(s.title, onBack = { vm.back() }) {
-        item { HeroCard(s.title, sum, vm.spanNet, vm.spanLoading, null) }
+        val label = if (s.period != null && Settings.cycleDay != 1) "${s.title} · ${Periods.describe(s.period, s.r)}" else s.title
+        item { HeroCard(label, sum, vm.spanNet, vm.spanLoading, null) }
         if (vm.spanLoading) return@Page
         item { Tiles(sum, vm.spanNet) }
         if (vm.spanNet != Net.MOBILE && vm.location && vm.spanSsids.any { it.ssid != null }) item { SsidCard(vm, vm.spanSsids) }
         item { NetSelector(vm.spanNet) { vm.spanNet = it } }
         appList(sum, vm.spanNet, showAll, { showAll = !showAll }) { vm.open(Screen.Detail(it, s.title)) }
         item { BackgroundWatch(sum) { vm.open(Screen.Detail(it, s.title)) } }
+        if (s.period == Period.THIS_MONTH || s.period == Period.LAST_MONTH) item {
+            SCard { SpanRow(L.s(R.string.cycle_starts), L.s(R.string.cycle_day, Settings.cycleDay)) { cycle = true } }
+        }
     }
+}
+
+@Composable
+private fun CycleDialog(current: Int, onDismiss: () -> Unit, onPick: (Int) -> Unit) {
+    val cs = MaterialTheme.colorScheme
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        confirmButton = {},
+        dismissButton = { TextButton(onDismiss) { Text(L.s(R.string.cancel)) } },
+        title = { Text(L.s(R.string.cycle_starts)) },
+        text = {
+            Column {
+                Text(L.s(R.string.cycle_hint), fontSize = 13.sp, color = cs.onSurfaceVariant)
+                Spacer(Modifier.height(12.dp))
+                (1..31).chunked(7).forEach { week ->
+                    Row(Modifier.fillMaxWidth()) {
+                        week.forEach { d ->
+                            val sel = d == current
+                            Box(
+                                Modifier.weight(1f).padding(2.dp).height(36.dp).clip(CircleShape)
+                                    .background(if (sel) cs.primary else Color.Transparent).clickable { onPick(d) },
+                                contentAlignment = Alignment.Center,
+                            ) { Text("$d", color = if (sel) cs.onPrimary else cs.onSurface, fontWeight = if (sel) FontWeight.Bold else FontWeight.Normal) }
+                        }
+                        repeat(7 - week.size) { Spacer(Modifier.weight(1f)) }
+                    }
+                }
+            }
+        },
+    )
 }
 
 @OptIn(ExperimentalFoundationApi::class)
@@ -159,7 +198,7 @@ fun DashboardScreen(vm: MainViewModel) {
                 Text(L.s(R.string.totals), fontWeight = FontWeight.SemiBold, fontSize = 17.sp)
                 Spacer(Modifier.height(6.dp))
                 vm.totals.forEach { (p, v) ->
-                    SpanRow(p.label, Fmt.bytes(v)) { vm.openSpan(p.label, Periods.range(p)) }
+                    SpanRow(p.label, Fmt.bytes(v)) { vm.openSpan(p.label, Periods.range(p), p) }
                 }
                 SpanRow(L.s(R.string.pick_dates), null) { picker = true }
             }

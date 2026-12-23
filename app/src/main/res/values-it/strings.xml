@@ -139,4 +139,7 @@
     <string name="download">Download</string>
     <string name="widgets">Widget</string>
     <string name="hotspot_tethering">Hotspot e tethering</string>
+    <string name="cycle_starts">Il ciclo di fatturazione inizia il</string>
+    <string name="cycle_day">Giorno %1$d</string>
+    <string name="cycle_hint">Scegli il giorno in cui si rinnova il piano mobile. Giorno 1 = mese solare.</string>
 </resources>

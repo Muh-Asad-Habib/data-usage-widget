@@ -139,4 +139,7 @@
     <string name="download">Преземање</string>
     <string name="widgets">Виџети</string>
     <string name="hotspot_tethering">Точка на пристап и врзување</string>
+    <string name="cycle_starts">Циклусот на наплата започнува</string>
+    <string name="cycle_day">Ден %1$d</string>
+    <string name="cycle_hint">Изберете го денот кога се обновува мобилниот пакет. Ден 1 = календарски месец.</string>
 </resources>

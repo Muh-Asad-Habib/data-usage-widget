@@ -139,4 +139,7 @@
     <string name="download">Sťahovanie</string>
     <string name="widgets">Miniaplikácie</string>
     <string name="hotspot_tethering">Hotspot a tethering</string>
+    <string name="cycle_starts">Zúčtovacie obdobie začína</string>
+    <string name="cycle_day">Deň %1$d</string>
+    <string name="cycle_hint">Vyberte deň, keď sa obnovuje mobilný tarif. Deň 1 = kalendárny mesiac.</string>
 </resources>

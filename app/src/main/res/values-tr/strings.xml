@@ -139,4 +139,7 @@
     <string name="download">İndirme</string>
     <string name="widgets">Widget\'lar</string>
     <string name="hotspot_tethering">Hotspot ve tethering</string>
+    <string name="cycle_starts">Fatura dönemi başlangıcı</string>
+    <string name="cycle_day">%1$d. gün</string>
+    <string name="cycle_hint">Mobil tarifenizin sıfırlandığı günü seçin. 1. gün = takvim ayı.</string>
 </resources>

@@ -139,4 +139,7 @@
     <string name="download">Niðurhal</string>
     <string name="widgets">Græjur</string>
     <string name="hotspot_tethering">Heitur reitur og tjóðrun</string>
+    <string name="cycle_starts">Greiðslutímabil hefst</string>
+    <string name="cycle_day">Dagur %1$d</string>
+    <string name="cycle_hint">Veldu daginn sem farsímaáskriftin endurnýjast. Dagur 1 = almanaksmánuður.</string>
 </resources>

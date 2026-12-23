@@ -139,4 +139,7 @@
     <string name="download">Lejupielāde</string>
     <string name="widgets">Logrīki</string>
     <string name="hotspot_tethering">Tīklājs un piesaiste</string>
+    <string name="cycle_starts">Norēķinu cikls sākas</string>
+    <string name="cycle_day">%1$d. diena</string>
+    <string name="cycle_hint">Izvēlieties dienu, kad mobilā tarifa plāns tiek atjaunots. 1. diena = kalendārais mēnesis.</string>
 </resources>

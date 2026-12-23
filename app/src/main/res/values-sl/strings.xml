@@ -139,4 +139,7 @@
     <string name="download">Prenos</string>
     <string name="widgets">Pripomočki</string>
     <string name="hotspot_tethering">Dostopna točka in internet prek telefona</string>
+    <string name="cycle_starts">Obračunsko obdobje se začne</string>
+    <string name="cycle_day">Dan %1$d</string>
+    <string name="cycle_hint">Izberite dan, ko se mobilni paket ponastavi. Dan 1 = koledarski mesec.</string>
 </resources>

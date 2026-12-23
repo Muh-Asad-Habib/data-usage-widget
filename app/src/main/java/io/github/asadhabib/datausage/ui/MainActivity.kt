@@ -28,6 +28,7 @@ import io.github.asadhabib.datausage.data.Net
 import io.github.asadhabib.datausage.data.Period
 import io.github.asadhabib.datausage.data.Periods
 import io.github.asadhabib.datausage.data.Range
+import io.github.asadhabib.datausage.data.Settings
 import io.github.asadhabib.datausage.data.SsidUsage
 import io.github.asadhabib.datausage.data.WifiLog
 import io.github.asadhabib.datausage.data.UsageAccess
@@ -47,7 +48,7 @@ sealed interface Screen {
     data class Detail(val app: AppUsage, val label: String) : Screen
     data object Dashboard : Screen
     data class Apps(val title: String, val summary: UsageSummary, val net: Net) : Screen
-    data class Span(val title: String, val r: Range) : Screen
+    data class Span(val title: String, val r: Range, val period: Period? = null) : Screen
     data object Report : Screen
     data object Widgets : Screen
 }
@@ -96,8 +97,24 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     var spanLoading by mutableStateOf(false)
     var spanNet by mutableStateOf(Net.ALL)
 
-    fun openSpan(title: String, r: Range) {
-        open(Screen.Span(title, r))
+    fun openSpan(title: String, r: Range, period: Period? = null) {
+        open(Screen.Span(title, r, period))
+        loadSpan(r)
+    }
+
+    /** Saves the billing-cycle day and reloads the month screen, totals and widgets with it. */
+    fun setCycle(day: Int) {
+        val s = stack.last() as? Screen.Span ?: return
+        val p = s.period ?: return
+        Settings.cycleDay = day
+        val r = Periods.range(p)
+        stack[stack.lastIndex] = s.copy(r = r)
+        loadSpan(r)
+        dashTotals()
+        WidgetUpdater.updateAll(getApplication())
+    }
+
+    private fun loadSpan(r: Range) {
         spanLoading = true
         spanNet = Net.ALL
         val ctx = getApplication<Application>()
@@ -148,6 +165,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         dashJob?.cancel()
         dashWeek = null
         selectDay(day)
+        dashTotals()
+    }
+
+    private fun dashTotals() {
         viewModelScope.launch {
             totals = withContext(Dispatchers.IO) {
                 listOf(Period.LAST_7, Period.THIS_MONTH, Period.LAST_MONTH).map { it to repo.total(Periods.range(it)) }

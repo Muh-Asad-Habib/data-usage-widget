@@ -139,4 +139,7 @@
     <string name="download">Завантаження</string>
     <string name="widgets">Віджети</string>
     <string name="hotspot_tethering">Точка доступу та модем</string>
+    <string name="cycle_starts">Розрахунковий період починається</string>
+    <string name="cycle_day">День %1$d</string>
+    <string name="cycle_hint">Виберіть день, коли оновлюється мобільний тариф. День 1 = календарний місяць.</string>
 </resources>

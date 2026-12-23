@@ -139,4 +139,7 @@
     <string name="download">ダウンロード</string>
     <string name="widgets">ウィジェット</string>
     <string name="hotspot_tethering">テザリング</string>
+    <string name="cycle_starts">請求サイクルの開始日</string>
+    <string name="cycle_day">%1$d日</string>
+    <string name="cycle_hint">モバイルプランがリセットされる日を選んでください。1日 = 暦月。</string>
 </resources>

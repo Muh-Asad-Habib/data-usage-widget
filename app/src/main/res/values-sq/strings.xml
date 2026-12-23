@@ -139,4 +139,7 @@
     <string name="download">Shkarkim</string>
     <string name="widgets">Miniaplikacionet</string>
     <string name="hotspot_tethering">Zona e qasjes dhe ndarja e internetit</string>
+    <string name="cycle_starts">Cikli i faturimit fillon</string>
+    <string name="cycle_day">Dita %1$d</string>
+    <string name="cycle_hint">Zgjidhni ditën kur rinovohet plani celular. Dita 1 = muaji kalendarik.</string>
 </resources>

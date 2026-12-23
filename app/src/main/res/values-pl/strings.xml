@@ -139,4 +139,7 @@
     <string name="download">Pobieranie</string>
     <string name="widgets">Widżety</string>
     <string name="hotspot_tethering">Hotspot i tethering</string>
+    <string name="cycle_starts">Okres rozliczeniowy zaczyna się</string>
+    <string name="cycle_day">Dzień %1$d</string>
+    <string name="cycle_hint">Wybierz dzień, w którym odnawia się pakiet komórkowy. Dzień 1 = miesiąc kalendarzowy.</string>
 </resources>

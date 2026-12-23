@@ -139,4 +139,7 @@
     <string name="download">下载</string>
     <string name="widgets">微件</string>
     <string name="hotspot_tethering">热点和网络共享</string>
+    <string name="cycle_starts">结算周期开始于</string>
+    <string name="cycle_day">每月 %1$d 日</string>
+    <string name="cycle_hint">选择移动套餐重置的日期。1 日 = 自然月。</string>
 </resources>

@@ -139,4 +139,7 @@
     <string name="download">Преузимање</string>
     <string name="widgets">Виџети</string>
     <string name="hotspot_tethering">Хотспот и привезивање</string>
+    <string name="cycle_starts">Обрачунски циклус почиње</string>
+    <string name="cycle_day">Дан %1$d</string>
+    <string name="cycle_hint">Изаберите дан када се мобилни пакет обнавља. Дан 1 = календарски месец.</string>
 </resources>

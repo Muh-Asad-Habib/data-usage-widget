@@ -139,4 +139,7 @@
     <string name="download">Yuklab olish</string>
     <string name="widgets">Vidjetlar</string>
     <string name="hotspot_tethering">Hotspot va modem</string>
+    <string name="cycle_starts">Hisob davri boshlanadi</string>
+    <string name="cycle_day">%1$d-kun</string>
+    <string name="cycle_hint">Mobil tarif yangilanadigan kunni tanlang. 1-kun = kalendar oy.</string>
 </resources>

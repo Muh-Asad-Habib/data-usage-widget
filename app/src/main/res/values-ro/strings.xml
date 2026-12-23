@@ -139,4 +139,7 @@
     <string name="download">Descărcare</string>
     <string name="widgets">Widgeturi</string>
     <string name="hotspot_tethering">Hotspot și tethering</string>
+    <string name="cycle_starts">Ciclul de facturare începe pe</string>
+    <string name="cycle_day">Ziua %1$d</string>
+    <string name="cycle_hint">Alegeți ziua în care se reînnoiește abonamentul mobil. Ziua 1 = luna calendaristică.</string>
 </resources>

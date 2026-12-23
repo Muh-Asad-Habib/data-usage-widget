@@ -139,4 +139,7 @@
     <string name="download">Deskarga</string>
     <string name="widgets">Widgetak</string>
     <string name="hotspot_tethering">Wifi-gunea eta konexioa partekatzea</string>
+    <string name="cycle_starts">Fakturazio-zikloa hasten da</string>
+    <string name="cycle_day">%1$d. eguna</string>
+    <string name="cycle_hint">Aukeratu mugikorreko plana berrezartzen den eguna. 1. eguna = egutegiko hilabetea.</string>
 </resources>

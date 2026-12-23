@@ -139,4 +139,7 @@
     <string name="download">Descarga</string>
     <string name="widgets">Widgets</string>
     <string name="hotspot_tethering">Zona wifi e conexión compartida</string>
+    <string name="cycle_starts">O ciclo de facturación comeza o</string>
+    <string name="cycle_day">Día %1$d</string>
+    <string name="cycle_hint">Escolle o día en que se renova o plan móbil. Día 1 = mes natural.</string>
 </resources>

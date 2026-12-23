@@ -139,4 +139,7 @@
     <string name="download">Atsisiuntimas</string>
     <string name="widgets">Valdikliai</string>
     <string name="hotspot_tethering">Viešosios interneto prieigos taškas ir susiejimas</string>
+    <string name="cycle_starts">Atsiskaitymo ciklas prasideda</string>
+    <string name="cycle_day">%1$d diena</string>
+    <string name="cycle_hint">Pasirinkite dieną, kai atnaujinamas mobiliojo ryšio planas. 1 diena = kalendorinis mėnuo.</string>
 </resources>

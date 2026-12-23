@@ -139,4 +139,7 @@
     <string name="download">Muat turun</string>
     <string name="widgets">Widget</string>
     <string name="hotspot_tethering">Tempat liputan &amp; penambatan</string>
+    <string name="cycle_starts">Kitaran bil bermula</string>
+    <string name="cycle_day">Hari %1$d</string>
+    <string name="cycle_hint">Pilih hari pelan mudah alih ditetapkan semula. Hari 1 = bulan kalendar.</string>
 </resources>

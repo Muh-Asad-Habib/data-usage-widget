@@ -139,4 +139,7 @@
     <string name="download">ດາວໂຫຼດ</string>
     <string name="widgets">ວິດເຈັດ</string>
     <string name="hotspot_tethering">ຮັອດສະປອດ ແລະ ການປ່ອຍສັນຍານ</string>
+    <string name="cycle_starts">ຮອບບິນເລີ່ມ</string>
+    <string name="cycle_day">ວັນທີ %1$d</string>
+    <string name="cycle_hint">ເລືອກວັນທີ່ແພັກເກດມືຖືຣີເຊັດ. ວັນທີ 1 = ເດືອນຕາມປະຕິທິນ.</string>
 </resources>

@@ -139,4 +139,7 @@
     <string name="download">Download</string>
     <string name="widgets">Widget</string>
     <string name="hotspot_tethering">Hotspot &amp; tethering</string>
+    <string name="cycle_starts">Siklus tagihan mulai</string>
+    <string name="cycle_day">Tanggal %1$d</string>
+    <string name="cycle_hint">Pilih tanggal paket seluler direset. Tanggal 1 = bulan kalender.</string>
 </resources>

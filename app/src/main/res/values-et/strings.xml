@@ -139,4 +139,7 @@
     <string name="download">Allalaadimine</string>
     <string name="widgets">Vidinad</string>
     <string name="hotspot_tethering">Kuumkoht ja jagamine</string>
+    <string name="cycle_starts">Arveldustsükkel algab</string>
+    <string name="cycle_day">%1$d. päev</string>
+    <string name="cycle_hint">Valige päev, mil mobiilipakett lähtestub. Päev 1 = kalendrikuu.</string>
 </resources>

@@ -139,4 +139,7 @@
     <string name="download">डाउनलोड</string>
     <string name="widgets">विजेटहरू</string>
     <string name="hotspot_tethering">हटस्पट र टेदरिङ</string>
+    <string name="cycle_starts">बिलिङ चक्र सुरु हुने</string>
+    <string name="cycle_day">दिन %1$d</string>
+    <string name="cycle_hint">तपाईंको मोबाइल प्लान रिसेट हुने दिन छान्नुहोस्। दिन 1 = क्यालेन्डर महिना।</string>
 </resources>

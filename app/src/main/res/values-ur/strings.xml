@@ -139,4 +139,7 @@
     <string name="download">ڈاؤن لوڈ</string>
     <string name="widgets">وجٹس</string>
     <string name="hotspot_tethering">ہاٹ اسپاٹ اور ٹیدرنگ</string>
+    <string name="cycle_starts">بلنگ سائیکل شروع ہوتا ہے</string>
+    <string name="cycle_day">دن %1$d</string>
+    <string name="cycle_hint">وہ دن منتخب کریں جب آپ کا موبائل پلان ری سیٹ ہوتا ہے۔ دن 1 = کیلنڈر مہینہ۔</string>
 </resources>

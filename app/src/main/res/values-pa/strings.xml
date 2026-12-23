@@ -139,4 +139,7 @@
     <string name="download">ਡਾਊਨਲੋਡ</string>
     <string name="widgets">ਵਿਜੇਟ</string>
     <string name="hotspot_tethering">ਹੌਟਸਪੌਟ ਅਤੇ ਟੈਦਰਿੰਗ</string>
+    <string name="cycle_starts">ਬਿਲਿੰਗ ਚੱਕਰ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ</string>
+    <string name="cycle_day">ਦਿਨ %1$d</string>
+    <string name="cycle_hint">ਉਹ ਦਿਨ ਚੁਣੋ ਜਦੋਂ ਤੁਹਾਡਾ ਮੋਬਾਈਲ ਪਲਾਨ ਰੀਸੈੱਟ ਹੁੰਦਾ ਹੈ। ਦਿਨ 1 = ਕੈਲੰਡਰ ਮਹੀਨਾ।</string>
 </resources>

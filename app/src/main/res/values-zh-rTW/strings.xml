@@ -139,4 +139,7 @@
     <string name="download">下載</string>
     <string name="widgets">小工具</string>
     <string name="hotspot_tethering">無線基地台與網路共用</string>
+    <string name="cycle_starts">帳單週期開始於</string>
+    <string name="cycle_day">每月 %1$d 日</string>
+    <string name="cycle_hint">選擇行動方案重設的日期。1 日 = 日曆月。</string>
 </resources>

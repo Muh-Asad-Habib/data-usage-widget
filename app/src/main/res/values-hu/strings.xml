@@ -139,4 +139,7 @@
     <string name="download">Letöltés</string>
     <string name="widgets">Modulok</string>
     <string name="hotspot_tethering">Hotspot és internetmegosztás</string>
+    <string name="cycle_starts">A számlázási ciklus kezdete</string>
+    <string name="cycle_day">%1$d. nap</string>
+    <string name="cycle_hint">Válassza ki, melyik napon újul meg a mobiltarifa. 1. nap = naptári hónap.</string>
 </resources>

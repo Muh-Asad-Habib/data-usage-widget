@@ -141,4 +141,7 @@
     <string name="download">Download</string>
     <string name="widgets">Widgets</string>
     <string name="hotspot_tethering">Hotspot &amp; tethering</string>
+    <string name="cycle_starts">Billing cycle starts on</string>
+    <string name="cycle_day">Day %1$d</string>
+    <string name="cycle_hint">Pick the day your mobile plan resets. Day 1 = calendar month.</string>
 </resources>

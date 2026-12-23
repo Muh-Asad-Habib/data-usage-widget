@@ -139,4 +139,7 @@
     <string name="download">Ներբեռնում</string>
     <string name="widgets">Վիջեթներ</string>
     <string name="hotspot_tethering">Թեժ կետ և մոդեմ</string>
+    <string name="cycle_starts">Վճարային ցիկլը սկսվում է</string>
+    <string name="cycle_day">Օր %1$d</string>
+    <string name="cycle_hint">Ընտրեք այն օրը, երբ բջջային փաթեթը թարմացվում է։ Օր 1 = օրացուցային ամիս։</string>
 </resources>

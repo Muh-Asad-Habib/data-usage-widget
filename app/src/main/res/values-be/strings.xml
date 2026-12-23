@@ -139,4 +139,7 @@
     <string name="download">Спампоўка</string>
     <string name="widgets">Віджэты</string>
     <string name="hotspot_tethering">Хот-спот і мадэм</string>
+    <string name="cycle_starts">Разліковы цыкл пачынаецца</string>
+    <string name="cycle_day">Дзень %1$d</string>
+    <string name="cycle_hint">Выберыце дзень, калі абнаўляецца мабільны тарыф. Дзень 1 = каляндарны месяц.</string>
 </resources>
