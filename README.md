@@ -8,21 +8,29 @@
 
 **See where every megabyte goes.** Wi-Fi and mobile data usage per app and per Wi-Fi network, right on your home screen.
 
-[![Release](https://img.shields.io/badge/Release-v1.3.0-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.4.0-2F6BFF?style=flat-square)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Muh-Asad-Habib/data-usage-widget/total?style=flat-square&color=2F6BFF&label=Downloads&cacheSeconds=3600)](https://github.com/Muh-Asad-Habib/data-usage-widget/releases)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-34A853?style=flat-square&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![No internet](https://img.shields.io/badge/Permission-No%20internet-111827?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6B7280?style=flat-square)](LICENSE)
 
-<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.3.0/DataWatch-v1.3.0.apk"><img src="https://img.shields.io/badge/Download%20APK-v1.3.0%20%C2%B7%202.0%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="44"></a>
+<a href="https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.4.0/DataWatch-v1.4.0.apk"><img src="https://img.shields.io/badge/Download%20APK-v1.4.0%20%C2%B7%202.0%20MB-3478F6?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" height="44"></a>
 
 <sub>Also on your computer: <a href="https://github.com/Muh-Asad-Habib/data-watch-desktop">Data Watch Desktop</a> for Windows, Linux and macOS.</sub>
 </div>
 
 ---
 
-## What's new in v1.3.0
+## What's new in v1.4.0
+
+- **New:** billing cycle start day, so This month and Last month match your carrier's bill (set it at the bottom of either screen)
+- **New:** roaming data shown under Mobile data when you have used any
+- **New:** export any range to CSV from the bottom of the period and weekly report screens
+- **New:** a hint on Home when Data Saver is on, with a shortcut to its setting
+- **New:** Quick Settings tile with today's usage; add it from the Widgets screen
+
+### v1.3.0
 
 - **New:** follows your phone's language, with 79 languages available, including Arabic, Persian, Hebrew, Urdu, Chinese, Japanese, Korean, Hindi and Thai
 - **New:** full right-to-left layout for Arabic, Persian, Hebrew and Urdu, including charts and the widget bar
@@ -86,6 +94,8 @@ Apps that send data in the background are highlighted, a useful hint when checki
 - Tap the total on Home to open the **Dashboard**
 - Swipe through weeks and tap any day
 - Last 7 days, this month, last month or any custom date range
+- Monthly totals can follow your billing cycle start day
+- Export any range to CSV
 - Weekly stacked charts for total, Wi-Fi and mobile data, with top apps per day
 
 ### Apps and networks
@@ -108,6 +118,7 @@ Apps that send data in the background are highlighted, a useful hint when checki
 - Pick period, network and what to show
 - Background presets, custom color, gradient or your own image
 - Transparency, frosted blur and corner radius
+- Quick Settings tile with today's usage
 
 ### Light, fast and private
 - About 2 MB, no background services eating RAM
@@ -125,7 +136,7 @@ Apps that send data in the background are highlighted, a useful hint when checki
 
 ## Install
 
-1. [Download the APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.3.0/DataWatch-v1.3.0.apk) and open it (allow "Install unknown apps").
+1. [Download the APK](https://github.com/Muh-Asad-Habib/data-usage-widget/releases/download/v1.4.0/DataWatch-v1.4.0.apk) and open it (allow "Install unknown apps").
 2. Open **Data Watch** and grant **Usage access**.
 3. Optional: allow **Location** to show Wi-Fi names (Android needs it to read the SSID). Choose **All the time** so names are also recorded while the app is closed.
 4. Long-press your home screen, tap **Widgets** and add **Data Watch**.
