@@ -28,6 +28,7 @@
 <summary><b>v1.4.1</b></summary>
 
 - **Fixed:** the OK button in the date range picker, the weekly report tabs and the widget names on the Widgets screen now follow your language (week tabs show the start date)
+- **Fixed:** the date range picker title no longer breaks words in longer languages, and a newly added widget shows up on the Widgets screen right away
 - **Removed:** the Quick Settings tile, since phones never show it until you add it by hand; the home screen widgets cover the same job
 
 </details>

@@ -63,6 +63,7 @@ import io.github.asadhabib.datausage.R
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.DateRangePicker
+import androidx.compose.material3.DateRangePickerDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberDateRangePickerState
@@ -119,7 +120,17 @@ private fun RangePicker(onDismiss: () -> Unit, onPick: (LocalDate, LocalDate) ->
             }, enabled = st.selectedStartDateMillis != null) { Text(L.s(R.string.done)) }
         },
         dismissButton = { TextButton(onDismiss) { Text(L.s(R.string.cancel)) } },
-    ) { DateRangePicker(st, Modifier.weight(1f)) }
+    ) {
+        // Default headline splits words mid-way in long languages (3 texts + 64dp inset); one wrapping text fits all.
+        val pad = Modifier.padding(start = 24.dp, end = 12.dp)
+        DateRangePicker(st, Modifier.weight(1f),
+            title = { DateRangePickerDefaults.DateRangePickerTitle(st.displayMode, pad) },
+            headline = {
+                Text(listOfNotNull(st.selectedStartDateMillis, st.selectedEndDateMillis)
+                    .joinToString(" – ") { Periods.fmt("dMMMyyyy").format(d(it)).replace(' ', '\u00A0') },
+                    pad.padding(bottom = 12.dp), style = MaterialTheme.typography.titleLarge)
+            })
+    }
 }
 
 @Composable

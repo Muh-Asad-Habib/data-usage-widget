@@ -28,6 +28,7 @@
 <summary><b>v1.4.1</b></summary>
 
 - **Diperbaiki:** tombol OK di pemilih rentang tanggal, tab laporan mingguan, dan nama widget di layar Widget kini mengikuti bahasa (tab minggu menampilkan tanggal awal)
+- **Diperbaiki:** judul pemilih rentang tanggal tidak lagi memotong kata di bahasa yang panjang, dan widget yang baru ditambahkan langsung muncul di layar Widget
 - **Dihapus:** tile Setelan Cepat, karena tidak pernah muncul sebelum ditambahkan manual; widget layar utama sudah menjalankan fungsi yang sama
 
 </details>

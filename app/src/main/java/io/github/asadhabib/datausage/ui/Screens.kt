@@ -76,6 +76,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -715,7 +716,9 @@ internal fun Heatmap(m: Array<LongArray>, start: LocalDate) {
 fun WidgetsScreen(vm: MainViewModel) {
     val ctx = LocalContext.current
     val mgr = remember { AppWidgetManager.getInstance(ctx) }
-    val ids = remember(vm.stack.size) { WidgetUpdater.ids(ctx).toList() }
+    var ids by remember { mutableStateOf(WidgetUpdater.ids(ctx).toList()) }
+    // Re-read after the pin dialog or config screen closes, so new widgets show at once.
+    LifecycleResumeEffect(Unit) { ids = WidgetUpdater.ids(ctx).toList(); onPauseOrDispose { } }
     Page(L.s(R.string.widgets), onBack = { vm.back() }) {
         item {
             SCard {
