@@ -142,4 +142,5 @@
     <string name="cycle_starts">Разліковы цыкл пачынаецца</string>
     <string name="cycle_day">Дзень %1$d</string>
     <string name="cycle_hint">Выберыце дзень, калі абнаўляецца мабільны тарыф. Дзень 1 = каляндарны месяц.</string>
+    <string name="roaming">Роўмінг</string>
 </resources>

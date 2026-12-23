@@ -254,6 +254,7 @@ private fun UsageCard(
     SCard(Modifier.animateContentSize()) {
         Text(title, fontSize = 15.sp, color = cs.onSurfaceVariant)
         Text(Fmt.bytes(total), fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.SemiBold)
+        if (net == Net.MOBILE && s.roaming > 0) Text(roamingNote(s.roaming), fontSize = 13.sp, color = MobileColor, fontWeight = FontWeight.Medium)
         Spacer(Modifier.height(14.dp))
         StackedWeek(days, net, top.map { it.uid }, idx, last, onDay)
         Spacer(Modifier.height(10.dp))

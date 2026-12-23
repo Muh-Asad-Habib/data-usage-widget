@@ -142,4 +142,5 @@
     <string name="cycle_starts">Atsiskaitymo ciklas prasideda</string>
     <string name="cycle_day">%1$d diena</string>
     <string name="cycle_hint">Pasirinkite dieną, kai atnaujinamas mobiliojo ryšio planas. 1 diena = kalendorinis mėnuo.</string>
+    <string name="roaming">Tarptinklinis ryšys</string>
 </resources>

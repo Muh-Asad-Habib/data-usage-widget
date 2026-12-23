@@ -142,4 +142,5 @@
     <string name="cycle_starts">Arveldustsükkel algab</string>
     <string name="cycle_day">%1$d. päev</string>
     <string name="cycle_hint">Valige päev, mil mobiilipakett lähtestub. Päev 1 = kalendrikuu.</string>
+    <string name="roaming">Rändlus</string>
 </resources>

@@ -142,4 +142,5 @@
     <string name="cycle_starts">బిల్లింగ్ సైకిల్ ప్రారంభం</string>
     <string name="cycle_day">రోజు %1$d</string>
     <string name="cycle_hint">మీ మొబైల్ ప్లాన్ రీసెట్ అయ్యే రోజును ఎంచుకోండి. రోజు 1 = క్యాలెండర్ నెల.</string>
+    <string name="roaming">రోమింగ్</string>
 </resources>

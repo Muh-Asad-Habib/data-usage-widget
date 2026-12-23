@@ -142,4 +142,5 @@
     <string name="cycle_starts">ငွေတောင်းခံမှုစက်ဝန်း စတင်သည့်နေ့</string>
     <string name="cycle_day">နေ့ %1$d</string>
     <string name="cycle_hint">မိုဘိုင်းအစီအစဉ် ပြန်စသည့်နေ့ကို ရွေးပါ။ နေ့ 1 = ပြက္ခဒိန်လ။</string>
+    <string name="roaming">ရိုမင်း</string>
 </resources>

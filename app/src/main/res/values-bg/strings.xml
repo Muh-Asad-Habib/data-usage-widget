@@ -142,4 +142,5 @@
     <string name="cycle_starts">Платежният цикъл започва на</string>
     <string name="cycle_day">Ден %1$d</string>
     <string name="cycle_hint">Изберете деня, в който мобилният план се подновява. Ден 1 = календарен месец.</string>
+    <string name="roaming">Роуминг</string>
 </resources>

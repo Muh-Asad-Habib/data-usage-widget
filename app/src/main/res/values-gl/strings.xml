@@ -142,4 +142,5 @@
     <string name="cycle_starts">O ciclo de facturación comeza o</string>
     <string name="cycle_day">Día %1$d</string>
     <string name="cycle_hint">Escolle o día en que se renova o plan móbil. Día 1 = mes natural.</string>
+    <string name="roaming">Itinerancia</string>
 </resources>

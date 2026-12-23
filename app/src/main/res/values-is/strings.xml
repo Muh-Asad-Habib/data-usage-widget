@@ -142,4 +142,5 @@
     <string name="cycle_starts">Greiðslutímabil hefst</string>
     <string name="cycle_day">Dagur %1$d</string>
     <string name="cycle_hint">Veldu daginn sem farsímaáskriftin endurnýjast. Dagur 1 = almanaksmánuður.</string>
+    <string name="roaming">Reiki</string>
 </resources>

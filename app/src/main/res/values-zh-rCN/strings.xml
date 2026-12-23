@@ -142,4 +142,5 @@
     <string name="cycle_starts">结算周期开始于</string>
     <string name="cycle_day">每月 %1$d 日</string>
     <string name="cycle_hint">选择移动套餐重置的日期。1 日 = 自然月。</string>
+    <string name="roaming">漫游</string>
 </resources>

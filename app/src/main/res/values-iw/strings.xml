@@ -142,4 +142,5 @@
     <string name="cycle_starts">תחילת מחזור החיוב</string>
     <string name="cycle_day">יום %1$d</string>
     <string name="cycle_hint">בחרו את היום שבו חבילת הסלולר מתאפסת. יום 1 = חודש קלנדרי.</string>
+    <string name="roaming">נדידה</string>
 </resources>

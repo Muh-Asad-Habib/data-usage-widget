@@ -142,4 +142,5 @@
     <string name="cycle_starts">බිල්පත් චක්‍රය ආරම්භ වන්නේ</string>
     <string name="cycle_day">දිනය %1$d</string>
     <string name="cycle_hint">ඔබේ ජංගම සැලසුම යළි සකසන දිනය තෝරන්න. දිනය 1 = දින දර්ශන මාසය.</string>
+    <string name="roaming">රෝමිං</string>
 </resources>

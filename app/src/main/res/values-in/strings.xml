@@ -142,4 +142,5 @@
     <string name="cycle_starts">Siklus tagihan mulai</string>
     <string name="cycle_day">Tanggal %1$d</string>
     <string name="cycle_hint">Pilih tanggal paket seluler direset. Tanggal 1 = bulan kalender.</string>
+    <string name="roaming">Roaming</string>
 </resources>

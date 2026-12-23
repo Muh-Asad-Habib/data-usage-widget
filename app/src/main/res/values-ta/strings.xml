@@ -142,4 +142,5 @@
     <string name="cycle_starts">பில்லிங் சுழற்சி தொடங்கும் நாள்</string>
     <string name="cycle_day">நாள் %1$d</string>
     <string name="cycle_hint">உங்கள் மொபைல் திட்டம் மீட்டமைக்கப்படும் நாளைத் தேர்ந்தெடுக்கவும். நாள் 1 = காலண்டர் மாதம்.</string>
+    <string name="roaming">ரோமிங்</string>
 </resources>

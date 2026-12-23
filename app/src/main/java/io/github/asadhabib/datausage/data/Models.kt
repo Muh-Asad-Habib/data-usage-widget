@@ -29,6 +29,8 @@ data class UsageSummary(
     val wifi: Traffic,
     val mobile: Traffic,
     val apps: List<AppUsage>,
+    /** Mobile bytes used while roaming; already counted in [mobile]. */
+    val roaming: Long = 0,
 ) {
     val all get() = wifi + mobile
     fun of(net: Net) = when (net) { Net.ALL -> all; Net.WIFI -> wifi; Net.MOBILE -> mobile }

@@ -142,4 +142,5 @@
     <string name="cycle_starts">বিলিং চক্ৰ আৰম্ভ হয়</string>
     <string name="cycle_day">দিন %1$d</string>
     <string name="cycle_hint">আপোনাৰ মোবাইল প্লেন নবীকৰণ হোৱা দিনটো বাছক। দিন 1 = কেলেণ্ডাৰ মাহ।</string>
+    <string name="roaming">ৰোমিং</string>
 </resources>

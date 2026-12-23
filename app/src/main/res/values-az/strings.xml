@@ -142,4 +142,5 @@
     <string name="cycle_starts">Hesab dövrü başlayır</string>
     <string name="cycle_day">Gün %1$d</string>
     <string name="cycle_hint">Mobil tarifinizin yeniləndiyi günü seçin. Gün 1 = təqvim ayı.</string>
+    <string name="roaming">Rouminq</string>
 </resources>

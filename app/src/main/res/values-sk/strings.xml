@@ -142,4 +142,5 @@
     <string name="cycle_starts">Zúčtovacie obdobie začína</string>
     <string name="cycle_day">Deň %1$d</string>
     <string name="cycle_hint">Vyberte deň, keď sa obnovuje mobilný tarif. Deň 1 = kalendárny mesiac.</string>
+    <string name="roaming">Roaming</string>
 </resources>

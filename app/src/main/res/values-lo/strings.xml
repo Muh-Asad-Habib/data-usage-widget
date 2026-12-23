@@ -142,4 +142,5 @@
     <string name="cycle_starts">ຮອບບິນເລີ່ມ</string>
     <string name="cycle_day">ວັນທີ %1$d</string>
     <string name="cycle_hint">ເລືອກວັນທີ່ແພັກເກດມືຖືຣີເຊັດ. ວັນທີ 1 = ເດືອນຕາມປະຕິທິນ.</string>
+    <string name="roaming">ໂຣມມິງ</string>
 </resources>

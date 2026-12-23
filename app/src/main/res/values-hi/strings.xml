@@ -142,4 +142,5 @@
     <string name="cycle_starts">बिलिंग साइकल शुरू होता है</string>
     <string name="cycle_day">दिन %1$d</string>
     <string name="cycle_hint">वह दिन चुनें जब आपका मोबाइल प्लान रीसेट होता है. दिन 1 = कैलेंडर महीना.</string>
+    <string name="roaming">रोमिंग</string>
 </resources>

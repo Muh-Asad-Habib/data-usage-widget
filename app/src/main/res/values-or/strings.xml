@@ -142,4 +142,5 @@
     <string name="cycle_starts">ବିଲିଂ ଚକ୍ର ଆରମ୍ଭ</string>
     <string name="cycle_day">ଦିନ %1$d</string>
     <string name="cycle_hint">ଆପଣଙ୍କ ମୋବାଇଲ ପ୍ଲାନ ରିସେଟ ହେଉଥିବା ଦିନ ବାଛନ୍ତୁ। ଦିନ 1 = କ୍ୟାଲେଣ୍ଡର ମାସ।</string>
+    <string name="roaming">ରୋମିଂ</string>
 </resources>

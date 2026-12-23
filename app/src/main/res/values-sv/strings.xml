@@ -142,4 +142,5 @@
     <string name="cycle_starts">Faktureringsperioden börjar</string>
     <string name="cycle_day">Dag %1$d</string>
     <string name="cycle_hint">Välj dagen då mobilabonnemanget nollställs. Dag 1 = kalendermånad.</string>
+    <string name="roaming">Roaming</string>
 </resources>

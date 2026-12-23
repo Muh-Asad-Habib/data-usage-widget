@@ -142,4 +142,5 @@
     <string name="cycle_starts">شروع چرخه صورتحساب</string>
     <string name="cycle_day">روز %1$d</string>
     <string name="cycle_hint">روزی را که بسته همراه بازنشانی می‌شود انتخاب کنید. روز ۱ = ماه تقویمی.</string>
+    <string name="roaming">رومینگ</string>
 </resources>

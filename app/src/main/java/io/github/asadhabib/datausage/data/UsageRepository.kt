@@ -38,6 +38,7 @@ class UsageRepository(context: Context) {
         if (demo) return Demo.summary(r)
         data class Acc(var wifi: Traffic = Traffic(), var mobile: Traffic = Traffic(), var fg: Traffic = Traffic(), var bg: Traffic = Traffic())
         val map = HashMap<Int, Acc>()
+        var roaming = 0L
         for (type in types) {
             val stats = try { nsm.querySummary(type, sub(type), r.start, r.end) } catch (_: Exception) { null } ?: continue
             val b = NetworkStats.Bucket()
@@ -48,6 +49,7 @@ class UsageRepository(context: Context) {
                     if (t.total == 0L) continue
                     val a = map.getOrPut(b.uid) { Acc() }
                     if (type == ConnectivityManager.TYPE_WIFI) a.wifi += t else a.mobile += t
+                    if (type == ConnectivityManager.TYPE_MOBILE && b.roaming == NetworkStats.Bucket.ROAMING_YES) roaming += t.total
                     if (b.state == NetworkStats.Bucket.STATE_FOREGROUND) a.fg += t else a.bg += t
                 }
             } finally { stats.close() }
@@ -62,6 +64,7 @@ class UsageRepository(context: Context) {
             wifi = if (wifi.total > 0) wifi else apps.fold(Traffic()) { s, x -> s + x.wifi },
             mobile = if (mobile.total > 0) mobile else apps.fold(Traffic()) { s, x -> s + x.mobile },
             apps = apps.sortedByDescending { it.all.total },
+            roaming = roaming,
         )
     }
 

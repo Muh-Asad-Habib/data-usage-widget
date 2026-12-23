@@ -142,4 +142,5 @@
     <string name="cycle_starts">Obračunsko razdoblje počinje</string>
     <string name="cycle_day">Dan %1$d</string>
     <string name="cycle_hint">Odaberite dan kad se mobilna tarifa obnavlja. Dan 1 = kalendarski mjesec.</string>
+    <string name="roaming">Roaming</string>
 </resources>

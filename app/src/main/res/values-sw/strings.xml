@@ -142,4 +142,5 @@
     <string name="cycle_starts">Mzunguko wa malipo unaanza</string>
     <string name="cycle_day">Siku %1$d</string>
     <string name="cycle_hint">Chagua siku ambayo kifurushi cha simu kinawekwa upya. Siku 1 = mwezi wa kalenda.</string>
+    <string name="roaming">Matumizi nje ya nchi</string>
 </resources>

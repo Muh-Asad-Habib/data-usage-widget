@@ -142,4 +142,5 @@
     <string name="cycle_starts">รอบบิลเริ่ม</string>
     <string name="cycle_day">วันที่ %1$d</string>
     <string name="cycle_hint">เลือกวันที่แพ็กเกจมือถือรีเซ็ต วันที่ 1 = เดือนตามปฏิทิน</string>
+    <string name="roaming">โรมมิ่ง</string>
 </resources>

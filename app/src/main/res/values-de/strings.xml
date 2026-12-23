@@ -142,4 +142,5 @@
     <string name="cycle_starts">Abrechnungszeitraum beginnt am</string>
     <string name="cycle_day">Tag %1$d</string>
     <string name="cycle_hint">Wähle den Tag, an dem dein Mobilfunktarif neu startet. Tag 1 = Kalendermonat.</string>
+    <string name="roaming">Roaming</string>
 </resources>

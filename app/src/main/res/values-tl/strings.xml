@@ -142,4 +142,5 @@
     <string name="cycle_starts">Nagsisimula ang billing cycle sa</string>
     <string name="cycle_day">Araw %1$d</string>
     <string name="cycle_hint">Piliin ang araw kung kailan nire-reset ang mobile plan. Araw 1 = buwan sa kalendaryo.</string>
+    <string name="roaming">Roaming</string>
 </resources>

@@ -142,4 +142,5 @@
     <string name="cycle_starts">Umjikelezo wokukhokha uqala</string>
     <string name="cycle_day">Usuku %1$d</string>
     <string name="cycle_hint">Khetha usuku uhlelo lweselula oluqala kabusha ngalo. Usuku 1 = inyanga yekhalenda.</string>
+    <string name="roaming">Iroming</string>
 </resources>

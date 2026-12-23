@@ -260,9 +260,10 @@ internal fun Tiles(s: UsageSummary, net: Net) {
     val t = s.of(net)
     val all = (s.wifi.total + s.mobile.total).coerceAtLeast(1)
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Tile(R.drawable.ic_wifi, WifiColor, "Wi-Fi", Fmt.bytes(s.wifi.total), s.wifi.total.toFloat() / all)
-            Tile(R.drawable.ic_cell, MobileColor, L.s(R.string.mobile_data), Fmt.bytes(s.mobile.total), s.mobile.total.toFloat() / all)
+            Tile(R.drawable.ic_cell, MobileColor, L.s(R.string.mobile_data), Fmt.bytes(s.mobile.total), s.mobile.total.toFloat() / all,
+                if (s.roaming > 0) roamingNote(s.roaming) else null)
         }
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Tile(R.drawable.ic_down, ChartColors[1], L.s(R.string.download), Fmt.bytes(t.rx), null)
@@ -272,10 +273,13 @@ internal fun Tiles(s: UsageSummary, net: Net) {
 }
 
 @Composable
-internal fun RowScope.Tile(icon: Int, c: Color, label: String, value: String, share: Float? = null) {
+internal fun roamingNote(bytes: Long) = "${L.s(R.string.roaming)} · ${Fmt.bytes(bytes)}"
+
+@Composable
+internal fun RowScope.Tile(icon: Int, c: Color, label: String, value: String, share: Float? = null, note: String? = null) {
     val shape = RoundedCornerShape(22.dp)
     Column(
-        Modifier.weight(1f).clip(shape).background(MaterialTheme.colorScheme.surface)
+        Modifier.weight(1f).fillMaxHeight().clip(shape).background(MaterialTheme.colorScheme.surface)
             .border(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = .6f), shape).padding(16.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -288,7 +292,8 @@ internal fun RowScope.Tile(icon: Int, c: Color, label: String, value: String, sh
         Spacer(Modifier.height(12.dp))
         Text(value, fontWeight = FontWeight.Bold, fontSize = 20.sp, lineHeight = 26.sp)
         Text(label, color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
-        if (share != null) { Spacer(Modifier.height(8.dp)); Bar(share, c, 4.dp) }
+        if (note != null) Text(note, color = c, fontSize = 12.sp, fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        if (share != null) { Spacer(Modifier.weight(1f).heightIn(min = 8.dp)); Bar(share, c, 4.dp) }
     }
 }
 

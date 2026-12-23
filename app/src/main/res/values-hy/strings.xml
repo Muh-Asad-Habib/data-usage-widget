@@ -142,4 +142,5 @@
     <string name="cycle_starts">Վճարային ցիկլը սկսվում է</string>
     <string name="cycle_day">Օր %1$d</string>
     <string name="cycle_hint">Ընտրեք այն օրը, երբ բջջային փաթեթը թարմացվում է։ Օր 1 = օրացուցային ամիս։</string>
+    <string name="roaming">Ռոումինգ</string>
 </resources>

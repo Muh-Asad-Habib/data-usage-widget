@@ -96,7 +96,15 @@ object Demo {
             val all = w + m
             AppUsage(UID + i, a.label, a.pkg, w, m, split(all, a.fg), split(all, 1 - a.fg))
         }
-        return UsageSummary(wifi, mobile, list.filter { it.all.total > 0 }.sortedByDescending { it.all.total })
+        return UsageSummary(wifi, mobile, list.filter { it.all.total > 0 }.sortedByDescending { it.all.total }, roaming(r))
+    }
+
+    // A short trip abroad 9–4 days ago, so roaming shows up in week and month views.
+    private fun roaming(r: Range): Long {
+        val today = LocalDate.now(Periods.zone)
+        val s = maxOf(r.start, Periods.startOf(today.minusDays(9)))
+        val e = minOf(r.end, Periods.startOf(today.minusDays(3)))
+        return if (e > s) (bytes(ConnectivityManager.TYPE_MOBILE, s, e) * .7).toLong() else 0
     }
 
     fun dailyFor(uid: Int, days: List<DayUsage>): List<DayUsage> {

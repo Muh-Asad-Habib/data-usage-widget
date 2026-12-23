@@ -142,4 +142,5 @@
     <string name="cycle_starts">Төлем циклі басталады</string>
     <string name="cycle_day">%1$d-күн</string>
     <string name="cycle_hint">Мобильдік тариф жаңартылатын күнді таңдаңыз. 1-күн = күнтізбелік ай.</string>
+    <string name="roaming">Роуминг</string>
 </resources>

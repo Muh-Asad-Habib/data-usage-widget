@@ -142,4 +142,5 @@
     <string name="cycle_starts">វដ្ដវិក្កយបត្រចាប់ផ្ដើមនៅ</string>
     <string name="cycle_day">ថ្ងៃទី %1$d</string>
     <string name="cycle_hint">ជ្រើសរើសថ្ងៃដែលគម្រោងទូរសព្ទចល័តកំណត់ឡើងវិញ។ ថ្ងៃទី 1 = ខែប្រតិទិន។</string>
+    <string name="roaming">រ៉ូមីង</string>
 </resources>

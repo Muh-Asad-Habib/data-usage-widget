@@ -142,4 +142,5 @@
     <string name="cycle_starts">ಬಿಲ್ಲಿಂಗ್ ಸೈಕಲ್ ಪ್ರಾರಂಭ</string>
     <string name="cycle_day">ದಿನ %1$d</string>
     <string name="cycle_hint">ನಿಮ್ಮ ಮೊಬೈಲ್ ಪ್ಲಾನ್ ರೀಸೆಟ್ ಆಗುವ ದಿನವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ದಿನ 1 = ಕ್ಯಾಲೆಂಡರ್ ತಿಂಗಳು.</string>
+    <string name="roaming">ರೋಮಿಂಗ್</string>
 </resources>

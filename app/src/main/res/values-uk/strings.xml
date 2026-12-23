@@ -142,4 +142,5 @@
     <string name="cycle_starts">Розрахунковий період починається</string>
     <string name="cycle_day">День %1$d</string>
     <string name="cycle_hint">Виберіть день, коли оновлюється мобільний тариф. День 1 = календарний місяць.</string>
+    <string name="roaming">Роумінг</string>
 </resources>

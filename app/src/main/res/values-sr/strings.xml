@@ -142,4 +142,5 @@
     <string name="cycle_starts">Обрачунски циклус почиње</string>
     <string name="cycle_day">Дан %1$d</string>
     <string name="cycle_hint">Изаберите дан када се мобилни пакет обнавља. Дан 1 = календарски месец.</string>
+    <string name="roaming">Роминг</string>
 </resources>

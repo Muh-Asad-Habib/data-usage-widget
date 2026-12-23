@@ -142,4 +142,5 @@
     <string name="cycle_starts">Laskutuskausi alkaa</string>
     <string name="cycle_day">%1$d. päivä</string>
     <string name="cycle_hint">Valitse päivä, jolloin liittymän datapaketti nollautuu. Päivä 1 = kalenterikuukausi.</string>
+    <string name="roaming">Verkkovierailu</string>
 </resources>

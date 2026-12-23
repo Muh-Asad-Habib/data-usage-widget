@@ -142,4 +142,5 @@
     <string name="cycle_starts">Ο κύκλος χρέωσης ξεκινά στις</string>
     <string name="cycle_day">Ημέρα %1$d</string>
     <string name="cycle_hint">Επιλέξτε την ημέρα που ανανεώνεται το πρόγραμμα κινητής. Ημέρα 1 = ημερολογιακός μήνας.</string>
+    <string name="roaming">Περιαγωγή</string>
 </resources>
